@@ -8565,14 +8565,14 @@
         <item name="indicatorSize">@dimen/m3_comp_progress_indicator_circular_size</item>
         <item name="indicatorTrackGapSize">@dimen/m3_comp_progress_indicator_circular_track_active_indicator_space</item>
         <item name="trackColor">?colorSecondaryContainer</item>
-        <item name="trackCornerRadius">50%p</item>
+        <item name="trackCornerRadius">50dp</item>
         <item name="trackThickness">@dimen/m3_comp_progress_indicator_circular_track_thickness</item>
     </style>
     <style name="Widget.Material3.CircularProgressIndicator.ExtraSmall" parent="@style/Widget.Material3.CircularProgressIndicator">
         <item name="indicatorInset">@dimen/mtrl_progress_circular_inset_extra_small</item>
         <item name="indicatorSize">@dimen/mtrl_progress_circular_size_extra_small</item>
         <item name="indicatorTrackGapSize">2.0dp</item>
-        <item name="trackCornerRadius">50%p</item>
+        <item name="trackCornerRadius">50dp</item>
         <item name="trackThickness">@dimen/mtrl_progress_circular_track_thickness_extra_small</item>
     </style>
     <style name="Widget.Material3.CircularProgressIndicator.Legacy" parent="@style/Widget.MaterialComponents.CircularProgressIndicator">
@@ -8599,7 +8599,7 @@
         <item name="indicatorInset">@dimen/mtrl_progress_circular_inset_small</item>
         <item name="indicatorSize">@dimen/mtrl_progress_circular_size_small</item>
         <item name="indicatorTrackGapSize">3.0dp</item>
-        <item name="trackCornerRadius">50%p</item>
+        <item name="trackCornerRadius">50dp</item>
         <item name="trackThickness">@dimen/mtrl_progress_circular_track_thickness_small</item>
     </style>
     <style name="Widget.Material3.CollapsingToolbar" parent="@style/Base.Widget.Material3.CollapsingToolbar">
@@ -8819,7 +8819,7 @@
         <item name="indicatorColor">?colorPrimary</item>
         <item name="indicatorTrackGapSize">@dimen/m3_comp_progress_indicator_linear_track_active_indicator_space</item>
         <item name="trackColor">?colorSecondaryContainer</item>
-        <item name="trackCornerRadius">50%p</item>
+        <item name="trackCornerRadius">50dp</item>
         <item name="trackStopIndicatorSize">@dimen/m3_comp_progress_indicator_linear_stop_indicator_size</item>
         <item name="trackThickness">@dimen/m3_comp_progress_indicator_linear_track_thickness</item>
     </style>

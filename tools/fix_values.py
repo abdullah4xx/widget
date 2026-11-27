@@ -9,6 +9,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 VALUES = ROOT / "app/src/main/res/values"
 pat = re.compile(r"(?<![@\w])(\d+(?:\.\d+)?)%(?!p|\w)")
+# Material's trackCornerRadius is a dimension in current libraries; the decoded
+# APK wrote it as 50%, which aapt2 treats as a fraction. Use a large radius.
+track_pat = re.compile(r'(<item name="trackCornerRadius">)\d+(?:\.\d+)?%p(</item>)')
 
 changed = files = 0
 for path in VALUES.glob("*.xml"):
@@ -20,6 +23,8 @@ for path in VALUES.glob("*.xml"):
         changed += 1
         return out + "%p"
     new = pat.sub(repl, text)
+    new, n = track_pat.subn(r"\g<1>50dp\g<2>", new)
+    changed += n
     if new != text:
         path.write_text(new, encoding="utf-8")
         files += 1

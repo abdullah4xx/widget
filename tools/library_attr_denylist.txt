@@ -81,5 +81,6 @@ tintMode
 titleCollapseMode
 titleTextEllipsize
 trackCornerRadius
+trackDecorationTintMode
 trackTintMode
 transitionFlags

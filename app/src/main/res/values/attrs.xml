@@ -2111,14 +2111,6 @@
     <attr name="trackCornerSize" format="dimension" />
     <attr name="trackDecoration" format="reference" />
     <attr name="trackDecorationTint" format="color" />
-    <attr name="trackDecorationTintMode">
-        <enum name="src_over" value="3" />
-        <enum name="src_in" value="5" />
-        <enum name="src_atop" value="9" />
-        <enum name="multiply" value="14" />
-        <enum name="screen" value="15" />
-        <enum name="add" value="16" />
-    </attr>
     <attr name="trackHeight" format="dimension" />
     <attr name="trackIconActiveColor" format="color" />
     <attr name="trackIconActiveEnd" format="reference" />

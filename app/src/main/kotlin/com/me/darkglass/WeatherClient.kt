@@ -58,6 +58,6 @@ object WeatherClient {
     }
 
     fun updateLocation(context: Context, location: String) {
-        Prefs.contextPrefs(context).putString("weather_location", location)
+        Prefs.contextPrefs(context).edit().putString("weather_location", location).apply()
     }
 }
