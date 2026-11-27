@@ -1,0 +1,126 @@
+[
+    {
+        "id": 1,
+        "fact": "Snakes can sense heat with their faces."
+    },
+    {
+        "id": 2,
+        "fact": "Ants don't sleep — they power-nap."
+    },
+    {
+        "id": 3,
+        "fact": "\"W\" is the only letter with more than one syllable."
+    },
+    {
+        "id": 4,
+        "fact": "Ice pops were invented by an 11-year-old."
+    },
+    {
+        "id": 5,
+        "fact": "The tongue is the fastest healing muscle."
+    },
+    {
+        "id": 6,
+        "fact": "Starfish can regenerate lost limbs."
+    },
+    {
+        "id": 7,
+        "fact": "Lightning can strike the same place twice — and often does."
+    },
+    {
+        "id": 8,
+        "fact": "Some turtles can live for over 200 years."
+    },
+    {
+        "id": 9,
+        "fact": "Sound travels faster underwater."
+    },
+    {
+        "id": 10,
+        "fact": "Venus has more volcanoes than any other planet."
+    },
+    {
+        "id": 11,
+        "fact": "Some sharks glow in the dark."
+    },
+    {
+        "id": 12,
+        "fact": "A sneeze can send particles up to 26 feet."
+    },
+    {
+        "id": 13,
+        "fact": "Glass frogs have transparent skin."
+    },
+    {
+        "id": 14,
+        "fact": "The brain processes visuals 60,000x faster than text."
+    },
+    {
+        "id": 15,
+        "fact": "Horses can't vomit."
+    },
+    {
+        "id": 16,
+        "fact": "The Amazon rainforest produces 20% of the world's oxygen."
+    },
+    {
+        "id": 17,
+        "fact": "The strongest muscle (by force) is the masseter (jaw)."
+    },
+    {
+        "id": 18,
+        "fact": "A rainbow can't be touched — it's an optical illusion."
+    },
+    {
+        "id": 19,
+        "fact": "The average adult has 206 bones."
+    },
+    {
+        "id": 20,
+        "fact": "The sun makes up 99.86% of our solar system's mass."
+    },
+    {
+        "id": 21,
+        "fact": "Elephants have the longest pregnancy — about 22 months."
+    },
+    {
+        "id": 22,
+        "fact": "Whales can hold their breath for over an hour."
+    },
+    {
+        "id": 23,
+        "fact": "A day on Mercury lasts about 176 Earth days."
+    },
+    {
+        "id": 24,
+        "fact": "Humans share about 50% of their DNA with bananas."
+    },
+    {
+        "id": 25,
+        "fact": "An octopus has three hearts."
+    },
+    {
+        "id": 26,
+        "fact": "Coffee beans aren't beans—they're seeds."
+    },
+    {
+        "id": 27,
+        "fact": "A flamingo's head is upside down when it eats."
+    },
+    {
+        "id": 28,
+        "fact": "The human brain can store about 2.5 petabytes of information."
+    },
+    {
+        "id": 29,
+        "fact": "A bolt of lightning is hotter than the surface of the sun."
+    },
+    {
+        "id": 30,
+        "fact": "A group of pandas is called an embarrassment."
+    },
+    {
+        "id": 31,
+        "fact": "The fingerprints of koalas are virtually indistinguishable from humans."
+    }
+]

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8.0dp" android:backgroundTint="?bg" app:cardCornerRadius="24.0dp" app:cardElevation="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/wallpaper_image" android:layout_width="match_parent" android:layout_height="275.0dp" android:scaleType="centerCrop" android:transitionName="wallpaper_transition" />
+        <com.google.android.material.loadingindicator.LoadingIndicator android:layout_gravity="center" android:id="@id/loading_animation" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true" app:indicatorColor="?colorPrimary" app:indicatorSize="48.0dp" />
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/error_animation" android:visibility="gone" android:layout_width="150.0dp" android:layout_height="150.0dp" android:layout_centerInParent="true" app:lottie_autoPlay="true" app:lottie_colorFilter="?fontMain" app:lottie_loop="true" app:lottie_rawRes="@raw/loading" />
+        <LinearLayout android:orientation="vertical" android:background="@drawable/gradient_background" android:padding="16.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignBottom="@id/wallpaper_image">
+            <TextView android:textSize="18.0dp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/wallpaper_name" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:shadowColor="#80000000" android:shadowDx="1.0" android:shadowDy="1.0" android:shadowRadius="3.0" android:transitionName="name_transition" />
+        </LinearLayout>
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

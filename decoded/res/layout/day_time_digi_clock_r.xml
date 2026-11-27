@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:id="@id/digi_oval" android:layout_width="match_parent" android:layout_height="match_parent" android:clipToOutline="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/current_hour" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_centerInParent="true" android:clipToOutline="true">
+        <ImageView android:id="@id/minute_minus_two" android:layout_width="wrap_content" android:layout_height="wrap_content" android:clipToOutline="true" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/minute_minus_one" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/current_minute" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/minute_plus_one" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerInParent="true" android:clipToOutline="true">
+        <ImageView android:id="@id/minute_plus_two" android:layout_width="wrap_content" android:layout_height="wrap_content" android:clipToOutline="true" />
+    </RelativeLayout>
+</RelativeLayout>

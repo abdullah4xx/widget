@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textAppearance="@style/TextAppearance.Material3.HeadlineLarge" android:textColor="?white" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="About Us" />
+        <View android:layout_gravity="center_horizontal" android:background="@color/Purple" android:layout_width="48.0dp" android:layout_height="4.0dp" android:layout_marginTop="16.0dp" android:layout_marginBottom="24.0dp" />
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp" android:backgroundTint="@color/bottom_bg_amoled" app:cardCornerRadius="24.0dp" style="@style/Widget.Material3.CardView.Elevated">
+            <LinearLayout android:orientation="vertical" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textAppearance="@style/TextAppearance.Material3.HeadlineSmall" android:textColor="@color/white" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:text="Welcome to DarkGlass Widgets" android:textAllCaps="true" android:fontFamily="@font/cq_mono" />
+                <TextView android:textAppearance="@style/TextAppearance.Material3.BodyLarge" android:textColor="@color/white40" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Our widgets bring an iOS-inspired design to Android — subtle transparency, soft depth and legible content with a clean glass style." android:lineSpacingMultiplier="1.2" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView android:textAppearance="@style/TextAppearance.Material3.TitleLarge" android:textColor="?white" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="Our Journey" android:textAllCaps="true" android:fontFamily="@font/cq_mono" />
+        <View android:background="?white40" android:layout_width="80.0dp" android:layout_height="2.0dp" android:layout_marginBottom="16.0dp" />
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp" android:backgroundTint="@color/bottom_bg_amoled" app:cardCornerRadius="24.0dp" style="@style/Widget.Material3.CardView.Elevated">
+            <LinearLayout android:orientation="vertical" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textAppearance="@style/TextAppearance.Material3.BodyLarge" android:textColor="?white40" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="We started with Material-inspired widgets, then shaped them into a glass style aesthetic — lighter chrome, smarter spacing and clearer hierarchy. Each release trims noise and adds polish so your info feels effortless at a glance." android:lineSpacingMultiplier="1.2" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView android:textAppearance="@style/TextAppearance.Material3.TitleLarge" android:textColor="?white" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="Meet the Team" android:textAllCaps="true" android:fontFamily="@font/cq_mono" />
+        <View android:background="?white40" android:layout_width="80.0dp" android:layout_height="2.0dp" android:layout_marginBottom="16.0dp" />
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:backgroundTint="@color/bottom_bg_amoled" app:cardCornerRadius="24.0dp" style="@style/Widget.Material3.CardView.Elevated">
+            <LinearLayout android:orientation="horizontal" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.google.android.material.card.MaterialCardView android:layout_width="64.0dp" android:layout_height="64.0dp" app:cardCornerRadius="32.0dp" style="@style/Widget.Material3.CardView.Filled">
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.HeadlineLarge" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:background="@color/Purple" android:layout_width="match_parent" android:layout_height="match_parent" android:text="T" />
+                </com.google.android.material.card.MaterialCardView>
+                <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16.0dp">
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.TitleLarge" android:textColor="?colorOnSurface" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Taiyab Machhaliya" />
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textColor="?colorPrimary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Lead Developer" />
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="?colorOnSurfaceVariant" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="The strategic brain behind the app planning, building, and perfecting every feature with unstoppable focus and clarity." />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:backgroundTint="@color/bottom_bg_amoled" app:cardCornerRadius="24.0dp" style="@style/Widget.Material3.CardView.Elevated">
+            <LinearLayout android:orientation="horizontal" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.google.android.material.card.MaterialCardView android:layout_width="64.0dp" android:layout_height="64.0dp" app:cardCornerRadius="32.0dp" style="@style/Widget.Material3.CardView.Filled">
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.HeadlineLarge" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:background="@color/Purple" android:layout_width="match_parent" android:layout_height="match_parent" android:text="A" />
+                </com.google.android.material.card.MaterialCardView>
+                <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16.0dp">
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.TitleLarge" android:textColor="?colorOnSurface" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Anash Machhaliya" />
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textColor="?colorSecondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="UI/UX Designer" />
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="?colorOnSurfaceVariant" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="The creative mind behind every screen crafting unique and purposeful designs where structure meets stunning visuals." />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:backgroundTint="@color/bottom_bg_amoled" app:cardCornerRadius="24.0dp" style="@style/Widget.Material3.CardView.Elevated">
+            <LinearLayout android:orientation="horizontal" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.google.android.material.card.MaterialCardView android:layout_width="64.0dp" android:layout_height="64.0dp" app:cardCornerRadius="32.0dp" style="@style/Widget.Material3.CardView.Filled">
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.HeadlineLarge" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:background="@color/icon_amoled" android:layout_width="match_parent" android:layout_height="match_parent" android:text="P" />
+                </com.google.android.material.card.MaterialCardView>
+                <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16.0dp">
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.TitleLarge" android:textColor="?colorOnSurface" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pragnesh Chaudhary" />
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textColor="?colorTertiary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Systems Trust Engineer" />
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="?colorOnSurfaceVariant" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="A silent guardian, crafting hidden layers of security and protection to ensure resilience, reliability, and a seamless user experience." />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:backgroundTint="@color/bottom_bg_amoled" app:cardCornerRadius="24.0dp" style="@style/Widget.Material3.CardView.Elevated">
+            <LinearLayout android:orientation="horizontal" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.google.android.material.card.MaterialCardView android:layout_width="64.0dp" android:layout_height="64.0dp" app:cardCornerRadius="32.0dp" style="@style/Widget.Material3.CardView.Filled">
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.HeadlineLarge" android:textStyle="bold" android:textColor="?white" android:gravity="center" android:background="@color/icon_amoled" android:layout_width="match_parent" android:layout_height="match_parent" android:text="I" />
+                </com.google.android.material.card.MaterialCardView>
+                <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16.0dp">
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.TitleLarge" android:textColor="?colorOnSurface" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Irshad Changvadiya" />
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textColor="?colorPrimaryFixed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Quality Analyst" />
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="?colorOnSurfaceVariant" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="The silent guardian of perfection ensuring the app works flawlessly before it reaches your hands." />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:backgroundTint="@color/bottom_bg_amoled" app:cardCornerRadius="24.0dp" style="@style/Widget.Material3.CardView.Elevated">
+            <LinearLayout android:orientation="horizontal" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.google.android.material.card.MaterialCardView android:layout_width="64.0dp" android:layout_height="64.0dp" app:cardCornerRadius="32.0dp" style="@style/Widget.Material3.CardView.Filled">
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.HeadlineLarge" android:textStyle="bold" android:textColor="?white" android:gravity="center" android:background="@color/icon_amoled" android:layout_width="match_parent" android:layout_height="match_parent" android:text="M" />
+                </com.google.android.material.card.MaterialCardView>
+                <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16.0dp">
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.TitleLarge" android:textColor="?colorOnSurface" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Mayur Chauhan" />
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textColor="?colorTertiaryFixed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Creative Contributor" />
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="?colorOnSurfaceVariant" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="The spark of originality adding life, flair, and out-of-the-box thinking to every feature." />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:backgroundTint="@color/bottom_bg_amoled" app:cardCornerRadius="24.0dp" style="@style/Widget.Material3.CardView.Elevated">
+            <LinearLayout android:orientation="horizontal" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.google.android.material.card.MaterialCardView android:layout_width="64.0dp" android:layout_height="64.0dp" app:cardCornerRadius="32.0dp" style="@style/Widget.Material3.CardView.Filled">
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.HeadlineLarge" android:textStyle="bold" android:textColor="?white" android:gravity="center" android:background="@color/icon_amoled" android:layout_width="match_parent" android:layout_height="match_parent" android:text="Z" />
+                </com.google.android.material.card.MaterialCardView>
+                <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16.0dp">
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.TitleLarge" android:textColor="?colorOnSurface" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Zuhair Machhaliya" />
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textColor="?colorSecondaryFixed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="UI Assistant &amp; Tester" />
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="?colorOnSurfaceVariant" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="The detail detective catching the tiniest glitches and polishing the user experience to perfection." />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView android:textAppearance="@style/TextAppearance.Material3.TitleLarge" android:textColor="?white" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="Our Commitment" android:textAllCaps="true" android:fontFamily="@font/cq_mono" />
+        <View android:background="?white40" android:layout_width="80.0dp" android:layout_height="2.0dp" android:layout_marginBottom="16.0dp" />
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp" android:backgroundTint="@color/bottom_bg_amoled" app:cardCornerRadius="24.0dp" style="@style/Widget.Material3.CardView.Elevated">
+            <LinearLayout android:orientation="vertical" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textAppearance="@style/TextAppearance.Material3.BodyLarge" android:textColor="?white40" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Privacy by default. Regular, meaningful updates. Widgets that stay fast, readable and consistent across launchers and wallpapers — with a refined glass style edge." android:lineSpacingMultiplier="1.2" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp">
+            <com.google.android.material.button.MaterialButton android:textColor="@color/Purple" android:id="@id/about_support_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Support Us" android:textAllCaps="false" android:layout_marginEnd="16.0dp" android:paddingHorizontal="24.0dp" app:iconGravity="textStart" app:strokeColor="@color/Purple" style="@style/Widget.Material3.Button.OutlinedButton" />
+            <com.google.android.material.button.MaterialButton android:id="@id/about_rate_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Rate Us" android:textAllCaps="false" android:backgroundTint="@color/Purple" android:paddingHorizontal="24.0dp" app:iconGravity="textStart" style="@style/Widget.Material3.Button.TonalButton" />
+        </LinearLayout>
+        <TextView android:textAppearance="@style/TextAppearance.Material3.BodyLarge" android:textStyle="italic" android:textColor="?white40" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Thank you for being part of our journey!" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

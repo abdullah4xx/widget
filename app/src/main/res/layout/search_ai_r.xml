@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:gravity="center" android:id="@id/search_main_sq_view" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/background_image_improve" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_bg2" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_for_all" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_border" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_with_border" android:layout_centerInParent="true" />
+    <LinearLayout android:orientation="horizontal" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:weightSum="2.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:weightSum="2.0" android:layout_weight="1.0">
+            <RelativeLayout android:id="@id/chatgpt" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="2.0" android:layout_alignParentTop="true" android:layout_alignParentEnd="true">
+                <ImageView android:id="@id/searchmain2" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/gradiant_bg" android:layout_centerInParent="true" />
+                <ImageView android:id="@id/searchmain" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/chat_gpt_icon" android:layout_centerInParent="true" />
+            </RelativeLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:weightSum="2.0" android:layout_weight="1.0">
+            <RelativeLayout android:id="@id/chatgpt_text_only" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true">
+                <ImageView android:id="@id/chatgpt_text_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_for_all_r22" android:layout_centerInParent="true" />
+                <ImageView android:id="@id/chatgpt_text" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/chatgpt_only_voice22" android:layout_centerInParent="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/chatgpt_voice_only" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true">
+                <ImageView android:id="@id/chatgpt_voice_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_for_all_r22" android:layout_centerInParent="true" />
+                <ImageView android:id="@id/chatgpt_voice" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/chatgpt_only_text_icon22" android:layout_centerInParent="true" />
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

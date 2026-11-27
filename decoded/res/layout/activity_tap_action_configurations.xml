@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/main" android:background="@color/main_bg_amoled" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/appBarLayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="0.0dp" android:backgroundTint="@android:color/transparent" app:layout_constraintTop_toTopOf="parent" app:liftOnScroll="false" app:liftOnScrollColor="@android:color/transparent">
+        <com.google.android.material.appbar.MaterialToolbar android:id="@id/toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize">
+            <com.google.android.material.textview.MaterialTextView android:textSize="20.0dp" android:textColor="?white" android:layout_gravity="center" android:id="@id/custom_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tap Actions" android:textAllCaps="true" android:fontFamily="@font/cq_mono" />
+        </com.google.android.material.appbar.MaterialToolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.core.widget.NestedScrollView android:padding="16.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="0.0dp" android:overScrollMode="never" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/appBarLayout">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:spacing="16.0dp">
+            <com.google.android.material.card.MaterialCardView android:id="@id/description_card" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:backgroundTint="@color/bottom_bg_amoled" app:cardCornerRadius="24.0dp" app:strokeWidth="0.0dp" style="@style/Widget.Material3.CardView.Elevated">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <ImageView android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/ic_info" app:tint="@color/icon_amoled" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="16.0dp">
+                        <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Widget Tap Actions" />
+                        <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="@color/white40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Configure what happens when you tap on different widget types" android:alpha="0.8" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:id="@id/widget_app_card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:backgroundTint="@color/bottom_bg_amoled" app:cardCornerRadius="24.0dp" app:strokeWidth="0.0dp" style="@style/Widget.Material3.CardView.Elevated">
+                <LinearLayout android:orientation="horizontal" android:id="@id/widget_app_option" android:background="?selectableItemBackground" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <ImageView android:layout_width="26.0dp" android:layout_height="26.0dp" android:layout_marginTop="5.0dp" android:src="@drawable/clock_set" app:tint="@color/icon_amoled" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="16.0dp" android:layout_marginEnd="8.0dp">
+                        <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Clock Widgets Tap Action" />
+                        <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="@color/white40" android:id="@id/selected_app_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="Default (Auto Clock)" android:alpha="0.8" />
+                    </LinearLayout>
+                    <ImageView android:layout_gravity="center_vertical" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_add" app:tint="@color/white40" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:id="@id/calendar_app_card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:backgroundTint="@color/bottom_bg_amoled" app:cardCornerRadius="24.0dp" app:strokeWidth="0.0dp" style="@style/Widget.Material3.CardView.Elevated">
+                <LinearLayout android:orientation="horizontal" android:id="@id/calendar_app_option" android:background="?selectableItemBackground" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <ImageView android:layout_width="26.0dp" android:layout_height="26.0dp" android:layout_marginTop="5.0dp" android:src="@drawable/ic_calendar" app:tint="@color/icon_amoled" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="16.0dp" android:layout_marginEnd="8.0dp">
+                        <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Calendar Widgets Tap Action" />
+                        <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="@color/white40" android:id="@id/selected_calendar_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="Default (Auto Calendar)" android:alpha="0.8" />
+                    </LinearLayout>
+                    <ImageView android:layout_gravity="center_vertical" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_add" app:tint="@color/white40" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:id="@id/calc_app_card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:backgroundTint="@color/bottom_bg_amoled" app:cardCornerRadius="24.0dp" app:strokeWidth="0.0dp" style="@style/Widget.Material3.CardView.Elevated">
+                <LinearLayout android:orientation="horizontal" android:id="@id/calc_app_option" android:background="?selectableItemBackground" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <ImageView android:layout_width="26.0dp" android:layout_height="26.0dp" android:layout_marginTop="5.0dp" android:src="@drawable/ic_calculator" app:tint="@color/icon_amoled" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="16.0dp" android:layout_marginEnd="8.0dp">
+                        <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Calculator Widgets Tap Action" />
+                        <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="@color/white40" android:id="@id/selected_calc_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="Default (Auto Calculator)" android:alpha="0.8" />
+                    </LinearLayout>
+                    <ImageView android:layout_gravity="center_vertical" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_add" app:tint="@color/white40" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:id="@id/gallery_app_card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:backgroundTint="@color/bottom_bg_amoled" app:cardCornerRadius="24.0dp" app:strokeWidth="0.0dp" style="@style/Widget.Material3.CardView.Elevated">
+                <LinearLayout android:orientation="horizontal" android:id="@id/gallery_app_option" android:background="?selectableItemBackground" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <ImageView android:layout_width="26.0dp" android:layout_height="26.0dp" android:layout_marginTop="5.0dp" android:src="@drawable/ic_gallery" app:tint="@color/icon_amoled" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="16.0dp" android:layout_marginEnd="8.0dp">
+                        <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Gallery Widgets Tap Action" />
+                        <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="@color/white40" android:id="@id/selected_gallery_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="Default (Auto Gallery)" android:alpha="0.8" />
+                    </LinearLayout>
+                    <ImageView android:layout_gravity="center_vertical" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_add" app:tint="@color/white40" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:id="@id/tiktok_app_card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:backgroundTint="@color/bottom_bg_amoled" app:cardCornerRadius="24.0dp" app:strokeWidth="0.0dp" style="@style/Widget.Material3.CardView.Elevated">
+                <LinearLayout android:orientation="horizontal" android:id="@id/tiktok_app_option" android:background="?selectableItemBackground" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <ImageView android:layout_width="26.0dp" android:layout_height="26.0dp" android:layout_marginTop="5.0dp" android:src="@drawable/ic_tiktok" app:tint="@color/icon_amoled" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="16.0dp" android:layout_marginEnd="8.0dp">
+                        <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TikTok Widgets Tap Action" />
+                        <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="@color/white40" android:id="@id/selected_tiktok_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="Default (TikTok)" android:alpha="0.8" />
+                    </LinearLayout>
+                    <ImageView android:layout_gravity="center_vertical" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_add" app:tint="?colorOnSurfaceVariant" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

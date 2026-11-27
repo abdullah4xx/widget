@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:id="@id/widget_container" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/background_image_improve" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_bg_20" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounder_glow_bg8_36" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_border" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounder_glow_bg_border" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/background_truth_dare" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/bottle_image" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/bottle" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/spin_overlay" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/spin_initial_state" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/result_image" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true" />
+</RelativeLayout>

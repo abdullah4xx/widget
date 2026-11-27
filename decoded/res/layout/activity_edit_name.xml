@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/main" android:background="@color/main_bg_amoled" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="16.0dp" app:cardBackgroundColor="@color/bottom_bg_amoled" app:cardCornerRadius="28.0dp" app:cardElevation="4.0dp">
+        <LinearLayout android:orientation="vertical" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center" android:background="@drawable/circle_background" android:padding="16.0dp" android:layout_width="80.0dp" android:layout_height="80.0dp" android:layout_marginBottom="24.0dp" android:src="@drawable/ic_person" app:tint="@color/icon_amoled" />
+            <TextView android:textSize="24.0dp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp" android:text="Owner Name" android:textAlignment="center" />
+            <com.google.android.material.textfield.TextInputLayout android:id="@id/nameInputLayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="      Owner Name" app:boxStrokeColor="@color/icon_amoled" app:hintTextColor="@color/icon_amoled" app:startIconDrawable="@drawable/ic_person" app:startIconTint="@color/icon_amoled" style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText android:textColor="@color/white" android:textColorHint="@color/white40" android:id="@id/nameInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:inputType="textPersonName" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.button.MaterialButton android:textSize="16.0dp" android:textColor="@color/white" android:id="@id/saveButton" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginTop="24.0dp" android:text="Save" android:backgroundTint="@color/Purple" app:cornerRadius="16.0dp" app:icon="@drawable/ic_save" app:iconTint="@color/white" style="@style/Widget.Material3.Button.ElevatedButton" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

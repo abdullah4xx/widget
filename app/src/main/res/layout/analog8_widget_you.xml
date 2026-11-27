@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:gravity="center" android:id="@id/layout_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <RelativeLayout android:gravity="center" android:id="@id/upper_bg" android:background="@drawable/upper_bg_25" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:gravity="center" android:id="@id/hour_25" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageView android:gravity="center" android:id="@id/minute_25" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center" android:id="@id/lower_bg" android:background="@drawable/lower_bg_25" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:gravity="center" android:id="@id/date25" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageView android:gravity="center" android:id="@id/day25" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </RelativeLayout>
+</RelativeLayout>

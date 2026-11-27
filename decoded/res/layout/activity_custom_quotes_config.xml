@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/main" android:background="@color/main_bg_amoled" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/app_bar_layout" android:background="@color/bottom_bg_amoled" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp">
+        <com.google.android.material.appbar.MaterialToolbar android:id="@id/toolbar" android:layout_width="match_parent" android:layout_height="?actionBarSize" app:navigationIcon="@drawable/ic_back">
+            <com.google.android.material.textview.MaterialTextView android:textSize="22.0sp" android:textColor="@color/white" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Custom Quotes" app:fontFamily="@font/poppins_regular" />
+        </com.google.android.material.appbar.MaterialToolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+    <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" app:cardBackgroundColor="@color/bottom_bg_amoled" app:cardCornerRadius="12.0dp" app:cardElevation="2.0dp">
+            <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textAppearance="?textAppearanceHeadline6" android:textColor="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/change_interval" />
+                <TextView android:textAppearance="?textAppearanceBody2" android:textColor="@color/white40" android:id="@id/intervalText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/interval_hours" />
+                <com.google.android.material.slider.Slider android:id="@id/intervalSlider" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" android:stepSize="30.0" android:valueFrom="30" android:valueTo="1440" app:haloColor="@color/icon_amoled" app:thumbColor="@color/icon_amoled" app:tickColorActive="@color/icon_amoled" app:tickColorInactive="@color/white40" app:trackColorActive="@color/icon_amoled" app:trackColorInactive="#282a2d" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp">
+            <com.google.android.material.button.MaterialButton android:textColor="@color/white" android:id="@id/saveButton" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Save" android:layout_weight="1.0" android:textAllCaps="false" android:layout_marginEnd="8.0dp" android:backgroundTint="@color/Purple" app:cornerRadius="14.0dp" />
+            <com.google.android.material.button.MaterialButton android:textColor="@color/white" android:id="@id/addQuoteFab" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Add Quotes" android:layout_weight="1.0" android:textAllCaps="false" android:layout_marginStart="8.0dp" android:backgroundTint="@color/Purple" app:cornerRadius="14.0dp" />
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/quotesRecyclerView" android:paddingBottom="16.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

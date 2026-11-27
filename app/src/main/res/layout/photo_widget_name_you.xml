@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:id="@id/update_widget_name" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/background_image_improve" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_bg2" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_for_all" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_border" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_with_border" android:layout_centerInParent="true" />
+    <RelativeLayout android:id="@id/mar" android:background="@drawable/image_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_centerHorizontal="true">
+        <ImageView android:id="@id/widgetImage" android:background="@drawable/rounded_for_red_only_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerCrop" android:layout_centerInParent="true" android:contentDescription="Selected photo" android:clipToOutline="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/date_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    <ImageView android:id="@id/date_photo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    <ImageView android:layout_gravity="center|bottom" android:id="@id/date_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+</RelativeLayout>

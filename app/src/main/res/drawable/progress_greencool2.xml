@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="389.0dp" android:width="389.0dp" android:viewportWidth="389.0" android:viewportHeight="389.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$progress_greencool2__0" android:pathData="M60,0L329,0A60,60 0,0 1,389 60L389,329A60,60 0,0 1,329 389L60,389A60,60 0,0 1,0 329L0,60A60,60 0,0 1,60 0z" />
+    <path android:fillColor="#fff" android:pathData="M329,2a58.07,58.07 0,0 1,58 58V329a58.07,58.07 0,0 1,-58 58H60A58.07,58.07 0,0 1,2 329V60A58.07,58.07 0,0 1,60 2H329m0,-2H60A60,60 0,0 0,0 60V329a60,60 0,0 0,60 60H329a60,60 0,0 0,60 -60V60A60,60 0,0 0,329 0Z" android:strokeAlpha="0.35" android:fillAlpha="0.35" />
+    <path android:fillColor="#fff" android:pathData="M104.89,139.65a22.44,22.44 0,1 1,22.44 22.45A22.44,22.44 0,0 1,104.89 139.65ZM284.43,139.65A22.45,22.45 0,1 1,262 117.21,22.45 22.45,0 0,1 284.43,139.65ZM282.43,229.42c-19.24,33.27 -51.24,52.37 -87.76,52.37s-68.51,-19.08 -87.75,-52.37a15,15 0,1 1,25.25 -16c0.22,0.35 0.44,0.72 0.63,1.09 14,24.15 35.93,37.41 61.87,37.41s47.89,-13.28 61.84,-37.41a15,15 0,1 1,25.92 15Z" />
+</vector>

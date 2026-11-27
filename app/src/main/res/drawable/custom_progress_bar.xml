@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <layer-list>
+            <item android:id="@android:id/background">
+                <shape>
+                    <solid android:color="#32ffffff" />
+                    <corners android:radius="13.0dp" />
+                </shape>
+            </item>
+            <item android:id="@android:id/progress">
+                <scale android:scaleWidth="100%">
+                    <shape>
+                        <solid android:color="?white" />
+                        <corners android:radius="13.0dp" />
+                    </shape>
+                </scale>
+            </item>
+        </layer-list>
+    </item>
+</selector>

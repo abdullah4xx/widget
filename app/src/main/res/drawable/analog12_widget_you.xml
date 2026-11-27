@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="389.0dp" android:width="389.0dp" android:viewportWidth="389.0" android:viewportHeight="389.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$analog12_widget_you__0" android:pathData="M194.5,194.5m-194.5,0a194.5,194.5 0,1 1,389 0a194.5,194.5 0,1 1,-389 0" />
+    <path android:fillColor="#000000" android:pathData="M194.5,2A192.45,192.45 0,0 1,330.62 330.62a192.5,192.5 0,1 1,-211 -313.49A191.24,191.24 0,0 1,194.5 2m0,-2C87.08,0 0,87.08 0,194.5S87.08,389 194.5,389 389,301.92 389,194.5 301.92,0 194.5,0Z" android:strokeAlpha="0.35" />
+    <path android:fillColor="#fff" android:pathData="M194.5,194.5m-111.1,0a111.1,111.1 0,1 1,222.2 0a111.1,111.1 0,1 1,-222.2 0" android:strokeAlpha="0.25" android:fillAlpha="0.15" />
+    <path android:fillColor="#fff" android:pathData="M194.5,67.39m-16.01,0a16.01,16.01 0,1 1,32.02 0a16.01,16.01 0,1 1,-32.02 0" />
+    <path android:fillColor="#1283ff" android:pathData="M188.72,180.94 L150,158.57c-4.59,-2.65 -10.29,-1.37 -12.74,2.87s-0.7,9.81 3.89,12.46l38.75,22.37a14.75,14.75 0,1 0,8.85 -15.33Z" />
+    <path android:fillColor="#fff" android:pathData="M208.82,191l80.39,-46.41a4.11,4.11 0,0 0,-4.11 -7.13l-80.4,46.42a14.74,14.74 0,1 0,4.12 7.12Z" />
+</vector>

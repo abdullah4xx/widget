@@ -1,0 +1,139 @@
+.class public abstract Lu44;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lzk1;
+.implements Lch1;
+.implements Ljava/io/Closeable;
+
+
+# instance fields
+.field public final n:Lyk1;
+
+.field public final o:Lxj1;
+
+
+# direct methods
+.method public constructor <init>(Lyk1;Lxj1;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lyk1;",
+            "Lxj1;",
+            ")V"
+        }
+    .end annotation
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lu44;->n:Lyk1;
+
+    iput-object p2, p0, Lu44;->o:Lxj1;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final G()V
+    .locals 1
+
+    iget-object v0, p0, Lu44;->n:Lyk1;
+
+    check-cast v0, Lt44;
+
+    iget-object v0, v0, Lt44;->o:Llv0;
+
+    invoke-virtual {v0, p0}, Llv0;->h(Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public final a(Lnh2;Ljava/lang/String;)V
+    .locals 2
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const-string v0, "NORMAL"
+
+    invoke-virtual {p2, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result p2
+
+    if-nez p2, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    iget-object p2, p1, Lnh2;->a:Lkh2;
+
+    iget-object v0, p1, Lnh2;->b:Ljava/lang/String;
+
+    iget-object v1, p1, Lnh2;->c:Ljava/lang/String;
+
+    iget-object p1, p1, Lnh2;->e:Ljava/lang/Object;
+
+    invoke-virtual {p0, p2, v0, v1, p1}, Lu44;->m(Lkh2;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)Lz13;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_1
+
+    iget-object p0, p0, Lu44;->o:Lxj1;
+
+    invoke-static {p0, p1}, Li7;->C(Lxj1;Lz13;)V
+
+    :cond_1
+    :goto_0
+    return-void
+.end method
+
+.method public final b(Lkh2;Ljava/lang/String;)V
+    .locals 1
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const-string v0, "NORMAL"
+
+    invoke-virtual {p2, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result p2
+
+    if-nez p2, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-virtual {p0, p1}, Lu44;->g(Lkh2;)V
+
+    return-void
+.end method
+
+.method public final close()V
+    .locals 1
+
+    iget-object v0, p0, Lu44;->n:Lyk1;
+
+    check-cast v0, Lt44;
+
+    iget-object v0, v0, Lt44;->o:Llv0;
+
+    invoke-virtual {v0, p0}, Llv0;->g(Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public abstract g(Lkh2;)V
+.end method
+
+.method public abstract m(Lkh2;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)Lz13;
+.end method

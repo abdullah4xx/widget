@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider android:description="@string/ear_buds" android:minWidth="110.0dp" android:minHeight="110.0dp" android:updatePeriodMillis="86400000" android:initialLayout="@layout/ear_buds_battery" android:resizeMode="horizontal|vertical" android:initialKeyguardLayout="@layout/ear_buds_battery" android:widgetCategory="home_screen|keyguard" android:previewLayout="@layout/ear_buds_battery" android:targetCellWidth="2" android:targetCellHeight="2"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

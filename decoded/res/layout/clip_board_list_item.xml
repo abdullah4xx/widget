@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:theme="@style/AppTheme.Overlay" android:orientation="vertical" android:id="@id/item_root" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:paddingTop="2.0dp" android:paddingBottom="2.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="5.0dp" android:paddingEnd="4.0dp">
+        <TextView android:textSize="12.0dp" android:textColor="?white" android:ellipsize="end" android:gravity="center" android:id="@id/note_item_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="5" android:textAlignment="center" android:layout_marginStart="7.0dp" />
+    </LinearLayout>
+    <ImageView android:background="#27ffffff" android:layout_width="match_parent" android:layout_height="1.0dp" />
+</LinearLayout>

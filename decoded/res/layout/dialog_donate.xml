@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:background="?bg" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:paddingTop="24.0dp" android:paddingRight="24.0dp" android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="24.0dp">
+        <TextView android:textAppearance="@style/TextAppearance.Material3.HeadlineSmall" android:textSize="19.0dp" android:textStyle="bold" android:textColor="?fontMain" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Support the Development" android:textAlignment="center" android:letterSpacing="0.03" />
+        <TextView android:textAppearance="@style/TextAppearance.Material3.BodyLarge" android:textSize="15.0dp" android:textColor="?fontMain" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="Pick your treat to support us." android:textAlignment="center" />
+        <com.google.android.material.card.MaterialCardView android:id="@id/chocolateCard" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:checkable="true" android:elevation="0.0dp" android:backgroundTint="?bg2" app:cardCornerRadius="16.0dp" style="@style/Widget.Material3.CardView.Elevated">
+            <LinearLayout android:orientation="horizontal" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/rate_app" app:tint="?red" />
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="16.0dp">
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textColor="?fontMain" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Rate the App" />
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="?fontMain" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="$0" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:id="@id/coffeeCard" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:checkable="true" android:elevation="0.0dp" android:backgroundTint="?bg2" app:cardCornerRadius="16.0dp" style="@style/Widget.Material3.CardView.Elevated">
+            <LinearLayout android:orientation="horizontal" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_coffee" app:tint="?red" />
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="16.0dp">
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textColor="?fontMain" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Buy me a Coffee" />
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="?fontMain" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="$1.99" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:id="@id/pizzaCard" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:checkable="true" android:elevation="0.0dp" android:backgroundTint="?bg2" app:cardCornerRadius="16.0dp" style="@style/Widget.Material3.CardView.Elevated">
+            <LinearLayout android:orientation="horizontal" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_pizza" app:tint="?red" />
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="16.0dp">
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textColor="?fontMain" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Buy me a Pizza" />
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="?fontMain" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="$3.99" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:id="@id/dinnerCard" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:checkable="true" android:elevation="0.0dp" android:backgroundTint="?bg2" app:cardCornerRadius="16.0dp" style="@style/Widget.Material3.CardView.Elevated">
+            <LinearLayout android:orientation="horizontal" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_dinner" app:tint="?red" />
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="16.0dp">
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textColor="?fontMain" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Buy me a Dinner" />
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="?fontMain" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="$9.99" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

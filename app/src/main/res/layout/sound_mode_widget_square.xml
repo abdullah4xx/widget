@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme" android:id="@id/root_main" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/background_image_improve" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_bg2" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_for_all" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_border" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_with_border" android:layout_centerInParent="true" />
+    <RelativeLayout android:padding="16.5dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:gravity="center" android:id="@id/silent_bg" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_alignParentStart="true">
+            <ImageView android:id="@id/silent_area_main1" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_inactive_silent" />
+            <ImageView android:id="@id/silent_area_main" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/ic_silent_inactive" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/vibrate_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentEnd="true">
+            <ImageView android:id="@id/vibrate_area_main1" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_inactive_silent" />
+            <ImageView android:id="@id/vibrate_area_main" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_vibrate_inactive" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/normal_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true">
+            <ImageView android:id="@id/normal_area_main1" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_inactive_silent" />
+            <ImageView android:id="@id/normal_area_main" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_normal_inactive" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

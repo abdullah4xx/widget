@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="170.0dp" android:width="170.0dp" android:viewportWidth="170.0" android:viewportHeight="170.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$sound_widget_provider__0" android:pathData="M85,85m-85,0a85,85 0,1 1,170 0a85,85 0,1 1,-170 0" />
+    <path android:fillColor="#fff" android:pathData="M85,85m-71.44,0a71.44,71.44 0,1 1,142.88 0a71.44,71.44 0,1 1,-142.88 0" android:strokeAlpha="0.25" android:fillAlpha="0.25" />
+    <path android:fillColor="#fff" android:pathData="M85,85m-60.66,0a60.66,60.66 0,1 1,121.32 0a60.66,60.66 0,1 1,-121.32 0" android:strokeAlpha="0.4" android:fillAlpha="0.4" />
+    <path android:fillColor="#ff000000" android:pathData="M85,85m-49.89,0a49.89,49.89 0,1 1,99.78 0a49.89,49.89 0,1 1,-99.78 0" />
+    <path android:fillColor="#fff" android:pathData="M73.72,78.66h-8.6L65.12,91.34h8.6l9,9.06 2.39,2.39L85.11,67.22L82.78,69.6ZM81.35,93.57 L75.35,87.57L68.94,87.57v-5L75.3,82.57l0.18,-0.18 5.87,-5.87Z" />
+    <path android:fillColor="#fff" android:pathData="M89.55,66.15v3.74a15.64,15.64 0,0 1,0 30.22v3.74a19.28,19.28 0,0 0,0 -37.7Z" />
+    <path android:fillColor="#fff" android:pathData="M95.9,85a10.4,10.4 0,0 0,-6.35 -9.57V94.57A10.4,10.4 0,0 0,95.9 85Z" />
+</vector>

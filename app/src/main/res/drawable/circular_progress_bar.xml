@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:left="8.0dp" android:top="8.0dp" android:right="8.0dp" android:bottom="8.0dp">
+        <shape android:shape="oval">
+            <solid android:color="@android:color/transparent" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="ring" android:innerRadiusRatio="3.2" android:thicknessRatio="5.5" android:useLevel="false">
+            <solid android:color="@android:color/transparent" />
+        </shape>
+    </item>
+    <item android:id="@android:id/progress">
+        <shape android:shape="ring" android:innerRadiusRatio="3.2" android:thicknessRatio="5.5" android:useLevel="true">
+            <gradient android:startColor="?white40" android:endColor="?white40" android:type="sweep" android:centerColor="?white40" />
+        </shape>
+    </item>
+</layer-list>

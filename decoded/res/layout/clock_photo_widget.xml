@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:id="@id/photo_square" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/background_image_improve" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_bg2" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_for_all" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_border" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_with_border" android:layout_centerInParent="true" />
+    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" />
+    <RelativeLayout android:gravity="center|bottom" android:id="@id/hh_bg" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/hh_mm" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center|top" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/widgetImage" android:background="@drawable/rounded_red_for_photo" android:layout_width="match_parent" android:layout_height="wrap_content" android:scaleType="centerCrop" android:layout_alignParentTop="true" android:contentDescription="Selected photo" android:clipToOutline="true" />
+        <ImageView android:id="@id/widgetImageUpper" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/rounded_red_for_photo" android:scaleType="centerCrop" android:layout_alignParentTop="true" android:contentDescription="Selected photo" android:clipToOutline="true" />
+    </RelativeLayout>
+</RelativeLayout>

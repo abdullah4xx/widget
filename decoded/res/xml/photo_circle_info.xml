@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider android:description="@string/photo" android:minWidth="110.0dp" android:minHeight="110.0dp" android:updatePeriodMillis="86400000" android:initialLayout="@layout/photo_circle_you" android:configure="com.appslab.darkglass.widgets.activities.PhotoActivityCircle" android:resizeMode="horizontal|vertical" android:initialKeyguardLayout="@layout/photo_circle_you" android:widgetCategory="home_screen|keyguard" android:widgetFeatures="reconfigurable" android:previewLayout="@layout/photo_circle_yous" android:targetCellWidth="2" android:targetCellHeight="2"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

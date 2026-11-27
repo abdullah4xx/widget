@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/appBarLayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="0.0dp" android:backgroundTint="@android:color/transparent" app:layout_constraintTop_toTopOf="parent" app:liftOnScroll="false" app:liftOnScrollColor="@android:color/transparent">
+        <FrameLayout android:id="@id/title_container" android:layout_width="match_parent" android:layout_height="?actionBarSize" app:layout_scrollFlags="scroll|enterAlways|snap">
+            <com.google.android.material.appbar.MaterialToolbar android:id="@id/toolbar" android:layout_width="match_parent" android:layout_height="match_parent" android:minHeight="?actionBarSize">
+                <com.google.android.material.textview.MaterialTextView android:textSize="22.0dp" android:textColor="?white" android:layout_gravity="center" android:id="@id/custom_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Wallpapers" android:textAllCaps="true" android:fontFamily="@font/cq_mono" />
+            </com.google.android.material.appbar.MaterialToolbar>
+        </FrameLayout>
+        <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/categories_recycler" android:paddingBottom="12.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="8.0dp" android:paddingEnd="8.0dp" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <com.appslab.darkglass.widgets.componants.PullToRefreshLayout android:id="@id/swipe_refresh_layout" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/wallpapers_recycler" android:paddingBottom="96.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="8.0dp" android:paddingEnd="8.0dp" />
+    </com.appslab.darkglass.widgets.componants.PullToRefreshLayout>
+    <FrameLayout android:id="@id/loading_container" android:background="@color/main_bg_amoled" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <com.google.android.material.loadingindicator.LoadingIndicator android:layout_gravity="center" android:id="@id/progress_circular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminate="true" app:indicatorColor="@color/Purple" app:indicatorSize="60.0dp" />
+    </FrameLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

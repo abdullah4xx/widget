@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider android:description="@string/weather" android:minWidth="110.0dp" android:minHeight="110.0dp" android:updatePeriodMillis="86400000" android:initialLayout="@layout/weather_simple_provider_r" android:configure="com.appslab.darkglass.widgets.activities.WeatherConfigActivity" android:resizeMode="horizontal|vertical" android:initialKeyguardLayout="@layout/weather_simple_provider_r" android:widgetCategory="home_screen|keyguard" android:widgetFeatures="reconfigurable" android:previewLayout="@layout/weather_simple_providers_r" android:targetCellWidth="2" android:targetCellHeight="2"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

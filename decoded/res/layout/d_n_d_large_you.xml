@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:id="@id/test_patan" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/background_image_improve" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_bg_20" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_imageDup" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/inactive_bg" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_border" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounder_glow_bg_border2" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/active_bg" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/dnd_icon_view" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/dnd_large" android:layout_centerInParent="true" />
+</RelativeLayout>

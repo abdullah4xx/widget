@@ -1,0 +1,126 @@
+[
+    {
+        "id": 1,
+        "fact": "Some snakes give birth, others lay eggs."
+    },
+    {
+        "id": 2,
+        "fact": "Water bears (tardigrades) can survive boiling and freezing."
+    },
+    {
+        "id": 3,
+        "fact": "Cats can rotate their ears 180 degrees."
+    },
+    {
+        "id": 4,
+        "fact": "Your nails grow faster on your dominant hand."
+    },
+    {
+        "id": 5,
+        "fact": "The sound of a whip is a mini sonic boom."
+    },
+    {
+        "id": 6,
+        "fact": "Reindeer eyes change color with seasons."
+    },
+    {
+        "id": 7,
+        "fact": "The only letter not in U.S. state names is \"Q.\""
+    },
+    {
+        "id": 8,
+        "fact": "Cows can walk up stairs but not down."
+    },
+    {
+        "id": 9,
+        "fact": "A bolt of lightning lasts less than a second — but lights the sky for miles."
+    },
+    {
+        "id": 10,
+        "fact": "Some insects can survive in space."
+    },
+    {
+        "id": 11,
+        "fact": "The longest living cell in the human body is a neuron."
+    },
+    {
+        "id": 12,
+        "fact": "Bamboo can grow up to 35 inches in a day."
+    },
+    {
+        "id": 13,
+        "fact": "Caterpillars dissolve into goo inside their cocoons."
+    },
+    {
+        "id": 14,
+        "fact": "The world's largest snowflake was 15 inches wide."
+    },
+    {
+        "id": 15,
+        "fact": "Moonbows are rainbows that happen at night."
+    },
+    {
+        "id": 16,
+        "fact": "Peacocks are male; peahens are female."
+    },
+    {
+        "id": 17,
+        "fact": "Earth's magnetic field flips every few hundred thousand years."
+    },
+    {
+        "id": 18,
+        "fact": "Otters have a pouch for their favorite rock."
+    },
+    {
+        "id": 19,
+        "fact": "A rainbow is actually a full circle — we just see half."
+    },
+    {
+        "id": 20,
+        "fact": "There are more atoms in a glass of water than stars in the universe."
+    },
+    {
+        "id": 21,
+        "fact": "The ocean is deeper than Mount Everest is tall."
+    },
+    {
+        "id": 22,
+        "fact": "Trees can communicate using chemical signals."
+    },
+    {
+        "id": 23,
+        "fact": "The skin renews itself every 28–40 days."
+    },
+    {
+        "id": 24,
+        "fact": "The average person blinks 4 million times a year."
+    },
+    {
+        "id": 25,
+        "fact": "Ketchup was once sold as medicine."
+    },
+    {
+        "id": 26,
+        "fact": "Lightning strikes Earth about 100 times per second."
+    },
+    {
+        "id": 27,
+        "fact": "A crocodile's brain is the size of a walnut."
+    },
+    {
+        "id": 28,
+        "fact": "Snails have 14,000 teeth."
+    },
+    {
+        "id": 29,
+        "fact": "Mosquitoes prefer people with type O blood."
+    },
+    {
+        "id": 30,
+        "fact": "Blue whales eat about 4 tons of krill daily."
+    },
+    {
+        "id": 31,
+        "fact": "The first computer virus was created in 1986."
+    }
+]

@@ -1,0 +1,2 @@
+.class public abstract Lvu4;
+.super Ljava/lang/Object;

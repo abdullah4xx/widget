@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="388.1875dp" android:width="265.95312dp" android:viewportWidth="265.96" android:viewportHeight="388.19"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/fixb" android:pathData="M60.37,0h60.55v181.3h-60.55V60.37H0L60.37,0Z" android:strokeWidth="0.0" />
+    <path android:fillColor="@color/fixb" android:pathData="M235.78,8.07c9.25,5.38 16.59,12.72 22.03,22.03 5.44,9.31 8.16,19.4 8.16,30.28s-2.72,21.15 -8.16,30.46c-5.44,9.31 -12.78,16.65 -22.03,22.03 -9.25,5.38 -19.37,8.07 -30.37,8.07h60.55v60.37h-120.93c0,-11 2.69,-21.12 8.07,-30.37 5.38,-9.25 12.72,-16.56 22.03,-21.94 9.31,-5.38 19.4,-8.07 30.28,-8.07v-60.55h-60.37c0,-10.88 2.69,-20.97 8.07,-30.28 5.38,-9.31 12.72,-16.65 22.03,-22.03 9.31,-5.38 19.4,-8.07 30.28,-8.07s21.12,2.69 30.37,8.07Z" android:strokeWidth="0.0" />
+    <path android:fillColor="@color/fixb" android:pathData="M60.37,267.26l60.55,-60.37v181.3h-60.55v-60.37H0l60.37,-60.55Z" android:strokeWidth="0.0" />
+    <path android:fillColor="@color/fixb" android:pathData="M265.96,206.89v60.37h-60.55c11,0 21.12,2.72 30.37,8.16 9.25,5.44 16.59,12.78 22.03,22.03 5.44,9.25 8.16,19.37 8.16,30.37s-2.72,20.97 -8.16,30.28c-5.44,9.31 -12.78,16.65 -22.03,22.03 -9.25,5.38 -19.37,8.07 -30.37,8.07v-60.37h-60.37v-120.93h120.93Z" android:strokeWidth="0.0" />
+    <path android:fillColor="@color/fixa" android:pathData="M0,60.37L60.37,0v60.37H0Z" android:strokeWidth="0.0" />
+    <path android:fillColor="@color/fixa" android:pathData="M205.41,120.93h60.55v60.37h-120.93c0,-11 2.69,-21.12 8.07,-30.37 5.38,-9.25 12.72,-16.56 22.03,-21.94 9.31,-5.38 19.4,-8.07 30.28,-8.07Z" android:strokeWidth="0.0" />
+    <path android:fillColor="@color/fixa" android:pathData="M60.37,388.19v-60.37h60.55v60.37h-60.55Z" android:strokeWidth="0.0" />
+    <path android:fillColor="@color/fixa" android:pathData="M205.41,267.26c11,0 21.12,2.72 30.37,8.16 9.25,5.44 16.59,12.78 22.03,22.03 5.44,9.25 8.16,19.37 8.16,30.37s-2.72,20.97 -8.16,30.28c-5.44,9.31 -12.78,16.65 -22.03,22.03 -9.25,5.38 -19.37,8.07 -30.37,8.07v-120.93Z" android:strokeWidth="0.0" />
+</vector>

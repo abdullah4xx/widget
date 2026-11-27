@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:id="@id/quoteTextWid" android:padding="0.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/background_image_improve" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_bg2" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_for_all" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_border" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_with_border" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/quotes" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_for_all_qu" />
+    <TextView android:textStyle="bold" android:textColor="@color/white" android:gravity="start" android:id="@id/quoteText" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="30.0dp" android:layout_marginBottom="14.0dp" android:text="Add your custom quote here" android:lineSpacingMultiplier="1.0" android:fontFamily="@font/product_med" android:layout_marginStart="18.0dp" android:layout_marginEnd="14.0dp" android:autoSizeTextType="uniform" android:autoSizeStepGranularity="1.0sp" android:autoSizeMinTextSize="8.0sp" android:autoSizeMaxTextSize="19.0sp" />
+    <TextView android:textColor="?bgColor3" android:gravity="end" android:id="@id/authorText" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" />
+</RelativeLayout>

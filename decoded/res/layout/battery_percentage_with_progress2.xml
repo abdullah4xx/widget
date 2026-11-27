@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme" android:id="@id/battery_t" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/background_image_improve" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_bg2" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_for_all" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_border" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_with_border" android:layout_centerInParent="true" />
+    <RelativeLayout android:gravity="start|top" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/betterypercentage" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="start|top" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/better_status" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </RelativeLayout>
+    <ImageView android:id="@id/battery_progress" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/battery_1" />
+    <ImageView android:id="@id/battery_progress_ring" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/battery_1_ring" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" />
+</RelativeLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:id="@id/root_view" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/background_image_improve" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_bg_20" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_border" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounder_glow_bg_border2" android:layout_centerInParent="true" />
+    <RelativeLayout android:id="@id/avatar_image_bg" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/avatar_image" android:background="@drawable/inactive_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:adjustViewBounds="true" android:layout_centerInParent="true" android:clipToOutline="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/call_icon" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/call_icon_4" />
+</RelativeLayout>

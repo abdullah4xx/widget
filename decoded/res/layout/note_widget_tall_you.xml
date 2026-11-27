@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:theme="@style/AppTheme.Overlay" android:orientation="vertical" android:id="@id/reminder_layout" android:background="@drawable/small_reminder_medium" android:layout_width="match_parent" android:layout_height="167.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/widget_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:layout_marginStart="10.0dp" />
+    <TextView android:textSize="14.0dp" android:textColor="?bgColorInVerse" android:id="@id/widget_content" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="-8.0dp" android:text="• Note content" android:lineSpacingExtra="2.0dp" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" />
+</LinearLayout>

@@ -1,0 +1,50 @@
+.class public final Lw13;
+.super La23;
+
+
+# static fields
+.field public static final c:Lw13;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 4
+
+    new-instance v0, Lw13;
+
+    const/4 v1, 0x2
+
+    const/4 v2, 0x1
+
+    const/4 v3, 0x0
+
+    invoke-direct {v0, v3, v1, v2}, La23;-><init>(III)V
+
+    sput-object v0, Lw13;->c:Lw13;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lq10;Lwh;Lh54;Lgn3;Lb23;)V
+    .locals 0
+
+    const/4 p0, 0x0
+
+    invoke-virtual {p1, p0}, Lq10;->c(I)Ljava/lang/Object;
+
+    move-result-object p0
+
+    const/4 p3, 0x1
+
+    invoke-virtual {p1, p3}, Lq10;->c(I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Lr81;
+
+    invoke-interface {p2, p1, p0}, Lwh;->j(Lr81;Ljava/lang/Object;)V
+
+    return-void
+.end method

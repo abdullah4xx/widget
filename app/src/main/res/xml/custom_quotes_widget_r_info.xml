@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider android:description="@string/quotes_and_facts" android:minWidth="110.0dp" android:minHeight="110.0dp" android:updatePeriodMillis="86400000" android:initialLayout="@layout/custom_quotes_widget_r" android:configure="com.appslab.darkglass.widgets.activities.CustomQuotesConfigActivityR" android:resizeMode="horizontal|vertical" android:initialKeyguardLayout="@layout/custom_quotes_widget_r" android:widgetCategory="home_screen|keyguard" android:widgetFeatures="reconfigurable" android:previewLayout="@layout/custom_s" android:targetCellWidth="2" android:targetCellHeight="2"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="70.0dp" android:layout_height="70.0dp">
+        <com.google.android.material.imageview.ShapeableImageView android:id="@id/category_image" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" app:shapeAppearanceOverlay="@style/CircleImageView" />
+        <View android:background="@drawable/category_shadow_overlay" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <View android:id="@id/selection_indicator" android:background="@drawable/category_selection_ring" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+    <TextView android:textSize="12.0sp" android:textColor="?white" android:ellipsize="end" android:id="@id/category_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:maxLines="1" android:fontFamily="@font/prod_sans_reg" />
+</LinearLayout>

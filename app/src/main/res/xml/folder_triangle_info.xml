@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider android:description="@string/folder" android:minWidth="110.0dp" android:minHeight="110.0dp" android:updatePeriodMillis="86400000" android:initialLayout="@layout/folder_triangle" android:configure="com.appslab.darkglass.widgets.activities.AppSelectionActivityTriangle" android:resizeMode="horizontal|vertical" android:initialKeyguardLayout="@layout/folder_triangle" android:widgetCategory="home_screen|keyguard" android:widgetFeatures="reconfigurable" android:previewLayout="@layout/folder_triangle_y" android:targetCellWidth="2" android:targetCellHeight="2"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

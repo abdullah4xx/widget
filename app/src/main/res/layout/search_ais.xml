@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:gravity="center" android:id="@id/search_main_sq_view" android:layout_width="167.0dp" android:layout_height="167.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/searchmain" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/chat_gpt_only" />
+    <RelativeLayout android:id="@id/voice_chatgpt_ai" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentEnd="true" />
+    <RelativeLayout android:id="@id/chatgpt_only_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" />
+    <RelativeLayout android:id="@id/chatgpt_only" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentStart="true" />
+</RelativeLayout>

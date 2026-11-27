@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/main" android:background="@color/main_bg_amoled" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/appBarLayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="0.0dp" android:backgroundTint="@android:color/transparent" app:liftOnScroll="false" app:liftOnScrollColor="@android:color/transparent">
+        <com.google.android.material.appbar.MaterialToolbar android:id="@id/toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize" app:navigationIcon="@drawable/ic_arrow_back" app:navigationIconTint="?white">
+            <com.google.android.material.textview.MaterialTextView android:textSize="20.0sp" android:textColor="?white" android:layout_gravity="center" android:id="@id/custom_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Size Controls" android:textAllCaps="true" android:fontFamily="@font/cq_mono" />
+        </com.google.android.material.appbar.MaterialToolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.core.widget.NestedScrollView android:paddingBottom="100.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.google.android.material.card.MaterialCardView android:id="@id/description_card" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:backgroundTint="@color/bottom_bg_amoled" app:cardCornerRadius="24.0dp" app:strokeWidth="0.0dp" style="@style/Widget.Material3.CardView.Elevated">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <ImageView android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/ic_info" app:tint="@color/icon_amoled" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="16.0dp">
+                        <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Widget Size Controls" />
+                        <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="@color/white40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Configure padding and size settings for different widget types" android:alpha="0.8" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:id="@id/widget_size_card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:backgroundTint="@color/bottom_bg_amoled" app:cardCornerRadius="24.0dp" app:strokeWidth="0.0dp" style="@style/Widget.Material3.CardView.Elevated">
+                <LinearLayout android:orientation="vertical" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp">
+                        <ImageView android:layout_width="26.0dp" android:layout_height="26.0dp" android:src="@drawable/ic_widgets" app:tint="@color/icon_amoled" />
+                        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="16.0dp">
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textColor="?white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2x2 Widget Padding Control" />
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="@color/white40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="helps fix scaling issues on specific devices." android:alpha="0.8" />
+                        </LinearLayout>
+                        <ImageView android:id="@id/info_btn" android:padding="9.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_info" app:tint="@color/icon_amoled" />
+                    </LinearLayout>
+                    <FrameLayout android:background="@drawable/widget_preview_backdrop" android:padding="16.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp">
+                        <FrameLayout android:layout_gravity="center" android:id="@id/heightThresholdPreviewHost" android:layout_width="150.0dp" android:layout_height="150.0dp" />
+                    </FrameLayout>
+                    <LinearLayout android:orientation="vertical" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp">
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp">
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.BodyLarge" android:textColor="?colorOnSurface" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Scaling (For Problematic Devices)" android:layout_weight="1.0" />
+                            <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Material3.BodyLarge" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/heightValueText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="48.0dp" android:text="120" />
+                        </LinearLayout>
+                        <com.google.android.material.slider.Slider android:value="120" android:id="@id/heightThresholdSlider" android:layout_width="match_parent" android:layout_height="wrap_content" android:stepSize="1.0" android:valueFrom="0" android:valueTo="240" app:haloColor="@color/icon_amoled" app:thumbColor="@color/icon_amoled" app:tickColorActive="@color/icon_amoled" app:tickColorInactive="@color/white55" app:trackColorActive="@color/icon_amoled" app:trackColorInactive="#282a2d" />
+                        <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="@color/white40" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="If the widget looks small, large, or cut off, adjust the value to 145 or 120." android:alpha="0.7" />
+                    </LinearLayout>
+                    <com.google.android.material.divider.MaterialDivider android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0dp" android:alpha="0.2" android:layout_marginVertical="16.0dp" app:dividerColor="?colorOutline" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp">
+                        <ImageView android:layout_width="26.0dp" android:layout_height="26.0dp" android:src="@drawable/ic_widgets" app:tint="@color/icon_amoled" />
+                        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="16.0dp">
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textColor="?white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Adjust Height for 2x1 &amp; 4x1" />
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="@color/white40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Adjust maximum height for oval shape widgets" android:alpha="0.8" />
+                        </LinearLayout>
+                        <ImageView android:id="@id/oval_widget_info_btn" android:padding="9.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_info" app:tint="@color/icon_amoled" />
+                    </LinearLayout>
+                    <FrameLayout android:background="@drawable/widget_preview_backdrop" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp">
+                        <FrameLayout android:layout_gravity="center" android:id="@id/ovalHeightPreviewHost" android:layout_width="160.0dp" android:layout_height="wrap_content" />
+                    </FrameLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp">
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.BodyLarge" android:textColor="?colorOnSurface" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Max Height" android:layout_weight="1.0" />
+                            <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Material3.BodyLarge" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/ovalWidgetHeightValueText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="48.0dp" android:text="72" />
+                        </LinearLayout>
+                        <com.google.android.material.slider.Slider android:value="72" android:id="@id/ovalWidgetHeightSlider" android:layout_width="match_parent" android:layout_height="wrap_content" android:stepSize="1.0" android:valueFrom="50" android:valueTo="100" app:haloColor="@color/icon_amoled" app:thumbColor="@color/icon_amoled" app:tickColorActive="@color/icon_amoled" app:tickColorInactive="@color/white55" app:trackColorActive="@color/icon_amoled" app:trackColorInactive="#282a2d" />
+                        <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="@color/white40" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Adjusts the widget’s maximum height." android:alpha="0.7" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:id="@id/widget1_margin_card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:backgroundTint="@color/bottom_bg_amoled" app:cardCornerRadius="24.0dp" app:strokeWidth="0.0dp" style="@style/Widget.Material3.CardView.Elevated">
+                <LinearLayout android:orientation="vertical" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp">
+                        <ImageView android:layout_width="26.0dp" android:layout_height="26.0dp" android:src="@drawable/ic_widgets" app:tint="@color/icon_amoled" />
+                        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="16.0dp">
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textColor="?white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Adjust Height for 2x2 &amp; 4x2" />
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="@color/white40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Adjust Height for 2X2 &amp; 4X2 Responsive Widgets" android:alpha="0.8" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <FrameLayout android:background="@drawable/widget_preview_backdrop" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp">
+                        <FrameLayout android:layout_gravity="center" android:id="@id/widget1MarginPreviewHost" android:layout_width="150.0dp" android:layout_height="150.0dp" />
+                    </FrameLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp">
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.BodyLarge" android:textColor="?colorOnSurface" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Margin Scale (0.00 – 0.20)" android:layout_weight="1.0" />
+                            <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Material3.BodyLarge" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/widget1MarginValueText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="48.0dp" android:text="0.00" />
+                        </LinearLayout>
+                        <com.google.android.material.slider.Slider android:value="0" android:id="@id/widget1MarginSlider" android:layout_width="match_parent" android:layout_height="wrap_content" android:stepSize="1.0" android:valueFrom="0" android:valueTo="20" app:haloColor="@color/icon_amoled" app:thumbColor="@color/icon_amoled" app:tickColorActive="@color/icon_amoled" app:tickColorInactive="@color/white55" app:trackColorActive="@color/icon_amoled" app:trackColorInactive="#282a2d" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <com.google.android.material.card.MaterialCardView android:layout_gravity="center|bottom" android:id="@id/bottom_action_bar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp" android:backgroundTint="#00ebbfbf" app:cardCornerRadius="32.0dp" app:cardElevation="20.0dp" app:strokeColor="#002a2a2a" app:strokeWidth="1.0dp">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="6.0dp" android:paddingVertical="6.0dp">
+            <com.google.android.material.button.MaterialButton android:textSize="15.0sp" android:textColor="#000000" android:id="@id/saveButton" android:layout_width="wrap_content" android:layout_height="54.0dp" android:minWidth="160.0dp" android:text="Save" android:textAllCaps="false" android:fontFamily="@font/cq_mono" android:backgroundTint="@color/icon_amoled" android:paddingHorizontal="24.0dp" app:cornerRadius="26.0dp" app:icon="@drawable/ic_check_bold" app:iconGravity="textStart" app:iconPadding="8.0dp" app:iconSize="20.0dp" app:iconTint="#000000" app:rippleColor="#30000000" />
+            <Space android:layout_width="4.0dp" android:layout_height="match_parent" />
+            <com.google.android.material.button.MaterialButton android:id="@id/resetButton" android:padding="0.0dp" android:layout_width="50.0dp" android:layout_height="50.0dp" android:insetTop="0.0dp" android:insetBottom="0.0dp" android:contentDescription="More options" android:backgroundTint="#252525" app:cornerRadius="26.0dp" app:icon="@drawable/ic_refresh" app:iconGravity="textStart" app:iconPadding="0.0dp" app:iconSize="24.0dp" app:iconTint="#cccccc" app:rippleColor="#20ffffff" style="@style/Widget.Material3.Button.TonalButton" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

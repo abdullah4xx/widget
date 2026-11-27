@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="8.0dp" android:backgroundTint="?black" app:cardCornerRadius="20.0dp" app:strokeColor="@color/bottom_bg_amoled" app:strokeWidth="0.0dp" style="?materialCardViewElevatedStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <ImageView android:layout_gravity="center" android:id="@id/widget_preview" android:padding="0.0dp" android:layout_width="145.0dp" android:layout_height="145.0dp" android:scaleType="centerInside" />
+        </FrameLayout>
+        <LinearLayout android:orientation="vertical" android:background="@color/bottom_bg_amoled" android:paddingTop="4.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="13.0dp" android:textStyle="normal" android:textColor="?white" android:gravity="center" android:id="@id/widget_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Widget Name" />
+            <TextView android:textSize="12.0dp" android:textColor="?white" android:gravity="center" android:id="@id/widget_size" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="1x1" android:alpha="0.9" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

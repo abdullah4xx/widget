@@ -1,0 +1,5 @@
+.class public interface abstract Lh81;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ln81;

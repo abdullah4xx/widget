@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:gravity="center" android:id="@id/widget_container" android:background="@drawable/step_test2" android:layout_width="167.0dp" android:layout_height="167.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

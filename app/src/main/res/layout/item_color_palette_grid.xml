@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:id="@id/palette_card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="4.0dp" android:backgroundTint="@android:color/transparent" app:cardCornerRadius="16.0dp" app:cardElevation="0.0dp" app:strokeWidth="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:id="@id/color_container" android:layout_width="match_parent" android:layout_height="56.0dp" app:layout_constraintTop_toTopOf="parent">
+            <View android:id="@id/icon_color_view" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+            <View android:id="@id/bg_color_view" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+        </LinearLayout>
+        <View android:id="@id/selection_overlay" android:background="@drawable/palette_selection_overlay" android:visibility="gone" android:layout_width="match_parent" android:layout_height="56.0dp" app:layout_constraintTop_toTopOf="parent" />
+        <ImageView android:id="@id/selection_indicator" android:visibility="gone" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_check" app:layout_constraintBottom_toBottomOf="@id/color_container" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/color_container" app:tint="@color/white" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

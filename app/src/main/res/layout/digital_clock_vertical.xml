@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:id="@id/digi_oval" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/background_image_improve" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_bg_20" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounder_glow_bg8_36" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_border" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_for_all_with_border" android:layout_centerInParent="true" />
+    <RelativeLayout android:gravity="start|center" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/current_time" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center" android:id="@id/day_ts" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_alignParentStart="true">
+        <ImageView android:id="@id/current_day" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </RelativeLayout>
+    <ImageView android:id="@id/simpleAnalogClock_bg" android:background="@drawable/num_bg2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_alignParentEnd="true" />
+    <AnalogClock android:id="@id/simpleAnalogClock" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:dial="@drawable/analog_rounds4" android:hand_hour="@drawable/hour_face3" android:hand_minute="@drawable/minute_face_green3" android:layout_centerInParent="true" android:layout_alignParentEnd="true" android:hand_second="@android:color/transparent" />
+</RelativeLayout>

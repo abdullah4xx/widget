@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="21.459991dp" android:width="21.459991dp" android:viewportWidth="21.46" android:viewportHeight="21.46"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="?white25" android:pathData="M10.73,10.73m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+    <path android:fillColor="@drawable/$moon_first_quarter2__0" android:pathData="M18.73,10.73a8,8 0,0 1,-8 8v-16A8,8 0,0 1,18.73 10.73Z" />
+</vector>

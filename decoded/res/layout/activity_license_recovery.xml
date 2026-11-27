@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.google.android.material.progressindicator.CircularProgressIndicator android:id="@id/licenseProgress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp" android:indeterminate="true" app:indicatorSize="48.0dp" />
+        <TextView android:textAppearance="?textAppearanceHeadlineSmall" android:gravity="center" android:id="@id/licenseTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/license_checking_title" />
+        <TextView android:textAppearance="?textAppearanceBodyMedium" android:gravity="center" android:id="@id/licenseMessage" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="@string/license_checking_message" />
+        <com.google.android.material.button.MaterialButton android:id="@id/licensePrimaryButton" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="32.0dp" android:text="@string/license_try_again" />
+        <com.google.android.material.button.MaterialButton android:id="@id/licenseSecondaryButton" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/license_open_play_store" style="@style/Widget.Material3.Button.TextButton" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dp" android:width="25.099976dp" android:viewportWidth="25.1" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$cloudy_day__0" android:pathData="M15,13.5a5,5 0,1 0,-5 -5A5,5 0,0 0,15 13.5Z" />
+    <path android:fillColor="@drawable/$cloudy_day__1" android:pathData="M8.25,10.5H18a5,5 0,0 1,0 10H8.25Z" />
+    <path android:fillColor="@drawable/$cloudy_day__2" android:pathData="M8.25,13.25m-7.25,0a7.25,7.25 0,1 1,14.5 0a7.25,7.25 0,1 1,-14.5 0" />
+    <group>
+        <clip-path android:pathData="M8.25,20.5A7.25,7.25 0,0 0,15 10.5h3a5,5 0,0 1,0 10Z" />
+        <path android:fillColor="@drawable/$cloudy_day__3" android:pathData="M8.25,13.25m-7.25,0a7.25,7.25 0,1 1,14.5 0a7.25,7.25 0,1 1,-14.5 0" />
+    </group>
+    <path android:fillColor="@drawable/$cloudy_day__4" android:pathData="M0,0h24v24h-24z" android:strokeAlpha="0.0" android:fillAlpha="0.0" />
+</vector>

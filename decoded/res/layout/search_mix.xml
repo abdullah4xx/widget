@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:layout_width="match_parent" android:layout_height="73.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/searchmain" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/search_mix_main" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerHorizontal="true" android:layout_centerVertical="true">
+        <RelativeLayout android:gravity="center" android:id="@id/search" android:layout_width="0.0dp" android:layout_height="45.0dp" android:layout_weight="3.0" />
+        <RelativeLayout android:gravity="center" android:id="@id/voice_search" android:layout_width="0.0dp" android:layout_height="45.0dp" android:layout_weight="1.0" />
+        <RelativeLayout android:gravity="center" android:id="@id/incognito_search" android:layout_width="0.0dp" android:layout_height="45.0dp" android:layout_weight="1.0" />
+        <RelativeLayout android:gravity="center" android:id="@id/g_lense_app" android:layout_width="0.0dp" android:layout_height="45.0dp" android:layout_weight="1.0" />
+    </LinearLayout>
+</RelativeLayout>

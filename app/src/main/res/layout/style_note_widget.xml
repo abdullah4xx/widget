@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:gravity="center" android:id="@id/noteWidgetLayout" android:padding="0.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/background_image_improve" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_bg2" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_for_all" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_border" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_with_border" android:layout_centerInParent="true" />
+    <FrameLayout android:id="@id/bgoffll" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textStyle="bold" android:textColor="@android:color/white" android:gravity="start|top" android:id="@id/noteText" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="25.0dp" android:layout_marginBottom="14.0dp" android:text="What's on your mind?\nWrite here." android:lineSpacingMultiplier="1.0" android:fontFamily="@font/product_med" android:layout_marginStart="18.0dp" android:layout_marginEnd="14.0dp" android:autoSizeTextType="uniform" android:autoSizeStepGranularity="1.0sp" android:autoSizeMinTextSize="8.0sp" android:autoSizeMaxTextSize="20.0sp" />
+    </FrameLayout>
+    <ImageView android:id="@id/top_yellow_header" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/patti_square" android:layout_alignParentTop="true" android:contentDescription="@string/note_content" />
+</RelativeLayout>

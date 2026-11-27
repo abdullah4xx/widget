@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider android:description="@string/quick_settings" android:minWidth="110.0dp" android:minHeight="40.0dp" android:updatePeriodMillis="86400000" android:initialLayout="@layout/widget_sound_modes" android:resizeMode="horizontal" android:initialKeyguardLayout="@layout/sound_mode_widget" android:widgetCategory="home_screen|keyguard" android:previewLayout="@layout/sound_mode_r_layout" android:targetCellWidth="2" android:targetCellHeight="1"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

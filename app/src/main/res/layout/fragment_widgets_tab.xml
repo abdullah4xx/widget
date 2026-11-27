@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/widgets_recycler" android:padding="8.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/shimmer_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="60.0dp" app:shimmer_auto_start="true" app:shimmer_duration="2700" app:shimmer_repeat_delay="500" app:shimmer_repeat_mode="restart">
+        <TextView android:textSize="25.0dp" android:textColor="?bgColorInVerse" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Coming Soon...!" android:fontFamily="@font/product_med" />
+    </com.facebook.shimmer.ShimmerFrameLayout>
+</FrameLayout>

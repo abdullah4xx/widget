@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:id="@id/clock_t" android:background="@drawable/rounder_glow_bg8_36" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center" android:id="@id/mar" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/widgetImage" android:background="@drawable/rounded_for_red_only_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="?white55" android:scaleType="centerCrop" android:contentDescription="Selected photo" android:clipToOutline="true" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center" android:id="@id/lyt_inside1" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/ms_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/bat_pro_icon_background" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center" android:id="@id/lyt_inside" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/circularProgressImageView" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center" android:id="@id/date" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/imageDate" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center" android:id="@id/day" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/imageDay" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center|top" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/current_time" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </RelativeLayout>
+    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/clock_multi_per" />
+</RelativeLayout>

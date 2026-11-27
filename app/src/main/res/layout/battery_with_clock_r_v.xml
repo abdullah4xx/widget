@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:gravity="center" android:id="@id/battery_widget_layout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/background_image_improve" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_bg_20" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_for_all_without_border" android:layout_centerInParent="true" />
+    <RelativeLayout android:gravity="center" android:id="@id/battery_layout" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ProgressBar android:id="@id/progress_bar" android:layout_width="match_parent" android:layout_height="match_parent" android:max="100" android:progress="75" android:progressDrawable="@drawable/progress_bar_v" android:rotation="0.0" style="?android:progressBarStyleHorizontal" />
+        <ImageView android:id="@id/batteryPercentage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/background_border" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_for_all_with_border" android:layout_centerInParent="true" />
+</RelativeLayout>

@@ -1,0 +1,26 @@
+.class public abstract Lv52;
+.super Ljava/lang/Object;
+
+
+# static fields
+.field public static final a:Ln60;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, Lyw1;
+
+    const/4 v1, 0x4
+
+    invoke-direct {v0, v1}, Lyw1;-><init>(I)V
+
+    new-instance v1, Ln60;
+
+    invoke-direct {v1, v0}, Ln60;-><init>(Lb81;)V
+
+    sput-object v1, Lv52;->a:Ln60;
+
+    return-void
+.end method

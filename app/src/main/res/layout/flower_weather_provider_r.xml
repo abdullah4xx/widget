@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:id="@id/widget_container" android:background="@drawable/rounder_glow_bg8_36" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/weather_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="Weather icon" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/city_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="City name" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/low_temp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="Low temperature" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/high_temp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="High temperature" />
+    </RelativeLayout>
+</RelativeLayout>

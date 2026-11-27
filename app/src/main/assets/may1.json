@@ -1,0 +1,126 @@
+[
+    {
+        "id": 1,
+        "fact": "Bananas are berries."
+    },
+    {
+        "id": 2,
+        "fact": "Strawberries are not berries."
+    },
+    {
+        "id": 3,
+        "fact": "You are taller in the morning."
+    },
+    {
+        "id": 4,
+        "fact": "Lightning strikes Earth about 8 million times per day."
+    },
+    {
+        "id": 5,
+        "fact": "Hot water freezes faster than cold — called the Mpemba effect."
+    },
+    {
+        "id": 6,
+        "fact": "Some spiders eat their own webs daily."
+    },
+    {
+        "id": 7,
+        "fact": "Octopuses taste with their arms."
+    },
+    {
+        "id": 8,
+        "fact": "The first oranges weren't orange — they were green."
+    },
+    {
+        "id": 9,
+        "fact": "You can hear a blue whale's heartbeat from 2 miles away."
+    },
+    {
+        "id": 10,
+        "fact": "Butter doesn't melt in space — no air for heat transfer."
+    },
+    {
+        "id": 11,
+        "fact": "Most dust in your house is dead skin."
+    },
+    {
+        "id": 12,
+        "fact": "Pigs can't look up into the sky."
+    },
+    {
+        "id": 13,
+        "fact": "A shrimp can see in 16 different color channels (humans have 3)."
+    },
+    {
+        "id": 14,
+        "fact": "Newborns have over 270 bones — they fuse as we grow."
+    },
+    {
+        "id": 15,
+        "fact": "Snakes smell with their tongues."
+    },
+    {
+        "id": 16,
+        "fact": "Trees \"talk\" using underground fungi networks."
+    },
+    {
+        "id": 17,
+        "fact": "Space smells like burnt steak (according to astronauts)."
+    },
+    {
+        "id": 18,
+        "fact": "The longest hiccup spree lasted 68 years."
+    },
+    {
+        "id": 19,
+        "fact": "Some sea cucumbers fight by shooting out their organs."
+    },
+    {
+        "id": 20,
+        "fact": "The average cloud weighs 1.1 million pounds."
+    },
+    {
+        "id": 21,
+        "fact": "A day on Jupiter is only 10 hours."
+    },
+    {
+        "id": 22,
+        "fact": "The word \"alphabet\" comes from Greek — alpha + beta."
+    },
+    {
+        "id": 23,
+        "fact": "An octopus has blue blood."
+    },
+    {
+        "id": 24,
+        "fact": "Goats have rectangular pupils."
+    },
+    {
+        "id": 25,
+        "fact": "Some turtles can live for over 150 years."
+    },
+    {
+        "id": 26,
+        "fact": "Humans are the only animals that blush."
+    },
+    {
+        "id": 27,
+        "fact": "The Sahara Desert used to be a lush rainforest."
+    },
+    {
+        "id": 28,
+        "fact": "Dragonflies can fly backward."
+    },
+    {
+        "id": 29,
+        "fact": "Baby puffins are called pufflings."
+    },
+    {
+        "id": 30,
+        "fact": "Your heartbeat syncs with the music you're listening to."
+    },
+    {
+        "id": 31,
+        "fact": "Mantis shrimp punch faster than a bullet."
+    }
+]

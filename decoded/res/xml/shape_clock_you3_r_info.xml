@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider android:description="@string/app_widget_description" android:minWidth="110.0dp" android:minHeight="110.0dp" android:updatePeriodMillis="86400000" android:initialLayout="@layout/shape_clock_you3_r" android:resizeMode="horizontal|vertical" android:initialKeyguardLayout="@layout/shape_clock_you3_r" android:widgetCategory="home_screen|keyguard" android:previewLayout="@layout/shape_clock_you3_p" android:targetCellWidth="2" android:targetCellHeight="2"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider android:description="@string/contact" android:minWidth="40.0dp" android:minHeight="40.0dp" android:updatePeriodMillis="86400000" android:initialLayout="@layout/contact_photo_widget_rounded" android:previewImage="@drawable/photo_rounded_info" android:resizeMode="horizontal|vertical" android:initialKeyguardLayout="@layout/contact_photo_widget_rounded" android:widgetCategory="home_screen|keyguard" android:targetCellWidth="1" android:targetCellHeight="1"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

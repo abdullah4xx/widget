@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="167.0dp" android:width="167.0dp" android:viewportWidth="389.0" android:viewportHeight="389.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="?bg" android:pathData="M371.43,17.57l-176.93,176.93L17.57,17.57C28.43,6.72 43.43,0 60,0h269c16.57,0 31.57,6.72 42.43,17.57Z" android:strokeWidth="0.0" />
+    <path android:fillColor="?clockBg" android:pathData="M389,60v269c0,16.57 -6.72,31.57 -17.57,42.43l-176.93,-176.93L371.43,17.57c10.85,10.86 17.57,25.86 17.57,42.43Z" android:strokeWidth="0.0" />
+    <path android:fillColor="?bg" android:pathData="M371.43,371.43c-10.86,10.85 -25.86,17.57 -42.43,17.57H60c-16.57,0 -31.57,-6.72 -42.43,-17.57l176.93,-176.93 176.93,176.93Z" android:strokeWidth="0.0" />
+    <path android:fillColor="?clockBg" android:pathData="M194.5,194.5L17.57,371.43c-10.85,-10.86 -17.57,-25.86 -17.57,-42.43V60c0,-16.57 6.72,-31.57 17.57,-42.43l176.93,176.93Z" android:strokeWidth="0.0" />
+    <path android:fillColor="?bg" android:pathData="M74.24,194.5l18.8,-18.8c2.35,-2.35 2.35,-6.17 0,-8.53 -2.35,-2.35 -6.17,-2.35 -8.53,0l-23.07,23.07c-2.35,2.35 -2.35,6.17 0,8.53l23.07,23.07c2.35,2.35 6.17,2.35 8.53,0h0c2.35,-2.35 2.35,-6.17 0,-8.53l-18.8,-18.8Z" android:strokeWidth="0.0" />
+    <path android:fillColor="?bg" android:pathData="M314.76,194.5l-18.8,18.8c-2.35,2.35 -2.35,6.17 0,8.53 2.35,2.35 6.17,2.35 8.53,0l23.07,-23.07c2.35,-2.35 2.35,-6.17 0,-8.53l-23.07,-23.07c-2.35,-2.35 -6.17,-2.35 -8.53,0h0c-2.35,2.35 -2.35,6.17 0,8.53l18.8,18.8Z" android:strokeWidth="0.0" />
+    <path android:fillColor="?clockBg" android:pathData="M194.5,74.24l18.8,18.8c2.35,2.35 6.17,2.35 8.53,0s2.35,-6.17 0,-8.53l-23.07,-23.07c-2.35,-2.35 -6.17,-2.35 -8.53,0l-23.07,23.07c-2.35,2.35 -2.35,6.17 0,8.53h0c2.35,2.35 6.17,2.35 8.53,0l18.8,-18.8Z" android:strokeWidth="0.0" />
+    <path android:fillColor="?clockBg" android:pathData="M194.5,314.76l-18.8,-18.8c-2.35,-2.35 -6.17,-2.35 -8.53,0 -2.35,2.35 -2.35,6.17 0,8.53l23.07,23.07c2.35,2.35 6.17,2.35 8.53,0l23.07,-23.07c2.35,-2.35 2.35,-6.17 0,-8.53h0c-2.35,-2.35 -6.17,-2.35 -8.53,0l-18.8,18.8Z" android:strokeWidth="0.0" />
+</vector>

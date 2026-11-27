@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="389.0dp" android:width="389.0dp" android:viewportWidth="389.0" android:viewportHeight="389.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="?buttonIcons" android:pathData="M89.7,0L299.3,0A89.7,89.7 0,0 1,389 89.7L389,89.7A89.7,89.7 0,0 1,299.3 179.4L89.7,179.4A89.7,89.7 0,0 1,0 89.7L0,89.7A89.7,89.7 0,0 1,89.7 0z" android:strokeWidth="0.0" />
+    <group>
+        <clip-path android:pathData="M89.7,0L299.3,0A89.7,89.7 0,0 1,389 89.7L389,89.7A89.7,89.7 0,0 1,299.3 179.4L89.7,179.4A89.7,89.7 0,0 1,0 89.7L0,89.7A89.7,89.7 0,0 1,89.7 0z" />
+    </group>
+    <path android:fillColor="#c3a0c1" android:pathData="M299.3,299.31m-89.7,0a89.7,89.7 0,1 1,179.4 0a89.7,89.7 0,1 1,-179.4 0" android:strokeWidth="0.0" />
+    <path android:fillColor="#c3a0c1" android:pathData="M89.7,299.31m-89.7,0a89.7,89.7 0,1 1,179.4 0a89.7,89.7 0,1 1,-179.4 0" android:strokeWidth="0.0" />
+    <path android:fillColor="?buttonIcons" android:pathData="M320.42,318.99v-39.37h-7.57v39.37h7.57ZM278.19,318.99l29.55,-19.69 -29.55,-19.68v39.37ZM285.76,304.81v-11l8.34,5.5 -8.34,5.5Z" android:strokeWidth="0.0" />
+    <path android:fillColor="?buttonIcons" android:pathData="M68.58,279.62v39.37h7.57v-39.37h-7.57ZM110.81,279.62l-29.55,19.69 29.55,19.68v-39.37ZM103.24,293.81v11l-8.34,-5.5 8.34,-5.5Z" android:strokeWidth="0.0" />
+    <path android:fillColor="#dce2f9" android:pathData="M181.52,116.59v-53.78l42.31,26.89 -42.31,26.89ZM190.58,100.05l16.26,-10.35 -16.26,-10.34v20.69Z" android:strokeWidth="0.0" />
+</vector>

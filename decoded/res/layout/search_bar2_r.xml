@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:id="@id/search_main" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/background_image_improve" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_bg_20" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounder_glow_bg8_36" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_border" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_for_all_with_border" android:layout_centerInParent="true" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/widget_container2" android:padding="9.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/chatgpt2" android:layout_width="0.0dp" android:layout_height="match_parent" android:src="@drawable/chatgpt_icon_bg" android:scaleType="fitCenter" android:adjustViewBounds="true" android:layout_weight="2.0" />
+        <ImageView android:id="@id/voice_search2" android:layout_width="0.0dp" android:layout_height="match_parent" android:src="@drawable/sples_ai22" android:scaleType="fitCenter" android:adjustViewBounds="true" android:layout_weight="1.0" android:layout_marginStart="10.0dp" />
+        <ImageView android:id="@id/grook2" android:layout_width="0.0dp" android:layout_height="match_parent" android:src="@drawable/sples_ai22" android:scaleType="fitCenter" android:adjustViewBounds="true" android:layout_weight="1.0" android:layout_marginStart="10.0dp" />
+        <ImageView android:id="@id/perplex2" android:layout_width="0.0dp" android:layout_height="match_parent" android:src="@drawable/sples_ai22" android:scaleType="fitCenter" android:adjustViewBounds="true" android:layout_weight="1.0" android:layout_marginStart="10.0dp" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/widget_container" android:padding="9.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/search" android:layout_width="0.0dp" android:layout_height="match_parent" android:src="@drawable/search_text_bg72" android:scaleType="fitCenter" android:adjustViewBounds="true" android:layout_weight="2.0" />
+        <ImageView android:id="@id/voice_search" android:layout_width="0.0dp" android:layout_height="match_parent" android:src="@drawable/google_voice2" android:scaleType="fitCenter" android:adjustViewBounds="true" android:layout_weight="1.0" android:layout_marginStart="10.0dp" />
+        <ImageView android:id="@id/incagneto" android:layout_width="0.0dp" android:layout_height="match_parent" android:src="@drawable/incagneto_icon4" android:scaleType="fitCenter" android:adjustViewBounds="true" android:layout_weight="1.0" android:layout_marginStart="10.0dp" />
+        <ImageView android:id="@id/lens" android:layout_width="0.0dp" android:layout_height="match_parent" android:src="@drawable/google_lens4" android:scaleType="fitCenter" android:adjustViewBounds="true" android:layout_weight="1.0" android:layout_marginStart="10.0dp" />
+    </LinearLayout>
+</RelativeLayout>

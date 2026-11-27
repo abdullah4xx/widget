@@ -1,0 +1,2 @@
+.class public interface abstract Ly53;
+.super Ljava/lang/Object;

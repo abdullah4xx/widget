@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:id="@id/photo_love_square" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/background_image_improve" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_bg2" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_for_all" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_border" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_with_border" android:layout_centerInParent="true" />
+    <RelativeLayout android:padding="16.5dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:id="@id/chatgpt" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <ImageView android:id="@id/text_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/chat_bg" />
+            <ImageView android:id="@id/text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/mar" android:background="@drawable/image_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentStart="true">
+            <ImageView android:id="@id/widgetImage1" android:background="@drawable/rounded_corner_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/rounded_for_m3" android:scaleType="centerCrop" android:layout_centerInParent="true" android:contentDescription="First photo" android:clipToOutline="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/mar2" android:background="@drawable/image_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentEnd="true">
+            <ImageView android:id="@id/widgetImage2" android:background="@drawable/rounded_corner_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/rounded_for_m3" android:scaleType="centerCrop" android:layout_centerInParent="true" android:contentDescription="Second photo" android:clipToOutline="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

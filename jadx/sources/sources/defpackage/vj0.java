@@ -1,0 +1,6 @@
+package defpackage;
+
+/* JADX INFO: loaded from: classes.dex */
+public interface vj0 {
+    void a(vj0 vj0Var);
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.google.android.material.appbar.MaterialToolbar android:id="@id/toolbar" android:layout_width="match_parent" android:layout_height="?actionBarSize" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:hint="Enter text to copy" android:layout_weight="1.0" app:boxBackgroundMode="outline" app:boxCornerRadiusBottomEnd="12.0dp" app:boxCornerRadiusBottomStart="12.0dp" app:boxCornerRadiusTopEnd="12.0dp" app:boxCornerRadiusTopStart="12.0dp">
+            <com.google.android.material.textfield.TextInputEditText android:gravity="top" android:id="@id/noteEditText" android:layout_width="match_parent" android:layout_height="match_parent" android:inputType="textCapSentences|textMultiLine" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.button.MaterialButton android:id="@id/saveButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="Save" android:textAllCaps="false" app:cornerRadius="8.0dp" />
+        <com.google.android.material.button.MaterialButton android:id="@id/copyButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="Copy to Clipboard" android:textAllCaps="false" app:cornerRadius="8.0dp" />
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

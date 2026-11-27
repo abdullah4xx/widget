@@ -1,0 +1,404 @@
+{
+  "holidays": [
+    {
+      "id": 1,
+      "date": "1 January",
+      "day_name": "Global Family Day"
+    },
+    {
+      "id": 2,
+      "date": "4 January",
+      "day_name": "World Braille Day"
+    },
+    {
+      "id": 3,
+      "date": "11 January",
+      "day_name": "International Thank-You Day"
+    },
+    {
+      "id": 4,
+      "date": "30 January",
+      "day_name": "World Leprosy Day"
+    },
+    {
+      "id": 5,
+      "date": "12 February",
+      "day_name": "International Day of Women and Girls in Science"
+    },
+    {
+      "id": 6,
+      "date": "21 February",
+      "day_name": "International Mother Language Day"
+    },
+    {
+      "id": 7,
+      "date": "22 February",
+      "day_name": "World Thinking Day"
+    },
+    {
+      "id": 8,
+      "date": "8 March",
+      "day_name": "International Women's Day"
+    },
+    {
+      "id": 9,
+      "date": "21 March",
+      "day_name": "World Down Syndrome Day"
+    },
+    {
+      "id": 10,
+      "date": "22 March",
+      "day_name": "World Water Day"
+    },
+    {
+      "id": 11,
+      "date": "23 March",
+      "day_name": "World Meteorological Day"
+    },
+    {
+      "id": 12,
+      "date": "24 March",
+      "day_name": "World TB Day"
+    },
+    {
+      "id": 13,
+      "date": "23 March",
+      "day_name": "Earth Hour"
+    },
+    {
+      "id": 14,
+      "date": "2 April",
+      "day_name": "International Children's Book Day"
+    },
+    {
+      "id": 15,
+      "date": "7 April",
+      "day_name": "World Health Day"
+    },
+    {
+      "id": 16,
+      "date": "12 April",
+      "day_name": "Yuri's Night"
+    },
+    {
+      "id": 17,
+      "date": "13 April",
+      "day_name": "International Special Librarians Day"
+    },
+    {
+      "id": 18,
+      "date": "21 April",
+      "day_name": "International Creativity and Innovation Day"
+    },
+    {
+      "id": 19,
+      "date": "22 April",
+      "day_name": "Earth Day"
+    },
+    {
+      "id": 20,
+      "date": "23 April",
+      "day_name": "World Book Day"
+    },
+    {
+      "id": 21,
+      "date": "25 April",
+      "day_name": "World Malaria Day"
+    },
+    {
+      "id": 22,
+      "date": "3 May",
+      "day_name": "World Press Freedom Day"
+    },
+    {
+      "id": 23,
+      "date": "5 May",
+      "day_name": "International Midwives Day"
+    },
+    {
+      "id": 24,
+      "date": "8 May",
+      "day_name": "World Red Cross Day"
+    },
+    {
+      "id": 25,
+      "date": "10 May",
+      "day_name": "World Lupus Day"
+    },
+    {
+      "id": 26,
+      "date": "12 May",
+      "day_name": "International Nurses Day"
+    },
+    {
+      "id": 27,
+      "date": "13 May",
+      "day_name": "IEEE Global Engineering Day"
+    },
+    {
+      "id": 28,
+      "date": "15 May",
+      "day_name": "International Day of Families"
+    },
+    {
+      "id": 29,
+      "date": "17 May",
+      "day_name": "World Hypertension Day"
+    },
+    {
+      "id": 30,
+      "date": "18 May",
+      "day_name": "International Museum Day"
+    },
+    {
+      "id": 31,
+      "date": "21 May",
+      "day_name": "World Day for Cultural Diversity"
+    },
+    {
+      "id": 32,
+      "date": "22 May",
+      "day_name": "International Day for Biological Diversity"
+    },
+    {
+      "id": 33,
+      "date": "24 May",
+      "day_name": "World Schizophrenia Day"
+    },
+    {
+      "id": 34,
+      "date": "31 May",
+      "day_name": "World No-Tobacco Day"
+    },
+    {
+      "id": 35,
+      "date": "1 June",
+      "day_name": "World Milk Day"
+    },
+    {
+      "id": 36,
+      "date": "3 June",
+      "day_name": "World Bicycle Day"
+    },
+    {
+      "id": 37,
+      "date": "5 June",
+      "day_name": "World Environment Day"
+    },
+    {
+      "id": 38,
+      "date": "8 June",
+      "day_name": "World Ocean Day"
+    },
+    {
+      "id": 39,
+      "date": "14 June",
+      "day_name": "World Blood Donor Day"
+    },
+    {
+      "id": 40,
+      "date": "16 June",
+      "day_name": "International Day of the African Child"
+    },
+    {
+      "id": 41,
+      "date": "17 June",
+      "day_name": "World Day to Combat Desertification & Drought"
+    },
+    {
+      "id": 42,
+      "date": "20 June",
+      "day_name": "World Refugee Day"
+    },
+    {
+      "id": 43,
+      "date": "21 June",
+      "day_name": "International Yoga Day"
+    },
+    {
+      "id": 44,
+      "date": "26 June",
+      "day_name": "International Day Against Drug Abuse and Trafficking"
+    },
+    {
+      "id": 45,
+      "date": "11 July",
+      "day_name": "World Population Day"
+    },
+    {
+      "id": 46,
+      "date": "28 July",
+      "day_name": "World Hepatitis Day"
+    },
+    {
+      "id": 47,
+      "date": "7 August",
+      "day_name": "International Friendship Day"
+    },
+    {
+      "id": 48,
+      "date": "8 August",
+      "day_name": "Universal & International Infinity Day"
+    },
+    {
+      "id": 49,
+      "date": "9 August",
+      "day_name": "International Day of the World's Indigenous People"
+    },
+    {
+      "id": 50,
+      "date": "10 August",
+      "day_name": "International Biodiesel Day"
+    },
+    {
+      "id": 51,
+      "date": "12 August",
+      "day_name": "International Youth Day"
+    },
+    {
+      "id": 52,
+      "date": "13 August",
+      "day_name": "International Lefthanders Day"
+    },
+    {
+      "id": 53,
+      "date": "23 August",
+      "day_name": "International Day for the Remembrance of the Slave Trade & its Abolition"
+    },
+    {
+      "id": 54,
+      "date": "8 September",
+      "day_name": "International Literacy Day"
+    },
+    {
+      "id": 55,
+      "date": "15 September",
+      "day_name": "Software Freedom Day"
+    },
+    {
+      "id": 56,
+      "date": "16 September",
+      "day_name": "International Day for the Preservation of the Ozone Layer"
+    },
+    {
+      "id": 57,
+      "date": "21 September",
+      "day_name": "World Gratitude Day"
+    },
+    {
+      "id": 58,
+      "date": "22 September",
+      "day_name": "World Car-Free Day"
+    },
+    {
+      "id": 59,
+      "date": "29 September",
+      "day_name": "Inventors Day"
+    },
+    {
+      "id": 60,
+      "date": "1 October",
+      "day_name": "International Music Day"
+    },
+    {
+      "id": 61,
+      "date": "1 October",
+      "day_name": "World Ballet Day"
+    },
+    {
+      "id": 62,
+      "date": "2 October",
+      "day_name": "World Farm Animals Day"
+    },
+    {
+      "id": 63,
+      "date": "3 October",
+      "day_name": "World Temperance Day"
+    },
+    {
+      "id": 64,
+      "date": "4 October",
+      "day_name": "World Animal Day"
+    },
+    {
+      "id": 65,
+      "date": "5 October",
+      "day_name": "World Teacher's Day"
+    },
+    {
+      "id": 66,
+      "date": "10 October",
+      "day_name": "World Mental Health Day"
+    },
+    {
+      "id": 67,
+      "date": "16 October",
+      "day_name": "World Food Day"
+    },
+    {
+      "id": 68,
+      "date": "17 October",
+      "day_name": "International Day for the Eradication of Poverty"
+    },
+    {
+      "id": 69,
+      "date": "24 October",
+      "day_name": "United Nations Day"
+    },
+    {
+      "id": 70,
+      "date": "29 October",
+      "day_name": "International Internet Day"
+    },
+    {
+      "id": 71,
+      "date": "8 November",
+      "day_name": "World Town Planning Day"
+    },
+    {
+      "id": 72,
+      "date": "14 November",
+      "day_name": "World Diabetes Day"
+    },
+    {
+      "id": 73,
+      "date": "16 November",
+      "day_name": "International Day for Tolerance"
+    },
+    {
+      "id": 74,
+      "date": "25 November",
+      "day_name": "International Day for the Elimination of Violence Against Women"
+    },
+    {
+      "id": 75,
+      "date": "30 November",
+      "day_name": "International Computer Security Day"
+    },
+    {
+      "id": 76,
+      "date": "1 December",
+      "day_name": "World Aids Day"
+    },
+    {
+      "id": 77,
+      "date": "2 December",
+      "day_name": "International Day for the Abolition of Slavery"
+    },
+    {
+      "id": 78,
+      "date": "5 December",
+      "day_name": "International Volunteers Day"
+    },
+    {
+      "id": 79,
+      "date": "7 December",
+      "day_name": "International Civil Aviation Day"
+    },
+    {
+      "id": 80,
+      "date": "10 December",
+      "day_name": "Human Rights Day"
+    }
+  ]
+}

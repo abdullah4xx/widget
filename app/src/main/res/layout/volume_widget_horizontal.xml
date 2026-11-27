@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:gravity="center" android:id="@id/volume_layout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/background_image_improve" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_bg_20" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_for_all_without_border" android:layout_centerInParent="true" />
+    <RelativeLayout android:gravity="center" android:id="@id/battery_layout" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ProgressBar android:id="@id/progress_bar" android:layout_width="match_parent" android:layout_height="match_parent" android:max="100" android:progress="75" android:progressDrawable="@drawable/progress_bar_v" android:rotation="0.0" style="?android:progressBarStyleHorizontal" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/volumePercentage" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/volume_text" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </RelativeLayout>
+    <ImageView android:id="@id/btn_volume_up" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/volume_up2" android:layout_centerInParent="true" android:layout_alignParentEnd="true" />
+    <ImageView android:id="@id/btn_volume_down" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/volume_down2" android:layout_centerInParent="true" android:layout_alignParentStart="true" />
+    <ImageView android:id="@id/background_border" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_for_all_with_border" android:layout_centerInParent="true" />
+</RelativeLayout>

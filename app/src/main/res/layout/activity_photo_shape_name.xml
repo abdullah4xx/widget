@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:background="@color/main_bg_amoled" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.google.android.material.appbar.MaterialToolbar android:id="@id/toolbar" android:layout_width="match_parent" android:layout_height="?actionBarSize" app:navigationIcon="@drawable/ic_close" app:title="Configure Widget" style="@style/Widget.Material3.Toolbar" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <LinearLayout android:orientation="vertical" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="300.0dp" android:layout_marginBottom="24.0dp" app:cardCornerRadius="16.0dp" app:cardElevation="4.0dp">
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                    <ImageView android:id="@id/preview_image" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:contentDescription="Preview" />
+                    <ImageView android:id="@id/shape_overlay" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:contentDescription="Shape overlay" />
+                    <TextView android:textSize="16.0sp" android:textColor="#ffffff" android:ellipsize="end" android:gravity="center" android:id="@id/preview_name" android:background="#80000000" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Your Name" android:maxLines="1" android:layout_alignParentBottom="true" />
+                </RelativeLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.button.MaterialButton android:id="@id/select_image_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:text="Select Photo" android:textAllCaps="false" app:icon="@drawable/ic_photo_camera" style="@style/Widget.Material3.Button" />
+            <com.google.android.material.textfield.TextInputLayout android:id="@id/name_input_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp" android:hint="Display Name" style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText android:id="@id/name_input" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:inputType="textPersonName" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.button.MaterialButton android:id="@id/save_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Save Widget" android:textAllCaps="false" app:icon="@drawable/ic_save" style="@style/Widget.Material3.Button" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

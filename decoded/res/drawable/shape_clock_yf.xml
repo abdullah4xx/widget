@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="389.0dp" android:width="389.0dp" android:viewportWidth="389.0" android:viewportHeight="389.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$shape_clock_yf__0" android:pathData="M60,0L329,0A60,60 0,0 1,389 60L389,329A60,60 0,0 1,329 389L60,389A60,60 0,0 1,0 329L0,60A60,60 0,0 1,60 0z" />
+    <path android:fillColor="#000000" android:pathData="M329,2a58.07,58.07 0,0 1,58 58V329a58.07,58.07 0,0 1,-58 58H60A58.07,58.07 0,0 1,2 329V60A58.07,58.07 0,0 1,60 2H329m0,-2H60A60,60 0,0 0,0 60V329a60,60 0,0 0,60 60H329a60,60 0,0 0,60 -60V60A60,60 0,0 0,329 0Z" android:strokeAlpha="0.35" />
+    <path android:fillColor="@color/white" android:pathData="M83.25,45h17.07A13,13 0,0 1,113 57.64L113,331.36A13,13 0,0 1,100.32 344h-43a13,13 0,0 1,-12.64 -12.64L44.68,57.64A13,13 0,0 1,57.33 45L83.25,45ZM83.25,314L83.25,75L74.4,75L74.4,314Z" />
+    <path android:fillColor="@color/white" android:pathData="M160.37,45h17.06a13,13 0,0 1,12.65 12.64v196.6a11.94,11.94 0,0 1,-3.8 9,12.35 12.35,0 0,1 -8.85,3.64H151.52V314h8.85V275.73h29.71v55.63A13,13 0,0 1,177.43 344h-43a13,13 0,0 1,-12.64 -12.64V237.17h38.56V75h-8.85V228.64H121.81v-171A13,13 0,0 1,134.45 45h25.92Z" />
+    <path android:fillColor="@color/white" android:pathData="M267.19,57.64V181.86a12.4,12.4 0,0 1,-3.63 8.85,12 12,0 0,1 -9,3.79 12.37,12.37 0,0 1,8.85 3.64,12 12,0 0,1 3.79,9V331.36A13,13 0,0 1,254.55 344h-43a13,13 0,0 1,-12.65 -12.64V217.89h29.71V314h8.85V209.36H198.92V179.65h38.56V75h-8.85v96.08H198.92V57.64A13,13 0,0 1,211.57 45h43a13,13 0,0 1,12.64 12.64Z" android:strokeAlpha="0.55" android:fillAlpha="0.25" />
+    <path android:fillColor="@color/white" android:pathData="M314.6,45h17.07a13,13 0,0 1,12.64 12.64L344.31,331.36A13,13 0,0 1,331.67 344h-43A13,13 0,0 1,276 331.36L276,57.64A13,13 0,0 1,288.68 45L314.6,45ZM314.6,314L314.6,75h-8.85L305.75,314Z" android:strokeAlpha="0.55" android:fillAlpha="0.25" />
+</vector>

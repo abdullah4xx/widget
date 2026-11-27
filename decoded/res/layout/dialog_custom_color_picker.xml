@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/dialog_bg_clean" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:paddingTop="24.0dp" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="24.0dp">
+        <com.google.android.material.textview.MaterialTextView android:textSize="20.0sp" android:textColor="#ffffff" android:id="@id/dialog_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Select Icon Color" android:fontFamily="@font/product_med" />
+        <com.google.android.material.textview.MaterialTextView android:textSize="13.0sp" android:textColor="#666666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Pick a color or enter hex code" android:fontFamily="@font/poppins_regular" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/color_picker_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:layout_marginHorizontal="24.0dp">
+        <com.skydoves.colorpickerview.ColorPickerView android:layout_gravity="center" android:id="@id/colorPickerView" android:layout_width="match_parent" android:layout_height="180.0dp" app:selector="@drawable/colorpickerview_wheel" />
+    </FrameLayout>
+    <com.skydoves.colorpickerview.sliders.BrightnessSlideBar android:id="@id/brightnessSlideBar" android:layout_width="match_parent" android:layout_height="28.0dp" android:layout_marginBottom="20.0dp" android:layout_marginHorizontal="24.0dp" app:borderSize_BrightnessSlider="0" app:selector_BrightnessSlider="@drawable/colorpickerview_wheel" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/hex_input_bg_clean" android:layout_width="match_parent" android:layout_height="56.0dp" android:layout_marginBottom="24.0dp" android:layout_marginHorizontal="24.0dp" android:paddingHorizontal="16.0dp">
+        <androidx.cardview.widget.CardView android:layout_width="36.0dp" android:layout_height="36.0dp" app:cardBackgroundColor="#333333" app:cardCornerRadius="18.0dp" app:cardElevation="0.0dp">
+            <View android:id="@id/hex_color_preview" android:background="#ffffff" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </androidx.cardview.widget.CardView>
+        <com.google.android.material.textfield.TextInputEditText android:textSize="16.0sp" android:textColor="#ffffff" android:textColorHint="#555555" android:gravity="center_vertical" android:id="@id/hex_input" android:background="@android:color/transparent" android:layout_width="0.0dp" android:layout_height="match_parent" android:hint="FFFFFF" android:maxLength="7" android:layout_weight="1.0" android:inputType="textCapCharacters|textNoSuggestions" android:imeOptions="actionDone" android:fontFamily="@font/product_med" android:layout_marginStart="16.0dp" android:letterSpacing="0.15" />
+    </LinearLayout>
+    <View android:background="#252525" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginHorizontal="24.0dp" />
+    <LinearLayout android:gravity="end" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp" android:paddingVertical="16.0dp">
+        <com.google.android.material.button.MaterialButton android:textSize="15.0sp" android:textColor="#888888" android:id="@id/cancel_button" android:layout_width="wrap_content" android:layout_height="48.0dp" android:minWidth="88.0dp" android:text="Cancel" android:textAllCaps="false" android:fontFamily="@font/product_med" app:rippleColor="#15ffffff" style="@style/Widget.Material3.Button.TextButton" />
+        <com.google.android.material.button.MaterialButton android:textSize="15.0sp" android:textColor="#000000" android:id="@id/select_button" android:layout_width="wrap_content" android:layout_height="48.0dp" android:minWidth="100.0dp" android:text="Select" android:textAllCaps="false" android:fontFamily="@font/product_med" android:layout_marginStart="8.0dp" android:backgroundTint="@color/icon_amoled" app:cornerRadius="24.0dp" app:rippleColor="#20000000" />
+    </LinearLayout>
+</LinearLayout>

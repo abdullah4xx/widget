@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:id="@id/background_card" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8.0dp" android:stateListAnimator="@animator/background_item_animator" app:cardCornerRadius="24.0dp" app:cardElevation="2.0dp" app:rippleColor="?colorControlHighlight" app:strokeWidth="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="170.0dp">
+        <ImageView android:id="@id/background_preview" android:padding="13.0dp" android:layout_width="0.0dp" android:layout_height="0.0dp" android:scaleType="centerCrop" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.google.android.material.card.MaterialCardView android:id="@id/selection_indicator" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_margin="12.0dp" app:cardBackgroundColor="?colorPrimary" app:cardCornerRadius="20.0dp" app:cardElevation="6.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <ImageView android:layout_gravity="center" android:id="@id/checkmark" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_check" app:tint="?colorOnPrimary" />
+        </com.google.android.material.card.MaterialCardView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

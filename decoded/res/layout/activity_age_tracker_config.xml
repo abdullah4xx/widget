@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/widget_config" android:background="@color/main_bg_amoled" android:padding="26.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="28.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="Age Tracker Setup" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/white40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="32.0dp" android:text="Track your journey in days and years" />
+    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" app:cardBackgroundColor="@color/bottom_bg_amoled" app:cardCornerRadius="16.0dp" app:cardElevation="2.0dp" app:strokeWidth="0.0dp">
+        <LinearLayout android:orientation="vertical" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:text="Your Birthdate" />
+            <com.google.android.material.textfield.TextInputLayout android:id="@id/birthdate_input_layout" android:layout_width="match_parent" android:layout_height="wrap_content" app:boxBackgroundMode="outline" app:boxCornerRadiusBottomEnd="12.0dp" app:boxCornerRadiusBottomStart="12.0dp" app:boxCornerRadiusTopEnd="12.0dp" app:boxCornerRadiusTopStart="12.0dp" app:boxStrokeColor="@color/icon_amoled" app:hintTextColor="@color/icon_amoled" app:startIconDrawable="@drawable/ic_cal" app:startIconTint="@color/icon_amoled">
+                <com.google.android.material.textfield.TextInputEditText android:textColor="@color/white" android:textColorHint="@color/white40" android:id="@id/et_birthdate" android:focusable="false" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="       Tap to select birthdate" android:inputType="none" />
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="32.0dp" app:cardBackgroundColor="@color/bottom_bg_amoled" app:cardCornerRadius="16.0dp" app:cardElevation="2.0dp" app:strokeWidth="0.0dp">
+        <LinearLayout android:orientation="vertical" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:text="Your Name (Optional)" />
+            <com.google.android.material.textfield.TextInputLayout android:id="@id/name_input_layout" android:layout_width="match_parent" android:layout_height="wrap_content" app:boxBackgroundMode="outline" app:boxCornerRadiusBottomEnd="12.0dp" app:boxCornerRadiusBottomStart="12.0dp" app:boxCornerRadiusTopEnd="12.0dp" app:boxCornerRadiusTopStart="12.0dp" app:boxStrokeColor="@color/icon_amoled" app:counterEnabled="true" app:counterMaxLength="20" app:hintTextColor="@color/icon_amoled" app:startIconDrawable="@drawable/ic_person" app:startIconTint="@color/icon_amoled">
+                <com.google.android.material.textfield.TextInputEditText android:textColor="@color/white" android:textColorHint="@color/white40" android:id="@id/et_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="       Enter your name" android:maxLength="20" android:inputType="textPersonName" />
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:id="@id/card_age_info" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" app:cardBackgroundColor="@color/bottom_bg_amoled" app:cardCornerRadius="16.0dp" app:cardElevation="0.0dp" app:strokeWidth="0.0dp">
+        <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="14.0sp" android:textColor="@color/white" android:id="@id/tv_age_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <View android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <com.google.android.material.button.MaterialButton android:textSize="16.0sp" android:textColor="@color/white" android:id="@id/btn_save" android:layout_width="match_parent" android:layout_height="56.0dp" android:text="Start Tracking" android:textAllCaps="false" app:backgroundTint="@color/Purple" app:cornerRadius="12.0dp" app:icon="@drawable/ic_save" app:iconGravity="textStart" app:iconPadding="8.0dp" app:iconTint="@color/white" style="@style/Widget.Material3.Button.ElevatedButton" />
+</LinearLayout>

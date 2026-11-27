@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_refresh" android:id="@id/action_reset" android:title="Reset All Colors" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_format_color_reset" android:id="@id/action_reset_icon_only" android:title="Reset Icon Color Only" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_format_color_reset" android:id="@id/action_reset_shape_only" android:title="Reset Shape Color Only" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_palette" android:id="@id/action_apply_default_palette" android:title="Apply Default Palette" app:showAsAction="never" />
+</menu>

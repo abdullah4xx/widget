@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:orientation="vertical" android:id="@id/note_layout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/background_image_improve" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_bg2" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_for_all" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_border" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_with_border" android:layout_centerInParent="true" />
+    <RelativeLayout android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="16.0dp" android:textStyle="bold" android:textColor="?white" android:id="@id/widget_header" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="Note" android:layout_marginStart="6.0dp" />
+        <ListView android:id="@id/widget_note_list" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@null" android:dividerHeight="0.0dp" android:layout_above="@id/note_ui" android:layout_below="@id/widget_header" />
+        <ImageView android:id="@id/bg_of_note" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/bg_note" android:layout_alignParentTop="true" android:layout_alignParentEnd="true" />
+        <ImageView android:id="@id/note_pencil" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/pencil_not" android:layout_alignParentTop="true" android:layout_alignParentEnd="true" />
+        <ImageView android:id="@id/note_ui" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/note_ui" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:background="@color/main_bg_amoled" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.bottomsheet.BottomSheetDragHandleView android:layout_gravity="top" android:layout_width="match_parent" android:layout_height="wrap_content" app:tint="@color/main_bg_amoled" />
+    <androidx.core.widget.NestedScrollView android:paddingBottom="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:paddingTop="24.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="24.0dp">
+                <TextView android:textAppearance="@style/TextAppearance.Material3.HeadlineMedium" android:textColor="?white" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:text="Help &amp; FAQ" />
+                <TextView android:textAppearance="@style/TextAppearance.Material3.BodyLarge" android:textColor="@color/white40" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="Find answers to common questions about our widgets" />
+            </LinearLayout>
+            <com.google.android.material.divider.MaterialDivider android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginBottom="16.0dp" android:alpha="0.2" app:dividerColor="?colorOutline" />
+            <LinearLayout android:orientation="vertical" android:id="@id/faq_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp">
+                <com.google.android.material.card.MaterialCardView android:id="@id/faq_item_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:backgroundTint="@color/bottom_bg_amoled" app:cardCornerRadius="16.0dp" app:cardElevation="0.0dp" style="@style/Widget.Material3.CardView.Filled">
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:orientation="horizontal" android:id="@id/faq_header_1" android:background="?selectableItemBackground" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textColor="?white40" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Widgets are not updating on the home screen" android:layout_weight="1.0" />
+                            <ImageView android:layout_gravity="center_vertical" android:id="@id/faq_arrow_1" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_add" app:tint="?white40" />
+                        </LinearLayout>
+                        <LinearLayout android:orientation="vertical" android:id="@id/faq_content_1" android:paddingBottom="16.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp">
+                            <com.google.android.material.divider.MaterialDivider android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginBottom="16.0dp" android:alpha="0.2" app:dividerColor="?colorOutline" />
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="?white40" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Please follow these steps to fix the issue:\n\n✦ Open Settings on your phone.\n\n✦ Go to 'Apps' or 'App Management' and find 'DarkGlass Widgets'.\n\n✦ Tap on 'Battery' and select 'Unrestricted' or 'Don't optimize'.\n\n✦ Set 'Background Restrictions' to 'Allow'.\n\n✦ Ensure the app is allowed to run in the background and the status bar notification is enabled.\n\nThis will help keep your widgets updated in real time without any interruptions." />
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:id="@id/faq_item_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:backgroundTint="@color/bottom_bg_amoled" app:cardCornerRadius="16.0dp" app:cardElevation="0.0dp" style="@style/Widget.Material3.CardView.Filled">
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:orientation="horizontal" android:id="@id/faq_header_2" android:background="?selectableItemBackground" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textColor="?white40" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Can't Add Widget to Home Screen ?" android:layout_weight="1.0" />
+                            <ImageView android:layout_gravity="center_vertical" android:id="@id/faq_arrow_2" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_add" app:tint="?white40" />
+                        </LinearLayout>
+                        <LinearLayout android:orientation="vertical" android:id="@id/faq_content_2" android:paddingBottom="16.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp">
+                            <com.google.android.material.divider.MaterialDivider android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginBottom="16.0dp" android:alpha="0.2" app:dividerColor="?colorOutline" />
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="?white40" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="If you have configured a widget and nothing happens when you try to add it to the home screen, or if it's added but doesn't display the selected photos, you can try adding it directly from your home screen.\n\nInstructions may vary depending on your Android version, device manufacturer, and home screen launcher, but generally, the process is as follows:\n\n✦ Long press on an empty space on your home screen until a pop-up menu appears.\n✦ Locate the Widgets option.\n✦ Search for DarkGlass Widgets within the available widgets.\n✦ Drag it to your home screen and configure it as usual." />
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:id="@id/faq_item_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:backgroundTint="@color/bottom_bg_amoled" app:cardCornerRadius="16.0dp" app:cardElevation="0.0dp" style="@style/Widget.Material3.CardView.Filled">
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:orientation="horizontal" android:id="@id/faq_header_3" android:background="?selectableItemBackground" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textColor="?white40" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="The widget does not work after restarting the phone" android:layout_weight="1.0" />
+                            <ImageView android:layout_gravity="center_vertical" android:id="@id/faq_arrow_3" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_add" app:tint="?white40" />
+                        </LinearLayout>
+                        <LinearLayout android:orientation="vertical" android:id="@id/faq_content_3" android:paddingBottom="16.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp">
+                            <com.google.android.material.divider.MaterialDivider android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginBottom="16.0dp" android:alpha="0.2" app:dividerColor="?colorOutline" />
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="?white40" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="When your phone restarts, Android sends a signal to apps to notify them, so they can restart themselves. Unfortunately, some device manufacturers (such as Xiaomi, Redmi, Huawei, and others) block this signal.\n\nTo enable this functionality, change the Auto Start permission in your security app." />
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:id="@id/faq_item_4" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" app:cardCornerRadius="16.0dp" app:cardElevation="0.0dp" style="@style/Widget.Material3.CardView.Filled">
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:orientation="horizontal" android:id="@id/faq_header_4" android:background="?selectableItemBackground" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textColor="?white40" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="How to customize widget colors?" android:layout_weight="1.0" />
+                            <ImageView android:layout_gravity="center_vertical" android:id="@id/faq_arrow_4" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_add" app:tint="?white40" />
+                        </LinearLayout>
+                        <LinearLayout android:orientation="vertical" android:id="@id/faq_content_4" android:paddingBottom="16.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp">
+                            <com.google.android.material.divider.MaterialDivider android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginBottom="16.0dp" android:alpha="0.2" app:dividerColor="?colorOutline" />
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="?white40" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="To customize widget colors:\n\n1. Long-press on the widget you want to customize.\n\n2. Tap the edit icon (pencil) that appears.\n\n3. Select the Colors tab in the customization screen.\n\n4. Choose a color scheme or enable Material You for dynamic colors that match your wallpaper (Android 12+ only).\n\n5. Tap 'Apply' to save your changes." />
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:id="@id/faq_item_5" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" app:cardCornerRadius="16.0dp" app:cardElevation="0.0dp" style="@style/Widget.Material3.CardView.Filled">
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:orientation="horizontal" android:id="@id/faq_header_5" android:background="?selectableItemBackground" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textColor="?white40" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="How to change shape of widget?" android:layout_weight="1.0" />
+                            <ImageView android:layout_gravity="center_vertical" android:id="@id/faq_arrow_5" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_add" app:tint="?white40" />
+                        </LinearLayout>
+                        <LinearLayout android:orientation="vertical" android:id="@id/faq_content_5" android:paddingBottom="16.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp">
+                            <com.google.android.material.divider.MaterialDivider android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginBottom="16.0dp" android:alpha="0.2" app:dividerColor="?colorOutline" />
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="?white40" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="To change the shape of your widget:\n\n1. Long-press on the widget you want to customize.\n\n2. Tap on the edit icon that appears.\n\n3. In the customization screen, select the 'Shape' tab.\n\n4. Choose from available shapes (rounded rectangle, circle, squircle, etc.).\n\n5. Tap 'Done' to apply your changes." />
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.BodySmall" android:textStyle="italic" android:textColor="?white40" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="[Animation will be shown here]" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

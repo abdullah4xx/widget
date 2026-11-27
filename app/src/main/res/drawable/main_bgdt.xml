@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="167.0dp" android:width="167.0dp" android:viewportWidth="389.0" android:viewportHeight="389.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="?minute" android:pathData="M194.5,194.5m-194.5,0a194.5,194.5 0,1 1,389 0a194.5,194.5 0,1 1,-389 0" android:strokeWidth="0.0" />
+    <path android:fillColor="?minute" android:pathData="M194.5,61.41c-73.38,0 -133.09,59.71 -133.09,133.09s59.71,133.09 133.09,133.09 133.09,-59.71 133.09,-133.09S267.88,61.41 194.5,61.41ZM194.5,325.59c-72.28,0 -131.09,-58.81 -131.09,-131.09S122.22,63.41 194.5,63.41s131.09,58.81 131.09,131.09 -58.81,131.09 -131.09,131.09Z" android:strokeWidth="0.0" />
+    <path android:fillColor="?minute" android:pathData="M194.5,251.26c-31.3,0 -56.76,-25.46 -56.76,-56.76s25.46,-56.76 56.76,-56.76 56.76,25.46 56.76,56.76 -25.46,56.76 -56.76,56.76ZM194.5,139.74c-30.19,0 -54.76,24.56 -54.76,54.76s24.56,54.76 54.76,54.76 54.76,-24.56 54.76,-54.76 -24.56,-54.76 -54.76,-54.76Z" android:strokeWidth="0.0" />
+    <path android:fillColor="?minute" android:pathData="M194.5,34.22m-22,0a22,22 0,1 1,44 0a22,22 0,1 1,-44 0" android:strokeWidth="0.0" />
+    <path android:fillColor="?bg" android:pathData="M194.5,194.5m-194.5,0a194.5,194.5 0,1 1,389 0a194.5,194.5 0,1 1,-389 0" android:strokeWidth="0.0" />
+    <path android:fillColor="?clockBg2" android:pathData="M194.5,61.41c-73.38,0 -133.09,59.71 -133.09,133.09s59.71,133.09 133.09,133.09 133.09,-59.71 133.09,-133.09S267.88,61.41 194.5,61.41ZM194.5,325.59c-72.28,0 -131.09,-58.81 -131.09,-131.09S122.22,63.41 194.5,63.41s131.09,58.81 131.09,131.09 -58.81,131.09 -131.09,131.09Z" android:strokeWidth="0.0" />
+    <path android:fillColor="?clockBg2" android:pathData="M194.5,251.26c-31.3,0 -56.76,-25.46 -56.76,-56.76s25.46,-56.76 56.76,-56.76 56.76,25.46 56.76,56.76 -25.46,56.76 -56.76,56.76ZM194.5,139.74c-30.19,0 -54.76,24.56 -54.76,54.76s24.56,54.76 54.76,54.76 54.76,-24.56 54.76,-54.76 -24.56,-54.76 -54.76,-54.76Z" android:strokeWidth="0.0" />
+</vector>

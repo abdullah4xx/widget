@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:paddingStart="4.0dp" android:paddingEnd="4.0dp">
+        <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textStyle="bold" android:textColor="?white" android:id="@id/category_title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Yellow Shades" android:layout_weight="1.0" />
+        <TextView android:textAppearance="@style/TextAppearance.Material3.BodySmall" android:textColor="@color/white40" android:id="@id/category_count" android:background="@drawable/rounded_dialog_background" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="6" android:alpha="0.7" android:paddingStart="12.0dp" android:paddingEnd="12.0dp" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/horizontal_palettes_recycler" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="0.0dp" android:paddingEnd="0.0dp" />
+</LinearLayout>

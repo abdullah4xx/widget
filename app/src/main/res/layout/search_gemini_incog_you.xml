@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme" android:id="@id/search_main_sq_view" android:padding="16.5dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="end|top" android:id="@id/deepseek" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/deepseek_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/deepseek_icon" android:layout_alignParentTop="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/grok" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/grok_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/grok_icon2" android:layout_alignParentTop="true" android:layout_alignParentStart="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/chatgpt" android:background="@drawable/chat_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <ImageView android:id="@id/chatgpt_icon" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/chat_gpt_icons" />
+    </RelativeLayout>
+</RelativeLayout>

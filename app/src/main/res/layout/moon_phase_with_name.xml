@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:id="@id/moon_name_widget_container" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/moon_phase_icon" android:layout_width="match_parent" android:layout_height="wrap_content" android:scaleType="fitCenter" android:layout_above="@id/moon_phase_name" android:layout_alignParentTop="true" android:contentDescription="Moon Phase Icon" />
+    <ImageView android:gravity="center" android:id="@id/moon_phase_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:contentDescription="Moon Phase Name" />
+</RelativeLayout>

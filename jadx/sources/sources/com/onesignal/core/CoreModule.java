@@ -1,0 +1,93 @@
+package com.onesignal.core;
+
+import defpackage.a02;
+import defpackage.al1;
+import defpackage.am1;
+import defpackage.az0;
+import defpackage.bi1;
+import defpackage.c23;
+import defpackage.d23;
+import defpackage.fh2;
+import defpackage.fi1;
+import defpackage.gf3;
+import defpackage.gh2;
+import defpackage.gi1;
+import defpackage.gl1;
+import defpackage.gy1;
+import defpackage.h73;
+import defpackage.hh2;
+import defpackage.ik1;
+import defpackage.ji1;
+import defpackage.jk1;
+import defpackage.kf0;
+import defpackage.kz2;
+import defpackage.lb0;
+import defpackage.lh1;
+import defpackage.ni1;
+import defpackage.oh1;
+import defpackage.pk0;
+import defpackage.po3;
+import defpackage.qh1;
+import defpackage.qn;
+import defpackage.rf1;
+import defpackage.rh1;
+import defpackage.sj4;
+import defpackage.sy0;
+import defpackage.th1;
+import defpackage.tj1;
+import defpackage.tk1;
+import defpackage.uh1;
+import defpackage.vy0;
+import defpackage.w60;
+import defpackage.ws1;
+import defpackage.x60;
+import defpackage.xf1;
+import defpackage.xj1;
+import defpackage.yg1;
+import defpackage.zg1;
+import defpackage.zl4;
+import defpackage.zz3;
+import java.util.LinkedHashSet;
+
+/* JADX INFO: loaded from: classes.dex */
+public final class CoreModule implements ni1 {
+    @Override // defpackage.ni1
+    public final void a(zz3 zz3Var) {
+        LinkedHashSet linkedHashSet = zz3Var.b(gf3.class).a;
+        linkedHashSet.add(jk1.class);
+        linkedHashSet.add(al1.class);
+        zz3Var.b(xf1.class).a.add(uh1.class);
+        zz3Var.b(rf1.class).a.add(th1.class);
+        zz3Var.a(lb0.o).a.add(yg1.class);
+        zz3Var.b(pk0.class).a.add(oh1.class);
+        zz3Var.b(sj4.class).a.add(gl1.class);
+        zz3Var.b(kf0.class).a.add(lh1.class);
+        zz3Var.b(ws1.class).a.add(fi1.class);
+        zz3Var.b(w60.class).a.add(w60.class);
+        zz3Var.b(az0.class).a.add(rh1.class);
+        zz3Var.b(h73.class).a.add(ik1.class);
+        zz3Var.b(sy0.class).a.add(qh1.class);
+        zz3Var.b(x60.class).a.add(al1.class);
+        zz3Var.b(vy0.class).a.add(al1.class);
+        zz3Var.b(gy1.class).a.add(gy1.class);
+        LinkedHashSet linkedHashSet2 = zz3Var.b(am1.class).a;
+        linkedHashSet2.add(am1.class);
+        linkedHashSet2.add(al1.class);
+        zz3Var.b(c23.class).a.add(c23.class);
+        LinkedHashSet linkedHashSet3 = zz3Var.b(d23.class).a;
+        linkedHashSet3.add(xj1.class);
+        linkedHashSet3.add(al1.class);
+        LinkedHashSet linkedHashSet4 = zz3Var.b(po3.class).a;
+        linkedHashSet4.add(po3.class);
+        linkedHashSet4.add(tk1.class);
+        zz3Var.b(a02.class).a.add(gi1.class);
+        LinkedHashSet linkedHashSet5 = zz3Var.b(qn.class).a;
+        linkedHashSet5.add(zg1.class);
+        linkedHashSet5.add(al1.class);
+        zz3Var.b(zl4.class).a.add(al1.class);
+        zz3Var.b(kz2.class).a.add(al1.class);
+        zz3Var.b(hh2.class).a.add(tj1.class);
+        zz3Var.b(fh2.class).a.add(bi1.class);
+        zz3Var.b(gh2.class).a.add(ji1.class);
+    }
+}

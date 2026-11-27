@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="20.0dp" android:width="20.0dp" android:viewportWidth="20.0" android:viewportHeight="20.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$moon_last_quarter1__0" android:pathData="M10,0V20A10,10 0,0 1,10 0Z" />
+    <path android:fillColor="#2a3042" android:pathData="M20,10A10,10 0,0 1,10 20V0A10,10 0,0 1,20 10Z" />
+</vector>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider android:description="@string/search" android:minWidth="250.0dp" android:minHeight="40.0dp" android:updatePeriodMillis="86400000" android:initialLayout="@layout/cal_google_widget_vert_r" android:resizeMode="horizontal" android:initialKeyguardLayout="@layout/cal_google_widget_vert_r" android:widgetCategory="home_screen|keyguard" android:previewLayout="@layout/cal_google_widget_vert_p" android:targetCellWidth="4" android:targetCellHeight="1"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

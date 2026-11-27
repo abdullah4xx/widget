@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:hint="@string/quote" app:boxBackgroundMode="outline" app:boxCornerRadiusBottomEnd="8.0dp" app:boxCornerRadiusBottomStart="8.0dp" app:boxCornerRadiusTopEnd="8.0dp" app:boxCornerRadiusTopStart="8.0dp">
+        <com.google.android.material.textfield.TextInputEditText android:gravity="top" android:id="@id/quoteInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="6" android:lines="4" android:inputType="textMultiLine" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/author_optional" app:boxBackgroundMode="outline" app:boxCornerRadiusBottomEnd="8.0dp" app:boxCornerRadiusBottomStart="8.0dp" app:boxCornerRadiusTopEnd="8.0dp" app:boxCornerRadiusTopStart="8.0dp">
+        <com.google.android.material.textfield.TextInputEditText android:id="@id/authorInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPersonName" />
+    </com.google.android.material.textfield.TextInputLayout>
+</LinearLayout>

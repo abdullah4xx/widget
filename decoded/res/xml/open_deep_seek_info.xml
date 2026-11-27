@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider android:description="@string/apps" android:minWidth="40.0dp" android:minHeight="40.0dp" android:updatePeriodMillis="86400000" android:initialLayout="@layout/open_deep_seek" android:previewImage="@drawable/deepseek_y_r" android:resizeMode="horizontal|vertical" android:initialKeyguardLayout="@layout/open_deep_seek" android:widgetCategory="home_screen|keyguard" android:targetCellWidth="1" android:targetCellHeight="1"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

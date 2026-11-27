@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="170.0dp" android:width="170.0dp" android:viewportWidth="170.0" android:viewportHeight="170.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$music_art_bg_5__0" android:pathData="M85,0L85,0A85,85 0,0 1,170 85L170,85A85,85 0,0 1,85 170L85,170A85,85 0,0 1,0 85L0,85A85,85 0,0 1,85 0z" android:strokeAlpha="0.75" android:fillAlpha="0.75" />
+</vector>

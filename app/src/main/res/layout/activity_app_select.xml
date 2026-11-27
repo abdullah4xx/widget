@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/main" android:background="#000000" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@id/toolbar" android:background="#000000" android:layout_width="match_parent" android:layout_height="?actionBarSize" android:elevation="0.0dp" app:navigationIconTint="#ffffff" app:title="Select App" app:titleTextColor="#ffffff" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.google.android.material.textfield.TextInputLayout android:textColorHint="@color/white55" android:layout_width="0.0dp" android:layout_height="wrap_content" android:hint="Search apps" android:layout_weight="1.0" app:boxBackgroundColor="#1a1a1a" app:boxCornerRadiusBottomEnd="50.0dp" app:boxCornerRadiusBottomStart="50.0dp" app:boxCornerRadiusTopEnd="50.0dp" app:boxCornerRadiusTopStart="50.0dp" app:boxStrokeColor="#333333" app:hintTextColor="@color/white55" app:startIconDrawable="@drawable/ic_search" app:startIconTint="@color/white" style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+            <com.google.android.material.textfield.TextInputEditText android:textSize="16.0sp" android:textColor="@color/white" android:id="@id/searchField" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:imeOptions="actionSearch" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.button.MaterialButton android:id="@id/clearSearchButton" android:visibility="gone" android:layout_width="48.0dp" android:layout_height="48.0dp" android:layout_marginStart="8.0dp" app:backgroundTint="@android:color/transparent" app:icon="@android:drawable/ic_menu_close_clear_cancel" app:iconTint="#cccccc" style="@style/Widget.Material3.Button.IconButton" />
+        <com.google.android.material.button.MaterialButton android:textColor="#ffffff" android:id="@id/searchButton" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Search" android:layout_marginStart="8.0dp" app:backgroundTint="#333333" style="@style/Widget.Material3.Button.TonalButton" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/loadingLayout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="24.0dp">
+        <com.google.android.material.card.MaterialCardView android:layout_width="wrap_content" android:layout_height="wrap_content" app:cardBackgroundColor="#1a1a1a" app:cardCornerRadius="24.0dp" app:cardElevation="0.0dp" app:strokeWidth="0.0dp">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="32.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.google.android.material.progressindicator.CircularProgressIndicator android:id="@id/progressBar" android:layout_width="48.0dp" android:layout_height="48.0dp" android:indeterminate="true" app:indicatorColor="@color/Purple" app:indicatorDirectionCircular="clockwise" app:indicatorSize="48.0dp" app:trackColor="#333333" app:trackThickness="4.0dp" />
+                <com.google.android.material.textview.MaterialTextView android:textAppearance="?textAppearanceTitleMedium" android:textColor="#ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="Loading apps" />
+                <com.google.android.material.textview.MaterialTextView android:textAppearance="?textAppearanceBodyMedium" android:textColor="#cccccc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Please wait..." />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+    <androidx.core.widget.NestedScrollView android:id="@id/mainContent" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.google.android.material.textview.MaterialTextView android:textAppearance="?textAppearanceBodyMedium" android:textColor="#cccccc" android:id="@id/appsCountText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:paddingBottom="16.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/emptyStateLayout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="32.0dp">
+        <com.google.android.material.card.MaterialCardView android:layout_width="80.0dp" android:layout_height="80.0dp" app:cardBackgroundColor="#1a1a1a" app:cardCornerRadius="40.0dp" app:cardElevation="0.0dp" app:strokeWidth="0.0dp">
+            <ImageView android:layout_gravity="center" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@android:drawable/ic_menu_search" app:tint="#cccccc" />
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.textview.MaterialTextView android:textAppearance="?textAppearanceHeadlineSmall" android:textColor="#ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:text="No apps found" />
+        <com.google.android.material.textview.MaterialTextView android:textAppearance="?textAppearanceBodyMedium" android:textColor="#cccccc" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="Try searching with different keywords\nor check your search filters" />
+        <com.google.android.material.button.MaterialButton android:textColor="#ffffff" android:id="@id/clearSearchEmptyButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:text="Clear search" app:backgroundTint="#333333" style="@style/Widget.Material3.Button.TonalButton" />
+    </LinearLayout>
+</LinearLayout>

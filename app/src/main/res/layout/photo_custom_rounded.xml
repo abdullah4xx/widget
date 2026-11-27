@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:gravity="center" android:id="@id/photo_circle_main" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/photo_circle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:clipToOutline="true">
+        <ImageView android:id="@id/background_imageDup" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/image_gradiant_bg" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/widgetImage" android:background="@drawable/rounded_for_allbb_rou" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:layout_centerInParent="true" android:clipToOutline="true" />
+        <ImageView android:id="@id/background_image_border" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_for_allbb_bor" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</RelativeLayout>

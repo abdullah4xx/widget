@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:gravity="center" android:id="@id/digi_oval" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/background_image_improve" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_bg2" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_for_all" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_border" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_with_border" android:layout_centerInParent="true" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="10.0dp" android:weightSum="4.0">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="2.0dp" android:layout_weight="1.0">
+            <RelativeLayout android:id="@id/main1" android:background="@drawable/num_bg2" android:layout_width="match_parent" android:layout_height="match_parent">
+                <ImageView android:id="@id/time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="2.0dp" android:layout_weight="1.0">
+            <RelativeLayout android:id="@id/main2" android:layout_width="match_parent" android:layout_height="match_parent">
+                <ImageView android:id="@id/calender" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+        <LinearLayout android:orientation="horizontal" android:background="@drawable/rounded_bg_15" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="2.0dp" android:weightSum="2.0" android:layout_weight="1.0">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                <ImageView android:id="@id/location1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_marginStart="3.0dp" android:layout_alignParentStart="true" />
+                <ImageView android:id="@id/location_time1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_marginEnd="3.0dp" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:background="@drawable/rounded_bg_15" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="2.0dp" android:weightSum="2.0" android:layout_weight="1.0">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                <ImageView android:id="@id/location2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_marginStart="3.0dp" android:layout_alignParentStart="true" />
+                <ImageView android:id="@id/location_time2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_marginEnd="3.0dp" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

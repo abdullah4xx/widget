@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:id="@id/music_done" android:layout_width="match_parent" android:layout_height="match_parent" android:clipToOutline="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/background_image_improve" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_bg_20" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounder_glow_bg8_36" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_border" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_for_all_with_border" android:layout_centerInParent="true" />
+    <RelativeLayout android:gravity="start|center" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textStyle="bold" android:textColor="?white" android:ellipsize="end" android:id="@id/text_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="125.0dp" android:text="" android:maxLines="1" android:singleLine="true" android:fontFamily="@font/product_med" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="start|center" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textColor="?white" android:ellipsize="end" android:id="@id/text_artist" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="105.0dp" android:text="" android:maxLines="1" android:singleLine="true" android:fontFamily="@font/product_med" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/album_art_parent" android:background="@drawable/music_face_fimale2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_alignParentStart="true">
+        <ImageView android:id="@id/album_art" android:background="@drawable/rounded_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerCrop" android:adjustViewBounds="true" android:layout_centerInParent="true" android:clipToOutline="true" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="end|top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_alignParentEnd="true">
+        <ImageView android:id="@id/main_tread_bg3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/music_mix_btn_play4" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="end|top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_alignParentEnd="true">
+        <ImageView android:id="@id/main_tread_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/music_mix_btn_play2" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="end|top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_alignParentEnd="true">
+        <ImageView android:id="@id/main_tread_bg2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/music_mix_btn_play3" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="end|top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_alignParentEnd="true">
+        <ImageView android:id="@id/main_tread" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/music_mix_btn_play" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="end|top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_alignParentEnd="true">
+        <ImageView android:id="@id/button_play_pause" android:background="?android:selectableItemBackgroundBorderless" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/btn_transparent" android:adjustViewBounds="true" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="start|bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_alignParentEnd="true">
+        <ImageView android:id="@id/button_previous" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/btn_transparent" android:adjustViewBounds="true" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_alignParentEnd="true">
+        <ImageView android:id="@id/button_next" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/btn_transparent" android:adjustViewBounds="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/show_if_permission_not_granted" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/permission_grant" />
+</RelativeLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="389.0dp" android:width="389.0dp" android:viewportWidth="389.0" android:viewportHeight="389.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$weather_172__0" android:pathData="M194.5,194.5m-194.5,0a194.5,194.5 0,1 1,389 0a194.5,194.5 0,1 1,-389 0" />
+    <path android:fillColor="#fff" android:pathData="M194.5,2A192.45,192.45 0,0 1,330.62 330.62a192.5,192.5 0,1 1,-211 -313.49A191.24,191.24 0,0 1,194.5 2m0,-2C87.08,0 0,87.08 0,194.5S87.08,389 194.5,389 389,301.92 389,194.5 301.92,0 194.5,0Z" android:strokeAlpha="0.35" android:fillAlpha="0.35" />
+    <path android:fillColor="#eabd00" android:pathData="M194.5,296.61A102.11,102.11 0,1 0,92.39 194.5,102.11 102.11,0 0,0 194.5,296.61Z" />
+    <path android:fillColor="#fff" android:pathData="M194.5,225.13h66.37a35.74,35.74 0,0 1,0 71.48H194.5Z" />
+    <path android:fillColor="#fff" android:pathData="M194.5,245.55m-51.05,0a51.05,51.05 0,1 1,102.1 0a51.05,51.05 0,1 1,-102.1 0" />
+</vector>

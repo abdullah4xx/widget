@@ -1,0 +1,98 @@
+package com.onesignal.notifications;
+
+import com.onesignal.notifications.internal.generation.impl.NotificationGenerationWorkManager;
+import com.onesignal.notifications.internal.receivereceipt.impl.ReceiveReceiptWorkManager;
+import com.onesignal.notifications.internal.restoration.impl.NotificationRestoreWorkManager;
+import defpackage.aj1;
+import defpackage.al1;
+import defpackage.bh1;
+import defpackage.bj1;
+import defpackage.bt2;
+import defpackage.dj1;
+import defpackage.ej1;
+import defpackage.ew2;
+import defpackage.fj1;
+import defpackage.fl1;
+import defpackage.fu2;
+import defpackage.gc4;
+import defpackage.gk3;
+import defpackage.hj1;
+import defpackage.hu2;
+import defpackage.hw2;
+import defpackage.ij1;
+import defpackage.iu2;
+import defpackage.js2;
+import defpackage.lc1;
+import defpackage.lj1;
+import defpackage.lk1;
+import defpackage.ls2;
+import defpackage.lw2;
+import defpackage.mj1;
+import defpackage.mk1;
+import defpackage.mw2;
+import defpackage.ni1;
+import defpackage.nj1;
+import defpackage.ok0;
+import defpackage.ok1;
+import defpackage.qi3;
+import defpackage.qk1;
+import defpackage.rj1;
+import defpackage.rk1;
+import defpackage.rt2;
+import defpackage.si1;
+import defpackage.ti1;
+import defpackage.tj1;
+import defpackage.vi1;
+import defpackage.vu2;
+import defpackage.wg1;
+import defpackage.wi1;
+import defpackage.wr2;
+import defpackage.xi1;
+import defpackage.xr2;
+import defpackage.xu2;
+import defpackage.yi1;
+import defpackage.yn;
+import defpackage.yr2;
+import defpackage.ys2;
+import defpackage.yv2;
+import defpackage.zi1;
+import defpackage.zz3;
+import java.util.LinkedHashSet;
+
+/* JADX INFO: loaded from: classes.dex */
+public final class NotificationsModule implements ni1 {
+    @Override // defpackage.ni1
+    public final void a(zz3 zz3Var) {
+        zz3Var.b(wr2.class).a.add(ti1.class);
+        zz3Var.b(NotificationRestoreWorkManager.class).a.add(nj1.class);
+        zz3Var.b(vu2.class).a.add(ij1.class);
+        zz3Var.b(yn.class).a.add(bh1.class);
+        zz3Var.b(xu2.class).a.add(lj1.class);
+        zz3Var.b(NotificationGenerationWorkManager.class).a.add(aj1.class);
+        zz3Var.b(xr2.class).a.add(vi1.class);
+        zz3Var.b(yr2.class).a.add(wi1.class);
+        zz3Var.b(rt2.class).a.add(dj1.class);
+        zz3Var.b(ls2.class).a.add(yi1.class);
+        zz3Var.b(gc4.class).a.add(fl1.class);
+        zz3Var.b(js2.class).a.add(xi1.class);
+        zz3Var.b(ys2.class).a.add(zi1.class);
+        zz3Var.b(yv2.class).a.add(mj1.class);
+        zz3Var.b(ew2.class).a.add(rj1.class);
+        zz3Var.b(fu2.class).a.add(ej1.class);
+        zz3Var.b(hu2.class).a.add(fj1.class);
+        zz3Var.b(iu2.class).a.add(hj1.class);
+        LinkedHashSet linkedHashSet = zz3Var.b(bt2.class).a;
+        linkedHashSet.add(bj1.class);
+        linkedHashSet.add(si1.class);
+        zz3Var.a(lw2.o).a.add(wg1.class);
+        LinkedHashSet linkedHashSet2 = zz3Var.a(mw2.o).a;
+        linkedHashSet2.add(lk1.class);
+        linkedHashSet2.add(mk1.class);
+        zz3Var.b(lc1.class).a.add(lc1.class);
+        zz3Var.b(qi3.class).a.add(ok1.class);
+        zz3Var.b(ReceiveReceiptWorkManager.class).a.add(rk1.class);
+        zz3Var.b(gk3.class).a.add(qk1.class);
+        zz3Var.b(ok0.class).a.add(al1.class);
+        zz3Var.b(hw2.class).a.add(tj1.class);
+    }
+}

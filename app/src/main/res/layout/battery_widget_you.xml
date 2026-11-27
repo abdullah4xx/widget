@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:gravity="center" android:id="@id/widget_container" android:padding="0.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:padding="3.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_for_circle" />
+    <ProgressBar android:id="@id/circularProgressBar" android:layout_width="match_parent" android:layout_height="match_parent" android:max="100" android:progress="30" android:progressDrawable="@drawable/circular_progress_bar" android:rotation="270.0" style="?android:progressBarStyleHorizontal" />
+    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/bat_counter" />
+    <ImageView android:padding="1.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_test" />
+    <ImageView android:id="@id/rotate_this" android:padding="1.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_test" />
+    <ImageView android:id="@id/bgphoto" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ImageView android:id="@id/stepCountText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" />
+    <TextView android:textColor="?fontMain" android:id="@id/stepCountLabel" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_above="@id/stepCountText" android:layout_alignParentBottom="true" android:layout_alignParentStart="true" />
+</RelativeLayout>

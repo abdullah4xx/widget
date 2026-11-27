@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme" android:id="@id/widget_container" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/background_image_improve" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_bg2" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_for_all" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_border" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_with_border" android:layout_centerInParent="true" />
+    <RelativeLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <ImageView android:id="@id/center_line" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/line_center3" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center|top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentStart="true">
+        <ImageView android:id="@id/sunrise_icon1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/up_sun_r2" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentStart="true">
+        <ImageView android:id="@id/sunrise_time1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="Sunset time" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentStart="true">
+        <ImageView android:id="@id/sunrise_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="Sunset time" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center|top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true">
+        <ImageView android:id="@id/sunset_icon1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/down_sun_r2" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true">
+        <ImageView android:id="@id/sunset_time1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="Sunset time" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true">
+        <ImageView android:id="@id/sunset_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="Sunset time" />
+    </RelativeLayout>
+</RelativeLayout>

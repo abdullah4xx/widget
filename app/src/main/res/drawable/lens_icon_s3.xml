@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="118.0dp" android:width="118.0dp" android:viewportWidth="118.0" android:viewportHeight="118.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@android:color/transparent" android:pathData="M59,59m-59,0a59,59 0,1 1,118 0a59,59 0,1 1,-118 0" android:strokeWidth="0.0" />
+    <path android:fillColor="?buttonIcons2" android:pathData="M49.89,59a9.11,9.1 0,1 0,18.22 0a9.11,9.1 0,1 0,-18.22 0z" android:strokeWidth="0.0" />
+    <path android:fillColor="?buttonIcons2" android:pathData="M52.91,38.42v4.18h-5.98c-2.39,0 -4.32,1.94 -4.32,4.33v0.9c0,0.07 0,0.15 0,0.23v4.85h-4.18v-7c0.02,-0.06 0.03,-0.12 0.04,-0.18 0.36,-3.49 2.9,-6.34 6.32,-7.11 0.26,-0.06 0.53,-0.1 0.79,-0.15l0.33,-0.05h7.01Z" android:strokeWidth="0.0" />
+    <path android:fillColor="?buttonIcons2" android:pathData="M79.58,45.89v7.01h-4.18v-5.98c0,-2.39 -1.94,-4.33 -4.33,-4.33h-5.98v-4.18h6.99c0.06,0.02 0.12,0.03 0.17,0.03 1.75,0.18 3.35,0.92 4.6,2.02 1.25,1.11 2.16,2.61 2.54,4.32 0.06,0.26 0.1,0.52 0.14,0.78l0.05,0.32Z" android:strokeWidth="0.0" />
+    <path android:fillColor="?buttonIcons2" android:pathData="M52.91,75.4v4.18h-6.99c-0.06,-0.02 -0.12,-0.03 -0.17,-0.03 -3.5,-0.37 -6.37,-2.91 -7.14,-6.35 -0.06,-0.25 -0.1,-0.51 -0.14,-0.77l-0.05,-0.32v-7.01h4.18v5.98c0,2.39 1.94,4.33 4.33,4.33h5.98Z" android:strokeWidth="0.0" />
+    <path android:fillColor="?buttonIcons2" android:pathData="M78.88,74.62c0,1.16 -0.45,2.25 -1.27,3.08s-1.92,1.27 -3.08,1.27 -2.25,-0.45 -3.08,-1.27 -1.27,-1.92 -1.27,-3.08c0,-2.4 1.95,-4.36 4.35,-4.36s4.35,1.96 4.35,4.36Z" android:strokeWidth="0.0" />
+</vector>

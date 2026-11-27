@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider android:description="@string/tap_counter" android:minWidth="110.0dp" android:minHeight="110.0dp" android:updatePeriodMillis="86400000" android:initialLayout="@layout/countdown_widget_provider_resp" android:configure="com.appslab.darkglass.widgets.activities.WidgetConfigActivityCountDownResp" android:resizeMode="horizontal|vertical" android:initialKeyguardLayout="@layout/countdown_widget_provider_resp" android:widgetCategory="home_screen|keyguard" android:widgetFeatures="reconfigurable" android:previewLayout="@layout/countdown_r_layout" android:targetCellWidth="2" android:targetCellHeight="2"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

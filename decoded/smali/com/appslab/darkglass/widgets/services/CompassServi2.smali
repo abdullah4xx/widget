@@ -1,0 +1,252 @@
+.class public Lcom/appslab/darkglass/widgets/services/CompassServi2;
+.super Landroid/app/Service;
+
+# interfaces
+.implements Landroid/hardware/SensorEventListener;
+
+
+# instance fields
+.field public n:Landroid/hardware/SensorManager;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Landroid/app/Service;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onAccuracyChanged(Landroid/hardware/Sensor;I)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final onBind(Landroid/content/Intent;)Landroid/os/IBinder;
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public final onCreate()V
+    .locals 5
+
+    invoke-super {p0}, Landroid/app/Service;->onCreate()V
+
+    const-string v0, "sensor"
+
+    invoke-virtual {p0, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/hardware/SensorManager;
+
+    iput-object v0, p0, Lcom/appslab/darkglass/widgets/services/CompassServi2;->n:Landroid/hardware/SensorManager;
+
+    const/4 v1, 0x3
+
+    invoke-virtual {v0, v1}, Landroid/hardware/SensorManager;->getDefaultSensor(I)Landroid/hardware/Sensor;
+
+    move-result-object v0
+
+    const/4 v1, 0x1
+
+    if-eqz v0, :cond_0
+
+    iget-object v2, p0, Lcom/appslab/darkglass/widgets/services/CompassServi2;->n:Landroid/hardware/SensorManager;
+
+    invoke-virtual {v2, p0, v0, v1}, Landroid/hardware/SensorManager;->registerListener(Landroid/hardware/SensorEventListener;Landroid/hardware/Sensor;I)Z
+
+    :cond_0
+    new-instance v0, Landroid/app/NotificationChannel;
+
+    const/4 v2, 0x2
+
+    const-string v3, "compass_service_channel"
+
+    const-string v4, "Compass Service"
+
+    invoke-direct {v0, v3, v4, v2}, Landroid/app/NotificationChannel;-><init>(Ljava/lang/String;Ljava/lang/CharSequence;I)V
+
+    const-string v2, "notification"
+
+    invoke-virtual {p0, v2}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Landroid/app/NotificationManager;
+
+    invoke-virtual {v2, v0}, Landroid/app/NotificationManager;->createNotificationChannel(Landroid/app/NotificationChannel;)V
+
+    new-instance v0, Lfs2;
+
+    invoke-direct {v0, p0, v3}, Lfs2;-><init>(Landroid/content/Context;Ljava/lang/String;)V
+
+    invoke-static {v4}, Lfs2;->b(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+
+    move-result-object v2
+
+    iput-object v2, v0, Lfs2;->e:Ljava/lang/CharSequence;
+
+    const-string v2, "Tracking your orientation in the background"
+
+    invoke-static {v2}, Lfs2;->b(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+
+    move-result-object v2
+
+    iput-object v2, v0, Lfs2;->f:Ljava/lang/CharSequence;
+
+    const/high16 v2, 0x7f100000
+
+    iget-object v3, v0, Lfs2;->w:Landroid/app/Notification;
+
+    iput v2, v3, Landroid/app/Notification;->icon:I
+
+    invoke-virtual {v0}, Lfs2;->a()Landroid/app/Notification;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v1, v0}, Landroid/app/Service;->startForeground(ILandroid/app/Notification;)V
+
+    return-void
+.end method
+
+.method public final onDestroy()V
+    .locals 1
+
+    invoke-super {p0}, Landroid/app/Service;->onDestroy()V
+
+    iget-object v0, p0, Lcom/appslab/darkglass/widgets/services/CompassServi2;->n:Landroid/hardware/SensorManager;
+
+    invoke-virtual {v0, p0}, Landroid/hardware/SensorManager;->unregisterListener(Landroid/hardware/SensorEventListener;)V
+
+    return-void
+.end method
+
+.method public final onSensorChanged(Landroid/hardware/SensorEvent;)V
+    .locals 10
+
+    iget-object v0, p1, Landroid/hardware/SensorEvent;->sensor:Landroid/hardware/Sensor;
+
+    invoke-virtual {v0}, Landroid/hardware/Sensor;->getType()I
+
+    move-result v0
+
+    const/4 v1, 0x3
+
+    if-ne v0, v1, :cond_2
+
+    iget-object p1, p1, Landroid/hardware/SensorEvent;->values:[F
+
+    const/4 v0, 0x0
+
+    aget p1, p1, v0
+
+    invoke-static {p1}, Ljava/lang/Math;->round(F)I
+
+    move-result p1
+
+    int-to-float v5, p1
+
+    invoke-static {p0}, Landroid/appwidget/AppWidgetManager;->getInstance(Landroid/content/Context;)Landroid/appwidget/AppWidgetManager;
+
+    move-result-object v3
+
+    invoke-static {v5}, Lcom/appslab/darkglass/widgets/componants/compass/CompassWidgetLarge2;->a(F)Ljava/lang/String;
+
+    move-result-object v7
+
+    if-eqz v7, :cond_1
+
+    sget-object p1, Lcom/appslab/darkglass/widgets/componants/compass/CompassWidgetLarge2;->a:Ljava/lang/String;
+
+    invoke-virtual {v7, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_1
+
+    sget-boolean p1, Lcom/appslab/darkglass/widgets/componants/compass/CompassWidgetLarge2;->b:Z
+
+    if-eqz p1, :cond_1
+
+    const-string p1, "vibrator"
+
+    invoke-virtual {p0, p1}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Landroid/os/Vibrator;
+
+    if-eqz p1, :cond_0
+
+    const-wide/16 v8, 0x32
+
+    const/4 v2, -0x1
+
+    invoke-static {v8, v9, v2}, Landroid/os/VibrationEffect;->createOneShot(JI)Landroid/os/VibrationEffect;
+
+    move-result-object v2
+
+    invoke-virtual {p1, v2}, Landroid/os/Vibrator;->vibrate(Landroid/os/VibrationEffect;)V
+
+    :cond_0
+    sput-object v7, Lcom/appslab/darkglass/widgets/componants/compass/CompassWidgetLarge2;->a:Ljava/lang/String;
+
+    sput-boolean v0, Lcom/appslab/darkglass/widgets/componants/compass/CompassWidgetLarge2;->b:Z
+
+    new-instance p1, Landroid/os/Handler;
+
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    move-result-object v2
+
+    invoke-direct {p1, v2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    new-instance v2, Lb5;
+
+    invoke-direct {v2, v1}, Lb5;-><init>(I)V
+
+    const-wide/16 v8, 0x1f4
+
+    invoke-virtual {p1, v2, v8, v9}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+
+    :cond_1
+    new-instance p1, Landroid/content/ComponentName;
+
+    const-class v1, Lcom/appslab/darkglass/widgets/componants/compass/CompassWidgetLarge2;
+
+    invoke-direct {p1, p0, v1}, Landroid/content/ComponentName;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    invoke-virtual {v3, p1}, Landroid/appwidget/AppWidgetManager;->getAppWidgetIds(Landroid/content/ComponentName;)[I
+
+    move-result-object p1
+
+    array-length v1, p1
+
+    :goto_0
+    if-ge v0, v1, :cond_2
+
+    aget v4, p1, v0
+
+    invoke-virtual {v3, v4}, Landroid/appwidget/AppWidgetManager;->getAppWidgetOptions(I)Landroid/os/Bundle;
+
+    move-result-object v6
+
+    move-object v2, p0
+
+    invoke-static/range {v2 .. v7}, Lcom/appslab/darkglass/widgets/componants/compass/CompassWidgetLarge2;->c(Landroid/content/Context;Landroid/appwidget/AppWidgetManager;IFLandroid/os/Bundle;Ljava/lang/String;)V
+
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_0
+
+    :cond_2
+    return-void
+.end method

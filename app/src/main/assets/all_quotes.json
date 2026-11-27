@@ -1,0 +1,5002 @@
+[
+  {
+    "id": 1,
+    "quote": "Start today. Tomorrow needs your courage now.",
+    "author": "Unknown"
+  },
+  {
+    "id": 2,
+    "quote": "Chase purpose, not applause.",
+    "author": "Unknown"
+  },
+  {
+    "id": 3,
+    "quote": "Your story matters. Keep writing it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 4,
+    "quote": "Build bridges. Burn doubts. Believe deeply.",
+    "author": "Unknown"
+  },
+  {
+    "id": 5,
+    "quote": "Rise.",
+    "author": "Unknown"
+  },
+  {
+    "id": 6,
+    "quote": "Seeds planted today become tomorrow's forest.",
+    "author": "Unknown"
+  },
+  {
+    "id": 7,
+    "quote": "Choose joy daily.",
+    "author": "Unknown"
+  },
+  {
+    "id": 8,
+    "quote": "Storms make roots grow deeper and stronger.",
+    "author": "Unknown"
+  },
+  {
+    "id": 9,
+    "quote": "Your pace doesn't matter. Forward is forward.",
+    "author": "Unknown"
+  },
+  {
+    "id": 10,
+    "quote": "Collect moments, not things.",
+    "author": "Unknown"
+  },
+  {
+    "id": 11,
+    "quote": "Be someone's reason to believe in goodness.",
+    "author": "Unknown"
+  },
+  {
+    "id": 12,
+    "quote": "Stars shine brightest in darkness.",
+    "author": "Unknown"
+  },
+  {
+    "id": 13,
+    "quote": "Today's struggle. Tomorrow's strength. Always growing.",
+    "author": "Unknown"
+  },
+  {
+    "id": 14,
+    "quote": "Dance anyway.",
+    "author": "Unknown"
+  },
+  {
+    "id": 15,
+    "quote": "Your mindset is your greatest strength.",
+    "author": "Unknown"
+  },
+  {
+    "id": 16,
+    "quote": "Rise. Shine. Repeat. The world needs you.",
+    "author": "Unknown"
+  },
+  {
+    "id": 17,
+    "quote": "Progress over perfection. Always.",
+    "author": "Unknown"
+  },
+  {
+    "id": 18,
+    "quote": "Good things take time. Great things take patience.",
+    "author": "Unknown"
+  },
+  {
+    "id": 19,
+    "quote": "Create sunshine on cloudy days.",
+    "author": "Unknown"
+  },
+  {
+    "id": 20,
+    "quote": "Words build worlds. Choose wisely. Speak kindly.",
+    "author": "Unknown"
+  },
+  {
+    "id": 21,
+    "quote": "Fall seven. Rise eight.",
+    "author": "Unknown"
+  },
+  {
+    "id": 22,
+    "quote": "Your potential is infinite. Go explore it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 23,
+    "quote": "Happiness blooms from within.",
+    "author": "Unknown"
+  },
+  {
+    "id": 24,
+    "quote": "Be the person who makes everyone feel seen.",
+    "author": "Unknown"
+  },
+  {
+    "id": 25,
+    "quote": "Yesterday's gone. Tomorrow's not promised. Today's yours.",
+    "author": "Unknown"
+  },
+  {
+    "id": 26,
+    "quote": "Focus on the step, not the staircase.",
+    "author": "Unknown"
+  },
+  {
+    "id": 27,
+    "quote": "Kindness: free to give, priceless to receive.",
+    "author": "Unknown"
+  },
+  {
+    "id": 28,
+    "quote": "Own your journey.",
+    "author": "Unknown"
+  },
+  {
+    "id": 29,
+    "quote": "Breathe deep. Reset. Begin again. You've got this.",
+    "author": "Unknown"
+  },
+  {
+    "id": 30,
+    "quote": "Growth lives outside comfort zones.",
+    "author": "Unknown"
+  },
+  {
+    "id": 31,
+    "quote": "Energy attracts energy. Choose yours wisely.",
+    "author": "Unknown"
+  },
+  {
+    "id": 32,
+    "quote": "Mountains move for those who dare to climb.",
+    "author": "Unknown"
+  },
+  {
+    "id": 33,
+    "quote": "Smile more.",
+    "author": "Unknown"
+  },
+  {
+    "id": 34,
+    "quote": "Difficult roads often lead to beautiful destinations.",
+    "author": "Unknown"
+  },
+  {
+    "id": 35,
+    "quote": "Wake with purpose. Sleep with peace.",
+    "author": "Unknown"
+  },
+  {
+    "id": 36,
+    "quote": "The best time? Now. The best day? Today.",
+    "author": "Unknown"
+  },
+  {
+    "id": 37,
+    "quote": "Bloom boldly.",
+    "author": "Unknown"
+  },
+  {
+    "id": 38,
+    "quote": "Attitude shapes altitude. Aim high. Fly higher.",
+    "author": "Unknown"
+  },
+  {
+    "id": 39,
+    "quote": "Coffee in hand, confidence in heart.",
+    "author": "Unknown"
+  },
+  {
+    "id": 40,
+    "quote": "Be a voice, not an echo.",
+    "author": "Unknown"
+  },
+  {
+    "id": 41,
+    "quote": "Trust the process. Love the journey. Embrace growth.",
+    "author": "Unknown"
+  },
+  {
+    "id": 42,
+    "quote": "Rain grows flowers, not thunder.",
+    "author": "Unknown"
+  },
+  {
+    "id": 43,
+    "quote": "Your only limit? Your mindset. Break it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 44,
+    "quote": "Monday: Another chance to get it right.",
+    "author": "Unknown"
+  },
+  {
+    "id": 45,
+    "quote": "Look how far you've come.",
+    "author": "Unknown"
+  },
+  {
+    "id": 46,
+    "quote": "Life's tough. You're tougher. Keep going.",
+    "author": "Unknown"
+  },
+  {
+    "id": 47,
+    "quote": "Tomorrow's unwritten. You hold the pen.",
+    "author": "Unknown"
+  },
+  {
+    "id": 48,
+    "quote": "Gratitude changes everything.",
+    "author": "Unknown"
+  },
+  {
+    "id": 49,
+    "quote": "You have wings. Time to fly.",
+    "author": "Unknown"
+  },
+  {
+    "id": 50,
+    "quote": "Real recognizes real. Stay authentic. Stay you.",
+    "author": "Unknown"
+  },
+  {
+    "id": 51,
+    "quote": "Stop waiting. Start creating.",
+    "author": "Unknown"
+  },
+  {
+    "id": 52,
+    "quote": "Every sunrise whispers: try again.",
+    "author": "Unknown"
+  },
+  {
+    "id": 53,
+    "quote": "Be gentle with yourself. You're human. You're learning.",
+    "author": "Unknown"
+  },
+  {
+    "id": 54,
+    "quote": "Speed doesn't matter. Direction does.",
+    "author": "Unknown"
+  },
+  {
+    "id": 55,
+    "quote": "Peace begins with one smile.",
+    "author": "Unknown"
+  },
+  {
+    "id": 56,
+    "quote": "Collect moments. Create memories. Choose joy.",
+    "author": "Unknown"
+  },
+  {
+    "id": 57,
+    "quote": "The view from the top? Worth every step.",
+    "author": "Unknown"
+  },
+  {
+    "id": 58,
+    "quote": "Shine.",
+    "author": "Unknown"
+  },
+  {
+    "id": 59,
+    "quote": "Your story isn't over. Turn the page. Write more.",
+    "author": "Unknown"
+  },
+  {
+    "id": 60,
+    "quote": "Grateful. Growing. Glowing.",
+    "author": "Unknown"
+  },
+  {
+    "id": 61,
+    "quote": "Challenges? Just adventures wearing disguises.",
+    "author": "Unknown"
+  },
+  {
+    "id": 62,
+    "quote": "Patience. Good things are coming your way.",
+    "author": "Unknown"
+  },
+  {
+    "id": 63,
+    "quote": "Your presence is a gift to this world.",
+    "author": "Unknown"
+  },
+  {
+    "id": 64,
+    "quote": "Stay humble. Work hard. Be kind. Repeat.",
+    "author": "Unknown"
+  },
+  {
+    "id": 65,
+    "quote": "The sun rises. So will you.",
+    "author": "Unknown"
+  },
+  {
+    "id": 66,
+    "quote": "Past is past. Present is power. Future is possibility.",
+    "author": "Unknown"
+  },
+  {
+    "id": 67,
+    "quote": "Your future self is cheering for you.",
+    "author": "Unknown"
+  },
+  {
+    "id": 68,
+    "quote": "Be the person your pet thinks you are.",
+    "author": "Unknown"
+  },
+  {
+    "id": 69,
+    "quote": "Courage over comfort. Always choose courage.",
+    "author": "Unknown"
+  },
+  {
+    "id": 70,
+    "quote": "Life's short. Make it count. Make it sweet.",
+    "author": "Unknown"
+  },
+  {
+    "id": 71,
+    "quote": "Comeback > Setback.",
+    "author": "Unknown"
+  },
+  {
+    "id": 72,
+    "quote": "Spread kindness like it's confetti.",
+    "author": "Unknown"
+  },
+  {
+    "id": 73,
+    "quote": "Be someone's rainbow today.",
+    "author": "Unknown"
+  },
+  {
+    "id": 74,
+    "quote": "Dreams don't expire. Keep chasing. Keep believing.",
+    "author": "Unknown"
+  },
+  {
+    "id": 75,
+    "quote": "Breathe. You've got this.",
+    "author": "Unknown"
+  },
+  {
+    "id": 76,
+    "quote": "Every day. Second chance. Fresh start. New beginning.",
+    "author": "Unknown"
+  },
+  {
+    "id": 77,
+    "quote": "Be yourself. Everyone else is already taken.",
+    "author": "Unknown"
+  },
+  {
+    "id": 78,
+    "quote": "Your life. Your message. Make it count.",
+    "author": "Unknown"
+  },
+  {
+    "id": 79,
+    "quote": "Start small. Dream big. Act now.",
+    "author": "Unknown"
+  },
+  {
+    "id": 80,
+    "quote": "The world needs exactly what you have to offer.",
+    "author": "Unknown"
+  },
+  {
+    "id": 81,
+    "quote": "Be brave enough to suck at something new.",
+    "author": "Unknown"
+  },
+  {
+    "id": 82,
+    "quote": "Mistakes teach. They don't define.",
+    "author": "Unknown"
+  },
+  {
+    "id": 83,
+    "quote": "Happiness looks beautiful on you. Wear it often.",
+    "author": "Unknown"
+  },
+  {
+    "id": 84,
+    "quote": "Face the sun. Shadows fall behind.",
+    "author": "Unknown"
+  },
+  {
+    "id": 85,
+    "quote": "You are enough.",
+    "author": "Unknown"
+  },
+  {
+    "id": 86,
+    "quote": "Growth happens outside comfort zones. Step out.",
+    "author": "Unknown"
+  },
+  {
+    "id": 87,
+    "quote": "Be the change.",
+    "author": "Unknown"
+  },
+  {
+    "id": 88,
+    "quote": "Your value isn't determined by others' blindness.",
+    "author": "Unknown"
+  },
+  {
+    "id": 89,
+    "quote": "Stay positive. Better days are loading...",
+    "author": "Unknown"
+  },
+  {
+    "id": 90,
+    "quote": "Trust timing. Your moment is coming.",
+    "author": "Unknown"
+  },
+  {
+    "id": 91,
+    "quote": "Make someone smile today. Start with yourself.",
+    "author": "Unknown"
+  },
+  {
+    "id": 92,
+    "quote": "Life's beautiful. Open your eyes.",
+    "author": "Unknown"
+  },
+  {
+    "id": 93,
+    "quote": "Keep calm. Keep growing. Keep glowing.",
+    "author": "Unknown"
+  },
+  {
+    "id": 94,
+    "quote": "Limitless.",
+    "author": "Unknown"
+  },
+  {
+    "id": 95,
+    "quote": "Make today so good, yesterday gets jealous.",
+    "author": "Unknown"
+  },
+  {
+    "id": 96,
+    "quote": "Trust yourself. You know the way.",
+    "author": "Unknown"
+  },
+  {
+    "id": 97,
+    "quote": "Thankful for everything. Big. Small. In between.",
+    "author": "Unknown"
+  },
+  {
+    "id": 98,
+    "quote": "Dreams are waiting. Go get them.",
+    "author": "Unknown"
+  },
+  {
+    "id": 99,
+    "quote": "Almost there. Keep pushing.",
+    "author": "Unknown"
+  },
+  {
+    "id": 100,
+    "quote": "Life's happening FOR you, not TO you.",
+    "author": "Unknown"
+  },
+  {
+    "id": 101,
+    "quote": "Your best days? Still ahead. Keep moving forward.",
+    "author": "Unknown"
+  },
+  {
+    "id": 102,
+    "quote": "Progress is progress. Celebrate it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 103,
+    "quote": "Every ending births a beginning.",
+    "author": "Unknown"
+  },
+  {
+    "id": 104,
+    "quote": "Stressed is just desserts spelled backwards.",
+    "author": "Unknown"
+  },
+  {
+    "id": 105,
+    "quote": "Hope anchors the soul.",
+    "author": "Unknown"
+  },
+  {
+    "id": 106,
+    "quote": "Your heart knows. Listen. Trust. Follow.",
+    "author": "Unknown"
+  },
+  {
+    "id": 107,
+    "quote": "Hero of your story: You.",
+    "author": "Unknown"
+  },
+  {
+    "id": 108,
+    "quote": "Stronger than you know. Braver than you feel.",
+    "author": "Unknown"
+  },
+  {
+    "id": 109,
+    "quote": "Kindness: Your superpower. Use it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 110,
+    "quote": "Today = Possibilities.",
+    "author": "Unknown"
+  },
+  {
+    "id": 111,
+    "quote": "Your courage inspires nations.",
+    "author": "Unknown"
+  },
+  {
+    "id": 112,
+    "quote": "Be real. The world needs authentic souls.",
+    "author": "Unknown"
+  },
+  {
+    "id": 113,
+    "quote": "Grace under pressure = True strength.",
+    "author": "Unknown"
+  },
+  {
+    "id": 114,
+    "quote": "Beautiful journey. Embrace every step. Love every lesson.",
+    "author": "Unknown"
+  },
+  {
+    "id": 115,
+    "quote": "Find joy everywhere.",
+    "author": "Unknown"
+  },
+  {
+    "id": 116,
+    "quote": "You matter. Your dreams matter. Your story matters.",
+    "author": "Unknown"
+  },
+  {
+    "id": 117,
+    "quote": "Keep shining. Darkness needs your light.",
+    "author": "Unknown"
+  },
+  {
+    "id": 118,
+    "quote": "Patient with yourself. Growth takes time.",
+    "author": "Unknown"
+  },
+  {
+    "id": 119,
+    "quote": "Valid dreams. Valid goals. Valid you.",
+    "author": "Unknown"
+  },
+  {
+    "id": 120,
+    "quote": "Hope > Fear.",
+    "author": "Unknown"
+  },
+  {
+    "id": 121,
+    "quote": "Right place. Right time. Right now.",
+    "author": "Unknown"
+  },
+  {
+    "id": 122,
+    "quote": "Head high. Heart open. Spirit free.",
+    "author": "Unknown"
+  },
+  {
+    "id": 123,
+    "quote": "Your strength amazes me.",
+    "author": "Unknown"
+  },
+  {
+    "id": 124,
+    "quote": "Be good. Do good. Spread good.",
+    "author": "Unknown"
+  },
+  {
+    "id": 125,
+    "quote": "Life = Gift. Unwrap daily.",
+    "author": "Unknown"
+  },
+  {
+    "id": 126,
+    "quote": "Endless possibilities await you.",
+    "author": "Unknown"
+  },
+  {
+    "id": 127,
+    "quote": "Focus. Patience. Success. In that order.",
+    "author": "Unknown"
+  },
+  {
+    "id": 128,
+    "quote": "Making a difference, one day at a time.",
+    "author": "Unknown"
+  },
+  {
+    "id": 129,
+    "quote": "Believe.",
+    "author": "Unknown"
+  },
+  {
+    "id": 130,
+    "quote": "Your happiness? Worth everything. Fight for it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 131,
+    "quote": "Everyone's fighting something. Choose kindness.",
+    "author": "Unknown"
+  },
+  {
+    "id": 132,
+    "quote": "Dreams calling. Answer them. Chase them. Catch them.",
+    "author": "Unknown"
+  },
+  {
+    "id": 133,
+    "quote": "Success: A journey of small steps.",
+    "author": "Unknown"
+  },
+  {
+    "id": 134,
+    "quote": "Braver than you believe. Stronger than you seem.",
+    "author": "Unknown"
+  },
+  {
+    "id": 135,
+    "quote": "Forward. Always forward.",
+    "author": "Unknown"
+  },
+  {
+    "id": 136,
+    "quote": "Your kindness creates waves of change.",
+    "author": "Unknown"
+  },
+  {
+    "id": 137,
+    "quote": "Pride in your journey. Joy in your growth.",
+    "author": "Unknown"
+  },
+  {
+    "id": 138,
+    "quote": "Capable of amazing things. Yes, you.",
+    "author": "Unknown"
+  },
+  {
+    "id": 139,
+    "quote": "Dreams don't die. Water them. Watch them grow.",
+    "author": "Unknown"
+  },
+  {
+    "id": 140,
+    "quote": "Best yet to come.",
+    "author": "Unknown"
+  },
+  {
+    "id": 141,
+    "quote": "Stay true. Stay you. Stay wonderful.",
+    "author": "Unknown"
+  },
+  {
+    "id": 142,
+    "quote": "Writing a masterpiece. Your life. Your story.",
+    "author": "Unknown"
+  },
+  {
+    "id": 143,
+    "quote": "Push harder. Breakthrough's coming.",
+    "author": "Unknown"
+  },
+  {
+    "id": 144,
+    "quote": "Persistence pays. Keep going. Keep growing.",
+    "author": "Unknown"
+  },
+  {
+    "id": 145,
+    "quote": "Sunshine on cloudy days: Be it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 146,
+    "quote": "Better than you think. Stronger than you know.",
+    "author": "Unknown"
+  },
+  {
+    "id": 147,
+    "quote": "Grow. Glow. Go.",
+    "author": "Unknown"
+  },
+  {
+    "id": 148,
+    "quote": "Every effort counts. Every step matters.",
+    "author": "Unknown"
+  },
+  {
+    "id": 149,
+    "quote": "Stay curious. Wonder awaits.",
+    "author": "Unknown"
+  },
+  {
+    "id": 150,
+    "quote": "Right path. Right pace. Right now.",
+    "author": "Unknown"
+  },
+  {
+    "id": 151,
+    "quote": "New day = New chance.",
+    "author": "Unknown"
+  },
+  {
+    "id": 152,
+    "quote": "Remarkable resilience. That's you.",
+    "author": "Unknown"
+  },
+  {
+    "id": 153,
+    "quote": "Dream it. Do it. Live it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 154,
+    "quote": "Creating beauty with every choice.",
+    "author": "Unknown"
+  },
+  {
+    "id": 155,
+    "quote": "Hope wins. Always bet on hope.",
+    "author": "Unknown"
+  },
+  {
+    "id": 156,
+    "quote": "Your courage changes worlds.",
+    "author": "Unknown"
+  },
+  {
+    "id": 157,
+    "quote": "Chase what sets your soul on fire.",
+    "author": "Unknown"
+  },
+  {
+    "id": 158,
+    "quote": "Perfect as you are. Growing as you go.",
+    "author": "Unknown"
+  },
+  {
+    "id": 159,
+    "quote": "Future you says thanks.",
+    "author": "Unknown"
+  },
+  {
+    "id": 160,
+    "quote": "Impact: Greater than you imagine.",
+    "author": "Unknown"
+  },
+  {
+    "id": 161,
+    "quote": "This too shall pass. You'll rise again.",
+    "author": "Unknown"
+  },
+  {
+    "id": 162,
+    "quote": "Worthy. Deserving. Capable. That's you.",
+    "author": "Unknown"
+  },
+  {
+    "id": 163,
+    "quote": "Learn. Grow. Repeat.",
+    "author": "Unknown"
+  },
+  {
+    "id": 164,
+    "quote": "Your journey inspires thousands.",
+    "author": "Unknown"
+  },
+  {
+    "id": 165,
+    "quote": "Self-kindness first. Always.",
+    "author": "Unknown"
+  },
+  {
+    "id": 166,
+    "quote": "Daily progress. Daily growth. Daily wins.",
+    "author": "Unknown"
+  },
+  {
+    "id": 167,
+    "quote": "Good things coming. Stay ready.",
+    "author": "Unknown"
+  },
+  {
+    "id": 168,
+    "quote": "Dreams worth chasing. Life worth living.",
+    "author": "Unknown"
+  },
+  {
+    "id": 169,
+    "quote": "Professional overthinker, amateur action-taker.",
+    "author": "Unknown"
+  },
+  {
+    "id": 170,
+    "quote": "Success loading... Please wait.",
+    "author": "Unknown"
+  },
+  {
+    "id": 171,
+    "quote": "Challenge accepted. Growth guaranteed.",
+    "author": "Unknown"
+  },
+  {
+    "id": 172,
+    "quote": "Be someone's reason to believe in humanity.",
+    "author": "Unknown"
+  },
+  {
+    "id": 173,
+    "quote": "Unique path. Honor it. Walk it. Own it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 174,
+    "quote": "Small steps. Big dreams. Daily action.",
+    "author": "Unknown"
+  },
+  {
+    "id": 175,
+    "quote": "My superpower? Remembering everything at 3 AM.",
+    "author": "Unknown"
+  },
+  {
+    "id": 176,
+    "quote": "Incredible things await you.",
+    "author": "Unknown"
+  },
+  {
+    "id": 177,
+    "quote": "Challenge = Opportunity in disguise.",
+    "author": "Unknown"
+  },
+  {
+    "id": 178,
+    "quote": "Your light guides others home.",
+    "author": "Unknown"
+  },
+  {
+    "id": 179,
+    "quote": "Victory is near. Keep pushing.",
+    "author": "Unknown"
+  },
+  {
+    "id": 180,
+    "quote": "Building greatness. Brick by brick. Day by day.",
+    "author": "Unknown"
+  },
+  {
+    "id": 181,
+    "quote": "Focus on what matters most.",
+    "author": "Unknown"
+  },
+  {
+    "id": 182,
+    "quote": "No effort wasted. Everything teaches.",
+    "author": "Unknown"
+  },
+  {
+    "id": 183,
+    "quote": "Heart open. Mind ready. Spirit willing.",
+    "author": "Unknown"
+  },
+  {
+    "id": 184,
+    "quote": "Deserve happiness. Claim it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 185,
+    "quote": "Good vibes only? Nah. Real vibes always.",
+    "author": "Unknown"
+  },
+  {
+    "id": 186,
+    "quote": "Growth looks good on you.",
+    "author": "Unknown"
+  },
+  {
+    "id": 187,
+    "quote": "Vision clear. Path certain. Success inevitable.",
+    "author": "Unknown"
+  },
+  {
+    "id": 188,
+    "quote": "Creating sunshine in the storm.",
+    "author": "Unknown"
+  },
+  {
+    "id": 189,
+    "quote": "The climb is worth the view.",
+    "author": "Unknown"
+  },
+  {
+    "id": 190,
+    "quote": "Radiate what you want to attract.",
+    "author": "Unknown"
+  },
+  {
+    "id": 191,
+    "quote": "Dreams within reach. Stretch a little more.",
+    "author": "Unknown"
+  },
+  {
+    "id": 192,
+    "quote": "Every step forward counts.",
+    "author": "Unknown"
+  },
+  {
+    "id": 193,
+    "quote": "Exactly where you need to be.",
+    "author": "Unknown"
+  },
+  {
+    "id": 194,
+    "quote": "Success approaching. Stay consistent.",
+    "author": "Unknown"
+  },
+  {
+    "id": 195,
+    "quote": "Your journey. Your rules. Your victory.",
+    "author": "Unknown"
+  },
+  {
+    "id": 196,
+    "quote": "Committed to growth. Addicted to progress.",
+    "author": "Unknown"
+  },
+  {
+    "id": 197,
+    "quote": "Making it happen. Watch me.",
+    "author": "Unknown"
+  },
+  {
+    "id": 198,
+    "quote": "Unbreakable spirit. Unstoppable force.",
+    "author": "Unknown"
+  },
+  {
+    "id": 199,
+    "quote": "Determination level: Maximum.",
+    "author": "Unknown"
+  },
+  {
+    "id": 200,
+    "quote": "Light the way. Others will follow.",
+    "author": "Unknown"
+  },
+  {
+    "id": 201,
+    "quote": "Closer than yesterday. Stronger than before.",
+    "author": "Unknown"
+  },
+  {
+    "id": 202,
+    "quote": "Push boundaries. Break limits. Create history.",
+    "author": "Unknown"
+  },
+  {
+    "id": 203,
+    "quote": "Passion: Contagious. Spread it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 204,
+    "quote": "Hungry for success. Starving for growth.",
+    "author": "Unknown"
+  },
+  {
+    "id": 205,
+    "quote": "Destined for greatness. Born to shine.",
+    "author": "Unknown"
+  },
+  {
+    "id": 206,
+    "quote": "Clear vision. Bold action. Certain success.",
+    "author": "Unknown"
+  },
+  {
+    "id": 207,
+    "quote": "Your progress inspires nations.",
+    "author": "Unknown"
+  },
+  {
+    "id": 208,
+    "quote": "Bold moves only.",
+    "author": "Unknown"
+  },
+  {
+    "id": 209,
+    "quote": "Take time. Make memories. Find joy.",
+    "author": "Unknown"
+  },
+  {
+    "id": 210,
+    "quote": "Perfect is overrated. Authentic is priceless.",
+    "author": "Unknown"
+  },
+  {
+    "id": 211,
+    "quote": "Success story: Currently writing.",
+    "author": "Unknown"
+  },
+  {
+    "id": 212,
+    "quote": "Faith in the journey. Trust in the process.",
+    "author": "Unknown"
+  },
+  {
+    "id": 213,
+    "quote": "Your energy shifts atmospheres.",
+    "author": "Unknown"
+  },
+  {
+    "id": 214,
+    "quote": "Grounded roots. Soaring dreams.",
+    "author": "Unknown"
+  },
+  {
+    "id": 215,
+    "quote": "Blooming season: Now.",
+    "author": "Unknown"
+  },
+  {
+    "id": 216,
+    "quote": "Dreams need action. Provide it daily.",
+    "author": "Unknown"
+  },
+  {
+    "id": 217,
+    "quote": "Authenticity: Your greatest asset.",
+    "author": "Unknown"
+  },
+  {
+    "id": 218,
+    "quote": "Perfect timing doesn't exist. Start now.",
+    "author": "Unknown"
+  },
+  {
+    "id": 219,
+    "quote": "Creating ripples. Making waves. Changing tides.",
+    "author": "Unknown"
+  },
+  {
+    "id": 220,
+    "quote": "Pause. Breathe. Proceed.",
+    "author": "Unknown"
+  },
+  {
+    "id": 221,
+    "quote": "Your perspective changes everything.",
+    "author": "Unknown"
+  },
+  {
+    "id": 222,
+    "quote": "Show up. Stand out. Shine bright.",
+    "author": "Unknown"
+  },
+  {
+    "id": 223,
+    "quote": "Success looks good on you.",
+    "author": "Unknown"
+  },
+  {
+    "id": 224,
+    "quote": "Open mind. Open heart. Open doors.",
+    "author": "Unknown"
+  },
+  {
+    "id": 225,
+    "quote": "Dedication visible. Success inevitable.",
+    "author": "Unknown"
+  },
+  {
+    "id": 226,
+    "quote": "Empire building in progress.",
+    "author": "Unknown"
+  },
+  {
+    "id": 227,
+    "quote": "Focused and unstoppable.",
+    "author": "Unknown"
+  },
+  {
+    "id": 228,
+    "quote": "Resilience: Your middle name.",
+    "author": "Unknown"
+  },
+  {
+    "id": 229,
+    "quote": "Vision becoming reality. Watch this space.",
+    "author": "Unknown"
+  },
+  {
+    "id": 230,
+    "quote": "Process trusted. Results guaranteed.",
+    "author": "Unknown"
+  },
+  {
+    "id": 231,
+    "quote": "Perfect timing. Perfect place. Perfect you.",
+    "author": "Unknown"
+  },
+  {
+    "id": 232,
+    "quote": "Excellence: Not a goal, a standard.",
+    "author": "Unknown"
+  },
+  {
+    "id": 233,
+    "quote": "Exponential growth mode: Activated.",
+    "author": "Unknown"
+  },
+  {
+    "id": 234,
+    "quote": "Mindset: Elevated. Results: Amplified.",
+    "author": "Unknown"
+  },
+  {
+    "id": 235,
+    "quote": "Built different. Built stronger.",
+    "author": "Unknown"
+  },
+  {
+    "id": 236,
+    "quote": "Today's work. Tomorrow's reward.",
+    "author": "Unknown"
+  },
+  {
+    "id": 237,
+    "quote": "Consistency: Your secret weapon.",
+    "author": "Unknown"
+  },
+  {
+    "id": 238,
+    "quote": "Dream. Believe. Achieve. Repeat.",
+    "author": "Unknown"
+  },
+  {
+    "id": 239,
+    "quote": "Rising above. Rising beyond.",
+    "author": "Unknown"
+  },
+  {
+    "id": 240,
+    "quote": "Meant for more. Made for greatness.",
+    "author": "Unknown"
+  },
+  {
+    "id": 241,
+    "quote": "Fierce focus. Gentle heart. Strong spirit.",
+    "author": "Unknown"
+  },
+  {
+    "id": 242,
+    "quote": "Power: Unlimited. Potential: Infinite.",
+    "author": "Unknown"
+  },
+  {
+    "id": 243,
+    "quote": "Legacy in the making.",
+    "author": "Unknown"
+  },
+  {
+    "id": 244,
+    "quote": "Rules: Yours to write.",
+    "author": "Unknown"
+  },
+  {
+    "id": 245,
+    "quote": "Relentless pursuit. Remarkable results.",
+    "author": "Unknown"
+  },
+  {
+    "id": 246,
+    "quote": "Momentum building. Success approaching.",
+    "author": "Unknown"
+  },
+  {
+    "id": 247,
+    "quote": "Horizons expanding. Limits dissolving.",
+    "author": "Unknown"
+  },
+  {
+    "id": 248,
+    "quote": "Designed to thrive. Destined to win.",
+    "author": "Unknown"
+  },
+  {
+    "id": 249,
+    "quote": "Growth: Priority one.",
+    "author": "Unknown"
+  },
+  {
+    "id": 250,
+    "quote": "Influence expanding. Impact deepening.",
+    "author": "Unknown"
+  },
+  {
+    "id": 251,
+    "quote": "Grace is strength dressed in kindness.",
+    "author": "Unknown"
+  },
+  {
+    "id": 252,
+    "quote": "Live fully. Love freely. Laugh loudly.",
+    "author": "Unknown"
+  },
+  {
+    "id": 253,
+    "quote": "Manifesting magic daily.",
+    "author": "Unknown"
+  },
+  {
+    "id": 254,
+    "quote": "Evolution in progress. Please stand by.",
+    "author": "Unknown"
+  },
+  {
+    "id": 255,
+    "quote": "Aligned. Focused. Unstoppable.",
+    "author": "Unknown"
+  },
+  {
+    "id": 256,
+    "quote": "Transformation: Beautiful and powerful.",
+    "author": "Unknown"
+  },
+  {
+    "id": 257,
+    "quote": "Standards: High. Results: Higher.",
+    "author": "Unknown"
+  },
+  {
+    "id": 258,
+    "quote": "Becoming: A daily practice.",
+    "author": "Unknown"
+  },
+  {
+    "id": 259,
+    "quote": "Dream bold. Live bolder.",
+    "author": "Unknown"
+  },
+  {
+    "id": 260,
+    "quote": "Energy attracts opportunity. Radiate wisely.",
+    "author": "Unknown"
+  },
+  {
+    "id": 261,
+    "quote": "Barrier breaker. Record setter. Game changer.",
+    "author": "Unknown"
+  },
+  {
+    "id": 262,
+    "quote": "Mastery through practice. Excellence through persistence.",
+    "author": "Unknown"
+  },
+  {
+    "id": 263,
+    "quote": "Vision locked. Mission possible.",
+    "author": "Unknown"
+  },
+  {
+    "id": 264,
+    "quote": "No limits. No excuses. No stopping.",
+    "author": "Unknown"
+  },
+  {
+    "id": 265,
+    "quote": "Change maker. Difference creator. Impact generator.",
+    "author": "Unknown"
+  },
+  {
+    "id": 266,
+    "quote": "Start here. Start now. Start anyway.",
+    "author": "Unknown"
+  },
+  {
+    "id": 267,
+    "quote": "Dream worthy. Goal worthy. Success worthy.",
+    "author": "Unknown"
+  },
+  {
+    "id": 268,
+    "quote": "Self-investment: Best ROI ever.",
+    "author": "Unknown"
+  },
+  {
+    "id": 269,
+    "quote": "Success: Not if, but when.",
+    "author": "Unknown"
+  },
+  {
+    "id": 270,
+    "quote": "Consistent effort. Extraordinary results.",
+    "author": "Unknown"
+  },
+  {
+    "id": 271,
+    "quote": "Force of nature. Storm of success.",
+    "author": "Unknown"
+  },
+  {
+    "id": 272,
+    "quote": "Believe in magic. You are magic.",
+    "author": "Unknown"
+  },
+  {
+    "id": 273,
+    "quote": "Sacred journey. Blessed path. Divine timing.",
+    "author": "Unknown"
+  },
+  {
+    "id": 274,
+    "quote": "Truth: Your power. Authenticity: Your strength.",
+    "author": "Unknown"
+  },
+  {
+    "id": 275,
+    "quote": "Game changer. Rule breaker. History maker.",
+    "author": "Unknown"
+  },
+  {
+    "id": 276,
+    "quote": "Honor the journey. Celebrate the growth.",
+    "author": "Unknown"
+  },
+  {
+    "id": 277,
+    "quote": "Wisdom growing. Understanding deepening.",
+    "author": "Unknown"
+  },
+  {
+    "id": 278,
+    "quote": "Called to greatness. Rising to meet it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 279,
+    "quote": "Creating waves. Shifting paradigms. Changing worlds.",
+    "author": "Unknown"
+  },
+  {
+    "id": 280,
+    "quote": "Current mood: Requiring a beach vacation ASAP.",
+    "author": "Unknown"
+  },
+  {
+    "id": 281,
+    "quote": "Power embraced. Potential unleashed.",
+    "author": "Unknown"
+  },
+  {
+    "id": 282,
+    "quote": "Peace over perfection. Progress over procrastination.",
+    "author": "Unknown"
+  },
+  {
+    "id": 283,
+    "quote": "Your authenticity inspires revolutions.",
+    "author": "Unknown"
+  },
+  {
+    "id": 284,
+    "quote": "Gentle strength. Quiet power. Loud impact.",
+    "author": "Unknown"
+  },
+  {
+    "id": 285,
+    "quote": "Work in silence. Let success scream.",
+    "author": "Unknown"
+  },
+  {
+    "id": 286,
+    "quote": "Growing through it. Glowing through it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 287,
+    "quote": "Choose yourself. Every single time.",
+    "author": "Unknown"
+  },
+  {
+    "id": 288,
+    "quote": "Discipline today. Destiny tomorrow.",
+    "author": "Unknown"
+  },
+  {
+    "id": 289,
+    "quote": "Gratitude: The attitude that changes everything.",
+    "author": "Unknown"
+  },
+  {
+    "id": 290,
+    "quote": "Becoming unstoppable. One day at a time.",
+    "author": "Unknown"
+  },
+  {
+    "id": 291,
+    "quote": "Life update: Currently holding it all together with coffee.",
+    "author": "Unknown"
+  },
+  {
+    "id": 292,
+    "quote": "Wings spread. Ready to soar.",
+    "author": "Unknown"
+  },
+  {
+    "id": 293,
+    "quote": "Use what you have. Create what you need.",
+    "author": "Unknown"
+  },
+  {
+    "id": 294,
+    "quote": "Big dreams. Small steps. Daily progress.",
+    "author": "Unknown"
+  },
+  {
+    "id": 295,
+    "quote": "Every step forward matters.",
+    "author": "Unknown"
+  },
+  {
+    "id": 296,
+    "quote": "Fear fades. Growth stays.",
+    "author": "Unknown"
+  },
+  {
+    "id": 297,
+    "quote": "Paint boldly. Live fully. Love deeply.",
+    "author": "Unknown"
+  },
+  {
+    "id": 298,
+    "quote": "Tiny steps. Mighty results.",
+    "author": "Unknown"
+  },
+  {
+    "id": 299,
+    "quote": "Trust your timing. Honor your journey.",
+    "author": "Unknown"
+  },
+  {
+    "id": 300,
+    "quote": "New sunrise. New strength. New possibilities.",
+    "author": "Unknown"
+  },
+  {
+    "id": 301,
+    "quote": "This moment. Your moment. Own it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 302,
+    "quote": "Different: Your superpower.",
+    "author": "Unknown"
+  },
+  {
+    "id": 303,
+    "quote": "Tomorrow needs today's courage.",
+    "author": "Unknown"
+  },
+  {
+    "id": 304,
+    "quote": "Nature heals. Seek it. Breathe it. Be it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 305,
+    "quote": "Fresh starts: Always available.",
+    "author": "Unknown"
+  },
+  {
+    "id": 306,
+    "quote": "Wonder more. Worry less. Win always.",
+    "author": "Unknown"
+  },
+  {
+    "id": 307,
+    "quote": "Time invested in growth multiplies.",
+    "author": "Unknown"
+  },
+  {
+    "id": 308,
+    "quote": "Light someone's darkness today.",
+    "author": "Unknown"
+  },
+  {
+    "id": 309,
+    "quote": "Calculate risks. Take them anyway. Win big.",
+    "author": "Unknown"
+  },
+  {
+    "id": 310,
+    "quote": "Walk gently. Impact greatly. Love deeply.",
+    "author": "Unknown"
+  },
+  {
+    "id": 311,
+    "quote": "Notice beauty. Skip judgment. Choose joy.",
+    "author": "Unknown"
+  },
+  {
+    "id": 312,
+    "quote": "Present moment: Your point of power.",
+    "author": "Unknown"
+  },
+  {
+    "id": 313,
+    "quote": "Champions take chances.",
+    "author": "Unknown"
+  },
+  {
+    "id": 314,
+    "quote": "Play keeps you young. Stay playful.",
+    "author": "Unknown"
+  },
+  {
+    "id": 315,
+    "quote": "Bold moves. Big wins. Beautiful life.",
+    "author": "Unknown"
+  },
+  {
+    "id": 316,
+    "quote": "Curiosity: The door to wisdom.",
+    "author": "Unknown"
+  },
+  {
+    "id": 317,
+    "quote": "Courage always beats comfort.",
+    "author": "Unknown"
+  },
+  {
+    "id": 318,
+    "quote": "Stand firm. Stay true. Shine bright.",
+    "author": "Unknown"
+  },
+  {
+    "id": 319,
+    "quote": "Welcome change. It brings growth.",
+    "author": "Unknown"
+  },
+  {
+    "id": 320,
+    "quote": "Simple moments. Lasting impact. Beautiful memories.",
+    "author": "Unknown"
+  },
+  {
+    "id": 321,
+    "quote": "Your story. Your power. Your time.",
+    "author": "Unknown"
+  },
+  {
+    "id": 322,
+    "quote": "Movement creates momentum. Momentum creates miracles.",
+    "author": "Unknown"
+  },
+  {
+    "id": 323,
+    "quote": "Sometimes silence speaks loudest.",
+    "author": "Unknown"
+  },
+  {
+    "id": 324,
+    "quote": "Focus fuels fire. Fire fuels success.",
+    "author": "Unknown"
+  },
+  {
+    "id": 325,
+    "quote": "Rooted deep. Reaching high. Rising daily.",
+    "author": "Unknown"
+  },
+  {
+    "id": 326,
+    "quote": "Shared smiles multiply happiness.",
+    "author": "Unknown"
+  },
+  {
+    "id": 327,
+    "quote": "Observe. Learn. Grow. Repeat.",
+    "author": "Unknown"
+  },
+  {
+    "id": 328,
+    "quote": "Gratitude: Life's game changer.",
+    "author": "Unknown"
+  },
+  {
+    "id": 329,
+    "quote": "Learning: Forever in style.",
+    "author": "Unknown"
+  },
+  {
+    "id": 330,
+    "quote": "Simple truths hold deepest wisdom.",
+    "author": "Unknown"
+  },
+  {
+    "id": 331,
+    "quote": "Deep roots. Strong foundation. Unlimited growth.",
+    "author": "Unknown"
+  },
+  {
+    "id": 332,
+    "quote": "Future you needs current you to act.",
+    "author": "Unknown"
+  },
+  {
+    "id": 333,
+    "quote": "Boldness magnetizes opportunities.",
+    "author": "Unknown"
+  },
+  {
+    "id": 334,
+    "quote": "Give freely. Receive abundantly. Live fully.",
+    "author": "Unknown"
+  },
+  {
+    "id": 335,
+    "quote": "Now: Always the right time.",
+    "author": "Unknown"
+  },
+  {
+    "id": 336,
+    "quote": "Create joy. Share joy. Multiply joy.",
+    "author": "Unknown"
+  },
+  {
+    "id": 337,
+    "quote": "Generosity generates abundance.",
+    "author": "Unknown"
+  },
+  {
+    "id": 338,
+    "quote": "Love like time is precious. Because it is.",
+    "author": "Unknown"
+  },
+  {
+    "id": 339,
+    "quote": "Shine bright. Someone needs your light.",
+    "author": "Unknown"
+  },
+  {
+    "id": 340,
+    "quote": "Rest today. Conquer tomorrow.",
+    "author": "Unknown"
+  },
+  {
+    "id": 341,
+    "quote": "Inner peace creates outer success.",
+    "author": "Unknown"
+  },
+  {
+    "id": 342,
+    "quote": "Deep breaths. Clear mind. Open heart.",
+    "author": "Unknown"
+  },
+  {
+    "id": 343,
+    "quote": "Truth always surfaces. Be patient.",
+    "author": "Unknown"
+  },
+  {
+    "id": 344,
+    "quote": "Stand tall. Others need your strength.",
+    "author": "Unknown"
+  },
+  {
+    "id": 345,
+    "quote": "Kindness echoes through eternity.",
+    "author": "Unknown"
+  },
+  {
+    "id": 346,
+    "quote": "Forgiveness: Freedom's first step.",
+    "author": "Unknown"
+  },
+  {
+    "id": 347,
+    "quote": "Fearlessness: Earned through facing fears.",
+    "author": "Unknown"
+  },
+  {
+    "id": 348,
+    "quote": "Today's struggle. Tomorrow's testimony.",
+    "author": "Unknown"
+  },
+  {
+    "id": 349,
+    "quote": "Chances taken. Stories worth telling.",
+    "author": "Unknown"
+  },
+  {
+    "id": 350,
+    "quote": "Patience waters success seeds.",
+    "author": "Unknown"
+  },
+  {
+    "id": 351,
+    "quote": "New beginnings: Daily delivery.",
+    "author": "Unknown"
+  },
+  {
+    "id": 352,
+    "quote": "Stay playful. Stay young. Stay alive.",
+    "author": "Unknown"
+  },
+  {
+    "id": 353,
+    "quote": "Focused minds create miracles.",
+    "author": "Unknown"
+  },
+  {
+    "id": 354,
+    "quote": "Throw kindness around like confetti.",
+    "author": "Unknown"
+  },
+  {
+    "id": 355,
+    "quote": "What goes around comes around. Send good.",
+    "author": "Unknown"
+  },
+  {
+    "id": 356,
+    "quote": "Actions inspire. Words expire.",
+    "author": "Unknown"
+  },
+  {
+    "id": 357,
+    "quote": "Peace starts within. Spread it without.",
+    "author": "Unknown"
+  },
+  {
+    "id": 358,
+    "quote": "Curious minds find hidden treasures.",
+    "author": "Unknown"
+  },
+  {
+    "id": 359,
+    "quote": "Sing your song. The world needs your melody.",
+    "author": "Unknown"
+  },
+  {
+    "id": 360,
+    "quote": "Rest: Part of the success recipe.",
+    "author": "Unknown"
+  },
+  {
+    "id": 361,
+    "quote": "Real attracts real. Stay authentic.",
+    "author": "Unknown"
+  },
+  {
+    "id": 362,
+    "quote": "Fearless hearts rewrite history.",
+    "author": "Unknown"
+  },
+  {
+    "id": 363,
+    "quote": "Helping hands heal hearts.",
+    "author": "Unknown"
+  },
+  {
+    "id": 364,
+    "quote": "Master the art of resting without quitting.",
+    "author": "Unknown"
+  },
+  {
+    "id": 365,
+    "quote": "Present: Life's most precious present.",
+    "author": "Unknown"
+  },
+  {
+    "id": 366,
+    "quote": "Turn pain into power. Turn power into purpose.",
+    "author": "Unknown"
+  },
+  {
+    "id": 367,
+    "quote": "Bloom through concrete. That's your strength.",
+    "author": "Unknown"
+  },
+  {
+    "id": 368,
+    "quote": "Yesterday's lessons. Today's blessings. Tomorrow's successes.",
+    "author": "Unknown"
+  },
+  {
+    "id": 369,
+    "quote": "Sparkle.",
+    "author": "Unknown"
+  },
+  {
+    "id": 370,
+    "quote": "Your scars tell stories of survival.",
+    "author": "Unknown"
+  },
+  {
+    "id": 371,
+    "quote": "Magic happens at 5 AM. Try it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 372,
+    "quote": "Broken crayons still color beautifully.",
+    "author": "Unknown"
+  },
+  {
+    "id": 373,
+    "quote": "Plot twist: You're the hero.",
+    "author": "Unknown"
+  },
+  {
+    "id": 374,
+    "quote": "Turn obstacles into opportunities. Watch miracles happen.",
+    "author": "Unknown"
+  },
+  {
+    "id": 375,
+    "quote": "Your comeback story starts today.",
+    "author": "Unknown"
+  },
+  {
+    "id": 376,
+    "quote": "Warriors rest. Then they rise.",
+    "author": "Unknown"
+  },
+  {
+    "id": 377,
+    "quote": "Collect courage. Spend fear. Invest in dreams.",
+    "author": "Unknown"
+  },
+  {
+    "id": 378,
+    "quote": "Thunder makes noise. Lightning does the work.",
+    "author": "Unknown"
+  },
+  {
+    "id": 379,
+    "quote": "Be the plot twist in someone's day.",
+    "author": "Unknown"
+  },
+  {
+    "id": 380,
+    "quote": "Your frequency attracts your reality. Vibrate higher.",
+    "author": "Unknown"
+  },
+  {
+    "id": 381,
+    "quote": "Diamonds form under pressure. So do you.",
+    "author": "Unknown"
+  },
+  {
+    "id": 382,
+    "quote": "Stop shrinking. Start shining. Stay stunning.",
+    "author": "Unknown"
+  },
+  {
+    "id": 383,
+    "quote": "Your season is coming. Prepare for harvest.",
+    "author": "Unknown"
+  },
+  {
+    "id": 384,
+    "quote": "Burn bridges to nowhere. Build roads to somewhere.",
+    "author": "Unknown"
+  },
+  {
+    "id": 385,
+    "quote": "Phoenix mode: Rising from ashes daily.",
+    "author": "Unknown"
+  },
+  {
+    "id": 386,
+    "quote": "Turn wounds into wisdom. Turn wisdom into wings.",
+    "author": "Unknown"
+  },
+  {
+    "id": 387,
+    "quote": "Your bounce back game is strong.",
+    "author": "Unknown"
+  },
+  {
+    "id": 388,
+    "quote": "Plant seeds in silence. Let success make noise.",
+    "author": "Unknown"
+  },
+  {
+    "id": 389,
+    "quote": "Storms don't last. Warriors do.",
+    "author": "Unknown"
+  },
+  {
+    "id": 390,
+    "quote": "Be the CEO of your own life.",
+    "author": "Unknown"
+  },
+  {
+    "id": 391,
+    "quote": "Glow different when you grow different.",
+    "author": "Unknown"
+  },
+  {
+    "id": 392,
+    "quote": "Your next level awaits. Level up.",
+    "author": "Unknown"
+  },
+  {
+    "id": 393,
+    "quote": "Turn setbacks into comebacks. Turn comebacks into takeovers.",
+    "author": "Unknown"
+  },
+  {
+    "id": 394,
+    "quote": "Be so good they can't ignore you.",
+    "author": "Unknown"
+  },
+  {
+    "id": 395,
+    "quote": "Your healing is your superpower.",
+    "author": "Unknown"
+  },
+  {
+    "id": 396,
+    "quote": "Rise like the sun. Set like a champion.",
+    "author": "Unknown"
+  },
+  {
+    "id": 397,
+    "quote": "Be savage. Not average.",
+    "author": "Unknown"
+  },
+  {
+    "id": 398,
+    "quote": "Your glow up is permanent.",
+    "author": "Unknown"
+  },
+  {
+    "id": 399,
+    "quote": "Prove them wrong. Then thank them.",
+    "author": "Unknown"
+  },
+  {
+    "id": 400,
+    "quote": "Boss moves only. No explanations needed.",
+    "author": "Unknown"
+  },
+  {
+    "id": 401,
+    "quote": "Watch me turn nothing into everything.",
+    "author": "Unknown"
+  },
+  {
+    "id": 402,
+    "quote": "Your crown is showing. Adjust it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 403,
+    "quote": "Be the storm. Be the calm. Be everything.",
+    "author": "Unknown"
+  },
+  {
+    "id": 404,
+    "quote": "Error 404: Limits not found.",
+    "author": "Unknown"
+  },
+  {
+    "id": 405,
+    "quote": "Upgrade your mindset. Download success.",
+    "author": "Unknown"
+  },
+  {
+    "id": 406,
+    "quote": "Your potential called. It said you're playing small.",
+    "author": "Unknown"
+  },
+  {
+    "id": 407,
+    "quote": "Be the exception. Not the rule.",
+    "author": "Unknown"
+  },
+  {
+    "id": 408,
+    "quote": "They said impossible. You heard: I'm possible.",
+    "author": "Unknown"
+  },
+  {
+    "id": 409,
+    "quote": "Your comeback is loading... 99% complete.",
+    "author": "Unknown"
+  },
+  {
+    "id": 410,
+    "quote": "Turn pressure into diamonds. Turn diamonds into legacy.",
+    "author": "Unknown"
+  },
+  {
+    "id": 411,
+    "quote": "Be dangerous with your potential.",
+    "author": "Unknown"
+  },
+  {
+    "id": 412,
+    "quote": "Your silence speaks volumes. Your success screams.",
+    "author": "Unknown"
+  },
+  {
+    "id": 413,
+    "quote": "Rebuild yourself. Nobody else will.",
+    "author": "Unknown"
+  },
+  {
+    "id": 414,
+    "quote": "Your standards scare average people. Good.",
+    "author": "Unknown"
+  },
+  {
+    "id": 415,
+    "quote": "Be rare. Be real. Be revolutionary.",
+    "author": "Unknown"
+  },
+  {
+    "id": 416,
+    "quote": "Turn chaos into art. Turn art into empire.",
+    "author": "Unknown"
+  },
+  {
+    "id": 417,
+    "quote": "Your energy introduces you before you speak.",
+    "author": "Unknown"
+  },
+  {
+    "id": 418,
+    "quote": "Be iconic. Leave a legacy.",
+    "author": "Unknown"
+  },
+  {
+    "id": 419,
+    "quote": "Your intuition is your navigation.",
+    "author": "Unknown"
+  },
+  {
+    "id": 420,
+    "quote": "Bloom so hard, they wonder how.",
+    "author": "Unknown"
+  },
+  {
+    "id": 421,
+    "quote": "Your evolution requires isolation.",
+    "author": "Unknown"
+  },
+  {
+    "id": 422,
+    "quote": "Be the ancestor your descendants brag about.",
+    "author": "Unknown"
+  },
+  {
+    "id": 423,
+    "quote": "Turn trauma into triumph. Turn triumph into testimony.",
+    "author": "Unknown"
+  },
+  {
+    "id": 424,
+    "quote": "Your discipline determines your destiny.",
+    "author": "Unknown"
+  },
+  {
+    "id": 425,
+    "quote": "Be selective. Your energy is sacred.",
+    "author": "Unknown"
+  },
+  {
+    "id": 426,
+    "quote": "Privacy is power. Move in silence.",
+    "author": "Unknown"
+  },
+  {
+    "id": 427,
+    "quote": "Your boundaries are beautiful.",
+    "author": "Unknown"
+  },
+  {
+    "id": 428,
+    "quote": "Be humble. But let them know.",
+    "author": "Unknown"
+  },
+  {
+    "id": 429,
+    "quote": "Your throne awaits. Claim it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 430,
+    "quote": "Manifest. Believe. Receive. Repeat.",
+    "author": "Unknown"
+  },
+  {
+    "id": 431,
+    "quote": "Your aura speaks before you do.",
+    "author": "Unknown"
+  },
+  {
+    "id": 432,
+    "quote": "Be water. Flow around obstacles.",
+    "author": "Unknown"
+  },
+  {
+    "id": 433,
+    "quote": "Your timing is divine. Trust it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 434,
+    "quote": "Elevate everything you touch.",
+    "author": "Unknown"
+  },
+  {
+    "id": 435,
+    "quote": "Your presence is a statement.",
+    "author": "Unknown"
+  },
+  {
+    "id": 436,
+    "quote": "Be legendary. Leave clues.",
+    "author": "Unknown"
+  },
+  {
+    "id": 437,
+    "quote": "Your wavelength attracts your tribe.",
+    "author": "Unknown"
+  },
+  {
+    "id": 438,
+    "quote": "Turn lessons into blessings. Turn blessings into legacy.",
+    "author": "Unknown"
+  },
+  {
+    "id": 439,
+    "quote": "Your transformation intimidates comfort zones.",
+    "author": "Unknown"
+  },
+  {
+    "id": 440,
+    "quote": "Be patient. Masterpieces take time.",
+    "author": "Unknown"
+  },
+  {
+    "id": 441,
+    "quote": "Your rebirth is beautiful. Embrace it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 442,
+    "quote": "Normalize winning. It's your default setting.",
+    "author": "Unknown"
+  },
+  {
+    "id": 443,
+    "quote": "Your focus is your fortune.",
+    "author": "Unknown"
+  },
+  {
+    "id": 444,
+    "quote": "Be strategic. Not desperate.",
+    "author": "Unknown"
+  },
+  {
+    "id": 445,
+    "quote": "Your standards are not negotiable.",
+    "author": "Unknown"
+  },
+  {
+    "id": 446,
+    "quote": "Turn rejection into redirection.",
+    "author": "Unknown"
+  },
+  {
+    "id": 447,
+    "quote": "Your solitude is your power source.",
+    "author": "Unknown"
+  },
+  {
+    "id": 448,
+    "quote": "Be addicted to your own growth.",
+    "author": "Unknown"
+  },
+  {
+    "id": 449,
+    "quote": "Your peace is your prosperity.",
+    "author": "Unknown"
+  },
+  {
+    "id": 450,
+    "quote": "Half-way there. Keep climbing. Keep shining.",
+    "author": "Unknown"
+  },
+  {
+    "id": 451,
+    "quote": "Morning rituals create evening miracles.",
+    "author": "Unknown"
+  },
+  {
+    "id": 452,
+    "quote": "Your consistency confuses your haters.",
+    "author": "Unknown"
+  },
+  {
+    "id": 453,
+    "quote": "Be obsessed with your own potential.",
+    "author": "Unknown"
+  },
+  {
+    "id": 454,
+    "quote": "Your mindset is your greatest flex.",
+    "author": "Unknown"
+  },
+  {
+    "id": 455,
+    "quote": "Turn fear into fuel. Drive forward.",
+    "author": "Unknown"
+  },
+  {
+    "id": 456,
+    "quote": "Your healing journey inspires nations.",
+    "author": "Unknown"
+  },
+  {
+    "id": 457,
+    "quote": "Be rare enough to be remembered.",
+    "author": "Unknown"
+  },
+  {
+    "id": 458,
+    "quote": "Your intuition never lies. Listen closely.",
+    "author": "Unknown"
+  },
+  {
+    "id": 459,
+    "quote": "Protect your energy like your life depends on it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 460,
+    "quote": "Your glow is contagious. Keep shining.",
+    "author": "Unknown"
+  },
+  {
+    "id": 461,
+    "quote": "Be the miracle someone prayed for.",
+    "author": "Unknown"
+  },
+  {
+    "id": 462,
+    "quote": "Your struggles are your strengths in disguise.",
+    "author": "Unknown"
+  },
+  {
+    "id": 463,
+    "quote": "Turn whispers into roars. Turn roars into results.",
+    "author": "Unknown"
+  },
+  {
+    "id": 464,
+    "quote": "Your authenticity is your authority.",
+    "author": "Unknown"
+  },
+  {
+    "id": 465,
+    "quote": "Be calm. The storm works for you.",
+    "author": "Unknown"
+  },
+  {
+    "id": 466,
+    "quote": "Your elevation requires separation.",
+    "author": "Unknown"
+  },
+  {
+    "id": 467,
+    "quote": "Trust the magic of new beginnings.",
+    "author": "Unknown"
+  },
+  {
+    "id": 468,
+    "quote": "Your patience is your power move.",
+    "author": "Unknown"
+  },
+  {
+    "id": 469,
+    "quote": "Be proud. You survived your hardest days.",
+    "author": "Unknown"
+  },
+  {
+    "id": 470,
+    "quote": "Your comeback season has arrived.",
+    "author": "Unknown"
+  },
+  {
+    "id": 471,
+    "quote": "Turn doubt into determination. Watch magic happen.",
+    "author": "Unknown"
+  },
+  {
+    "id": 472,
+    "quote": "Your legacy is under construction.",
+    "author": "Unknown"
+  },
+  {
+    "id": 473,
+    "quote": "Be dangerous with your dreams.",
+    "author": "Unknown"
+  },
+  {
+    "id": 474,
+    "quote": "Your success story is being written.",
+    "author": "Unknown"
+  },
+  {
+    "id": 475,
+    "quote": "Radiate confidence. Attract miracles.",
+    "author": "Unknown"
+  },
+  {
+    "id": 476,
+    "quote": "Your transformation is someone's inspiration.",
+    "author": "Unknown"
+  },
+  {
+    "id": 477,
+    "quote": "Be unstoppable. Not because you never fail, but because you never quit.",
+    "author": "Unknown"
+  },
+  {
+    "id": 478,
+    "quote": "Your dreams deserve your discipline.",
+    "author": "Unknown"
+  },
+  {
+    "id": 479,
+    "quote": "Turn endings into new beginnings.",
+    "author": "Unknown"
+  },
+  {
+    "id": 480,
+    "quote": "Your purpose is calling. Answer boldly.",
+    "author": "Unknown"
+  },
+  {
+    "id": 481,
+    "quote": "Be selective with your energy. It's currency.",
+    "author": "Unknown"
+  },
+  {
+    "id": 482,
+    "quote": "Your peace is non-negotiable.",
+    "author": "Unknown"
+  },
+  {
+    "id": 483,
+    "quote": "Manifest like your life depends on it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 484,
+    "quote": "Your boundaries protect your blessings.",
+    "author": "Unknown"
+  },
+  {
+    "id": 485,
+    "quote": "Be magnetic. Attract what you deserve.",
+    "author": "Unknown"
+  },
+  {
+    "id": 486,
+    "quote": "Your intuition is trying to tell you something.",
+    "author": "Unknown"
+  },
+  {
+    "id": 487,
+    "quote": "Turn pain into purpose. Purpose into power.",
+    "author": "Unknown"
+  },
+  {
+    "id": 488,
+    "quote": "Your silence is sometimes your loudest response.",
+    "author": "Unknown"
+  },
+  {
+    "id": 489,
+    "quote": "Be so focused that distractions feel sorry.",
+    "author": "Unknown"
+  },
+  {
+    "id": 490,
+    "quote": "Your healing is helping others heal.",
+    "author": "Unknown"
+  },
+  {
+    "id": 491,
+    "quote": "Trust your journey even when you don't understand it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 492,
+    "quote": "Your growth makes some people uncomfortable. Grow anyway.",
+    "author": "Unknown"
+  },
+  {
+    "id": 493,
+    "quote": "Be patient. Everything is coming together.",
+    "author": "Unknown"
+  },
+  {
+    "id": 494,
+    "quote": "Your struggles today are your stories tomorrow.",
+    "author": "Unknown"
+  },
+  {
+    "id": 495,
+    "quote": "Turn obstacles into stepping stones.",
+    "author": "Unknown"
+  },
+  {
+    "id": 496,
+    "quote": "Your mindset determines your reality.",
+    "author": "Unknown"
+  },
+  {
+    "id": 497,
+    "quote": "Be brave enough to heal. Strong enough to grow.",
+    "author": "Unknown"
+  },
+  {
+    "id": 498,
+    "quote": "Your consistency is your credibility.",
+    "author": "Unknown"
+  },
+  {
+    "id": 499,
+    "quote": "Privacy is self-care. Protect your peace.",
+    "author": "Unknown"
+  },
+  {
+    "id": 500,
+    "quote": "Your evolution will cost you. Pay the price.",
+    "author": "Unknown"
+  },
+  {
+    "id": 501,
+    "quote": "Halfway done. Full power ahead. Victory loading.",
+    "author": "Unknown"
+  },
+  {
+    "id": 502,
+    "quote": "Choose battles wisely. Energy is precious.",
+    "author": "Unknown"
+  },
+  {
+    "id": 503,
+    "quote": "Your vibe shifts rooms. Use it wisely.",
+    "author": "Unknown"
+  },
+  {
+    "id": 504,
+    "quote": "Be intentional. Random efforts bring random results.",
+    "author": "Unknown"
+  },
+  {
+    "id": 505,
+    "quote": "Solitude.",
+    "author": "Unknown"
+  },
+  {
+    "id": 506,
+    "quote": "Your breakthrough is one decision away.",
+    "author": "Unknown"
+  },
+  {
+    "id": 507,
+    "quote": "Be the energy you want to receive.",
+    "author": "Unknown"
+  },
+  {
+    "id": 508,
+    "quote": "Trust timing. Respect process. Embrace journey.",
+    "author": "Unknown"
+  },
+  {
+    "id": 509,
+    "quote": "Your intuition knows. Your mind overthinks. Choose wisely.",
+    "author": "Unknown"
+  },
+  {
+    "id": 510,
+    "quote": "Be selective. Not everyone deserves your energy.",
+    "author": "Unknown"
+  },
+  {
+    "id": 511,
+    "quote": "Morning thoughts become evening realities.",
+    "author": "Unknown"
+  },
+  {
+    "id": 512,
+    "quote": "Your healing threatens dysfunctional systems. Heal anyway.",
+    "author": "Unknown"
+  },
+  {
+    "id": 513,
+    "quote": "Be rare. Common is overrated.",
+    "author": "Unknown"
+  },
+  {
+    "id": 514,
+    "quote": "Trust your path. It's uniquely yours.",
+    "author": "Unknown"
+  },
+  {
+    "id": 515,
+    "quote": "Your peace costs people access. Worth it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 516,
+    "quote": "Be addicted to bettering yourself.",
+    "author": "Unknown"
+  },
+  {
+    "id": 517,
+    "quote": "Your boundaries upset people. Set them anyway.",
+    "author": "Unknown"
+  },
+  {
+    "id": 518,
+    "quote": "Normalize outgrowing people and places.",
+    "author": "Unknown"
+  },
+  {
+    "id": 519,
+    "quote": "Your standards eliminate the wrong people.",
+    "author": "Unknown"
+  },
+  {
+    "id": 520,
+    "quote": "Be okay with being misunderstood.",
+    "author": "Unknown"
+  },
+  {
+    "id": 521,
+    "quote": "Trust the wait. Embrace the uncertainty.",
+    "author": "Unknown"
+  },
+  {
+    "id": 522,
+    "quote": "Your glow up costs friendships. Glow anyway.",
+    "author": "Unknown"
+  },
+  {
+    "id": 523,
+    "quote": "Be protective of your progress.",
+    "author": "Unknown"
+  },
+  {
+    "id": 524,
+    "quote": "Your absence is sometimes the answer.",
+    "author": "Unknown"
+  },
+  {
+    "id": 525,
+    "quote": "Private life. Peaceful mind. Happy heart.",
+    "author": "Unknown"
+  },
+  {
+    "id": 526,
+    "quote": "Your solitude builds your strength.",
+    "author": "Unknown"
+  },
+  {
+    "id": 527,
+    "quote": "Be mysterious. Let them wonder.",
+    "author": "Unknown"
+  },
+  {
+    "id": 528,
+    "quote": "Your transformation confuses people. Transform anyway.",
+    "author": "Unknown"
+  },
+  {
+    "id": 529,
+    "quote": "Trust yourself. You've survived worse.",
+    "author": "Unknown"
+  },
+  {
+    "id": 530,
+    "quote": "Your comeback requires a setback.",
+    "author": "Unknown"
+  },
+  {
+    "id": 531,
+    "quote": "Be willing to disappoint others to honor yourself.",
+    "author": "Unknown"
+  },
+  {
+    "id": 532,
+    "quote": "Your intuition is your inner GPS.",
+    "author": "Unknown"
+  },
+  {
+    "id": 533,
+    "quote": "Heal.",
+    "author": "Unknown"
+  },
+  {
+    "id": 534,
+    "quote": "Your energy is your signature.",
+    "author": "Unknown"
+  },
+  {
+    "id": 535,
+    "quote": "Be comfortable with being uncomfortable.",
+    "author": "Unknown"
+  },
+  {
+    "id": 536,
+    "quote": "Your growth requires letting go.",
+    "author": "Unknown"
+  },
+  {
+    "id": 537,
+    "quote": "Trust the magic of divine timing.",
+    "author": "Unknown"
+  },
+  {
+    "id": 538,
+    "quote": "Your discipline today shapes tomorrow's freedom.",
+    "author": "Unknown"
+  },
+  {
+    "id": 539,
+    "quote": "Be patient with yourself. Masterpieces take time.",
+    "author": "Unknown"
+  },
+  {
+    "id": 540,
+    "quote": "Your struggles are preparing you for success.",
+    "author": "Unknown"
+  },
+  {
+    "id": 541,
+    "quote": "Disappear. Work on yourself. Reappear. Shock everyone.",
+    "author": "Unknown"
+  },
+  {
+    "id": 542,
+    "quote": "Your standards are a filter, not a wall.",
+    "author": "Unknown"
+  },
+  {
+    "id": 543,
+    "quote": "Be okay with starting over.",
+    "author": "Unknown"
+  },
+  {
+    "id": 544,
+    "quote": "Your healing journey is sacred.",
+    "author": "Unknown"
+  },
+  {
+    "id": 545,
+    "quote": "Privacy is luxury. Peace is wealth.",
+    "author": "Unknown"
+  },
+  {
+    "id": 546,
+    "quote": "Your boundaries are acts of self-love.",
+    "author": "Unknown"
+  },
+  {
+    "id": 547,
+    "quote": "Be committed to your healing.",
+    "author": "Unknown"
+  },
+  {
+    "id": 548,
+    "quote": "Your peace disturbs chaos. Choose peace.",
+    "author": "Unknown"
+  },
+  {
+    "id": 549,
+    "quote": "Trust your wings. You were born to fly.",
+    "author": "Unknown"
+  },
+  {
+    "id": 550,
+    "quote": "Your story isn't over. This is just a chapter.",
+    "author": "Unknown"
+  },
+  {
+    "id": 551,
+    "quote": "Be willing to walk alone. Your tribe will find you.",
+    "author": "Unknown"
+  },
+  {
+    "id": 552,
+    "quote": "Your energy introduces you before words.",
+    "author": "Unknown"
+  },
+  {
+    "id": 553,
+    "quote": "Heal in private. Win in silence.",
+    "author": "Unknown"
+  },
+  {
+    "id": 554,
+    "quote": "Your intuition sees what eyes cannot.",
+    "author": "Unknown"
+  },
+  {
+    "id": 555,
+    "quote": "Be patient. Your time is coming.",
+    "author": "Unknown"
+  },
+  {
+    "id": 556,
+    "quote": "Your peace is your superpower.",
+    "author": "Unknown"
+  },
+  {
+    "id": 557,
+    "quote": "Trust the process even when you can't see progress.",
+    "author": "Unknown"
+  },
+  {
+    "id": 558,
+    "quote": "Your boundaries teach people how to treat you.",
+    "author": "Unknown"
+  },
+  {
+    "id": 559,
+    "quote": "Be selective. Your circle affects your energy.",
+    "author": "Unknown"
+  },
+  {
+    "id": 560,
+    "quote": "Your solitude is sacred. Protect it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 561,
+    "quote": "Normalize choosing yourself first.",
+    "author": "Unknown"
+  },
+  {
+    "id": 562,
+    "quote": "Your healing is revolutionary.",
+    "author": "Unknown"
+  },
+  {
+    "id": 563,
+    "quote": "Be okay with not being for everyone.",
+    "author": "Unknown"
+  },
+  {
+    "id": 564,
+    "quote": "Your growth intimidates stagnant people.",
+    "author": "Unknown"
+  },
+  {
+    "id": 565,
+    "quote": "Trust yourself. You know what's best for you.",
+    "author": "Unknown"
+  },
+  {
+    "id": 566,
+    "quote": "Your transformation requires isolation.",
+    "author": "Unknown"
+  },
+  {
+    "id": 567,
+    "quote": "Be private. Let them assume.",
+    "author": "Unknown"
+  },
+  {
+    "id": 568,
+    "quote": "Your peace is more valuable than their opinion.",
+    "author": "Unknown"
+  },
+  {
+    "id": 569,
+    "quote": "Heal so deeply that others feel safe around you.",
+    "author": "Unknown"
+  },
+  {
+    "id": 570,
+    "quote": "Your energy doesn't lie. Trust it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 571,
+    "quote": "Be willing to lose people to find yourself.",
+    "author": "Unknown"
+  },
+  {
+    "id": 572,
+    "quote": "Your standards protect your energy.",
+    "author": "Unknown"
+  },
+  {
+    "id": 573,
+    "quote": "Trust the universe's timing.",
+    "author": "Unknown"
+  },
+  {
+    "id": 574,
+    "quote": "Your healing triggers others' healing.",
+    "author": "Unknown"
+  },
+  {
+    "id": 575,
+    "quote": "Be mysterious. Not everything needs explanation.",
+    "author": "Unknown"
+  },
+  {
+    "id": 576,
+    "quote": "Your absence speaks volumes.",
+    "author": "Unknown"
+  },
+  {
+    "id": 577,
+    "quote": "Protect your energy like a treasure.",
+    "author": "Unknown"
+  },
+  {
+    "id": 578,
+    "quote": "Your boundaries are beautiful.",
+    "author": "Unknown"
+  },
+  {
+    "id": 579,
+    "quote": "Be patient. Everything unfolds perfectly.",
+    "author": "Unknown"
+  },
+  {
+    "id": 580,
+    "quote": "Your intuition is always right.",
+    "author": "Unknown"
+  },
+  {
+    "id": 581,
+    "quote": "Normalize protecting your peace.",
+    "author": "Unknown"
+  },
+  {
+    "id": 582,
+    "quote": "Your healing is an act of rebellion.",
+    "author": "Unknown"
+  },
+  {
+    "id": 583,
+    "quote": "Be comfortable with letting go.",
+    "author": "Unknown"
+  },
+  {
+    "id": 584,
+    "quote": "Your energy attracts your experiences.",
+    "author": "Unknown"
+  },
+  {
+    "id": 585,
+    "quote": "Trust the signs. Follow the synchronicities.",
+    "author": "Unknown"
+  },
+  {
+    "id": 586,
+    "quote": "Your solitude is where magic happens.",
+    "author": "Unknown"
+  },
+  {
+    "id": 587,
+    "quote": "Be selective with your presence.",
+    "author": "Unknown"
+  },
+  {
+    "id": 588,
+    "quote": "Your transformation is divinely guided.",
+    "author": "Unknown"
+  },
+  {
+    "id": 589,
+    "quote": "Privacy is self-respect.",
+    "author": "Unknown"
+  },
+  {
+    "id": 590,
+    "quote": "Your boundaries create your freedom.",
+    "author": "Unknown"
+  },
+  {
+    "id": 591,
+    "quote": "Be willing to outgrow everything.",
+    "author": "Unknown"
+  },
+  {
+    "id": 592,
+    "quote": "Your intuition whispers truth.",
+    "author": "Unknown"
+  },
+  {
+    "id": 593,
+    "quote": "Trust what you feel, not what you hear.",
+    "author": "Unknown"
+  },
+  {
+    "id": 594,
+    "quote": "Your healing is your responsibility.",
+    "author": "Unknown"
+  },
+  {
+    "id": 595,
+    "quote": "Be comfortable being misunderstood.",
+    "author": "Unknown"
+  },
+  {
+    "id": 596,
+    "quote": "Your energy is your currency. Spend wisely.",
+    "author": "Unknown"
+  },
+  {
+    "id": 597,
+    "quote": "Normalize outgrowing old versions of yourself.",
+    "author": "Unknown"
+  },
+  {
+    "id": 598,
+    "quote": "Your peace is your priority.",
+    "author": "Unknown"
+  },
+  {
+    "id": 599,
+    "quote": "Be protective of your healing journey.",
+    "author": "Unknown"
+  },
+  {
+    "id": 600,
+    "quote": "Your transformation is beautiful. Embrace every phase.",
+    "author": "Unknown"
+  },
+  {
+    "id": 601,
+    "quote": "Sometimes you win. Sometimes you learn. Never lose.",
+    "author": "Unknown"
+  },
+  {
+    "id": 602,
+    "quote": "Coffee: Because adulting is hard.",
+    "author": "Unknown"
+  },
+  {
+    "id": 603,
+    "quote": "Your frequency determines your reality. Tune wisely.",
+    "author": "Unknown"
+  },
+  {
+    "id": 604,
+    "quote": "Be the moon. Shine even in darkness.",
+    "author": "Unknown"
+  },
+  {
+    "id": 605,
+    "quote": "Grateful. Blessed. Focused. Unstoppable.",
+    "author": "Unknown"
+  },
+  {
+    "id": 606,
+    "quote": "Your next chapter requires you to turn the page.",
+    "author": "Unknown"
+  },
+  {
+    "id": 607,
+    "quote": "Be soft enough to flow. Strong enough to stand.",
+    "author": "Unknown"
+  },
+  {
+    "id": 608,
+    "quote": "Rain or shine, you're designed to thrive.",
+    "author": "Unknown"
+  },
+  {
+    "id": 609,
+    "quote": "Your story inspires more people than you know.",
+    "author": "Unknown"
+  },
+  {
+    "id": 610,
+    "quote": "Today's mood: Positive vibes and coffee.",
+    "author": "Unknown"
+  },
+  {
+    "id": 611,
+    "quote": "Be the reason someone believes in good people.",
+    "author": "Unknown"
+  },
+  {
+    "id": 612,
+    "quote": "Your dreams don't work unless you do.",
+    "author": "Unknown"
+  },
+  {
+    "id": 613,
+    "quote": "Sunrise: Nature's way of saying let's start fresh.",
+    "author": "Unknown"
+  },
+  {
+    "id": 614,
+    "quote": "Be kind. Everyone you meet is fighting something.",
+    "author": "Unknown"
+  },
+  {
+    "id": 615,
+    "quote": "Your potential is endless. Go discover it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 616,
+    "quote": "Monday: Your weekly opportunity to be amazing.",
+    "author": "Unknown"
+  },
+  {
+    "id": 617,
+    "quote": "Be somebody who makes everybody feel like somebody.",
+    "author": "Unknown"
+  },
+  {
+    "id": 618,
+    "quote": "Your smile can change someone's entire day.",
+    "author": "Unknown"
+  },
+  {
+    "id": 619,
+    "quote": "Life tip: Always be kinder than necessary.",
+    "author": "Unknown"
+  },
+  {
+    "id": 620,
+    "quote": "Your attitude determines your direction.",
+    "author": "Unknown"
+  },
+  {
+    "id": 621,
+    "quote": "Be a fountain, not a drain.",
+    "author": "Unknown"
+  },
+  {
+    "id": 622,
+    "quote": "Your energy introduces you before you speak.",
+    "author": "Unknown"
+  },
+  {
+    "id": 623,
+    "quote": "Today's forecast: 100% chance of winning.",
+    "author": "Unknown"
+  },
+  {
+    "id": 624,
+    "quote": "Be the sunshine in someone's storm.",
+    "author": "Unknown"
+  },
+  {
+    "id": 625,
+    "quote": "Your kindness is someone's hope.",
+    "author": "Unknown"
+  },
+  {
+    "id": 626,
+    "quote": "Good things come to those who hustle.",
+    "author": "Unknown"
+  },
+  {
+    "id": 627,
+    "quote": "Be grateful for small things, big things, everything.",
+    "author": "Unknown"
+  },
+  {
+    "id": 628,
+    "quote": "Your best teacher is your last mistake.",
+    "author": "Unknown"
+  },
+  {
+    "id": 629,
+    "quote": "Stay humble. Stay hungry. Stay happy.",
+    "author": "Unknown"
+  },
+  {
+    "id": 630,
+    "quote": "Your life is your message.",
+    "author": "Unknown"
+  },
+  {
+    "id": 631,
+    "quote": "Be yourself. Everyone else is already taken.",
+    "author": "Unknown"
+  },
+  {
+    "id": 632,
+    "quote": "Your dreams are valid. Chase them.",
+    "author": "Unknown"
+  },
+  {
+    "id": 633,
+    "quote": "Today is the perfect day to be happy.",
+    "author": "Unknown"
+  },
+  {
+    "id": 634,
+    "quote": "Be the person your dog thinks you are.",
+    "author": "Unknown"
+  },
+  {
+    "id": 635,
+    "quote": "Your happiness is an inside job.",
+    "author": "Unknown"
+  },
+  {
+    "id": 636,
+    "quote": "Good vibes happen on the tides.",
+    "author": "Unknown"
+  },
+  {
+    "id": 637,
+    "quote": "Be a voice, not an echo.",
+    "author": "Unknown"
+  },
+  {
+    "id": 638,
+    "quote": "Your only limit is you.",
+    "author": "Unknown"
+  },
+  {
+    "id": 639,
+    "quote": "Smile. It's free therapy.",
+    "author": "Unknown"
+  },
+  {
+    "id": 640,
+    "quote": "Your vibe attracts your tribe.",
+    "author": "Unknown"
+  },
+  {
+    "id": 641,
+    "quote": "Be the change you wish to see.",
+    "author": "Unknown"
+  },
+  {
+    "id": 642,
+    "quote": "Your future is created by what you do today.",
+    "author": "Unknown"
+  },
+  {
+    "id": 643,
+    "quote": "Life begins at the end of your comfort zone.",
+    "author": "Unknown"
+  },
+  {
+    "id": 644,
+    "quote": "Be fearless in the pursuit of what sets your soul on fire.",
+    "author": "Unknown"
+  },
+  {
+    "id": 645,
+    "quote": "Your mind is a powerful thing. Fill it with positive thoughts.",
+    "author": "Unknown"
+  },
+  {
+    "id": 646,
+    "quote": "Happiness is not a destination, it's a way of life.",
+    "author": "Unknown"
+  },
+  {
+    "id": 647,
+    "quote": "Be strong enough to stand alone, smart enough to know when you need help.",
+    "author": "Unknown"
+  },
+  {
+    "id": 648,
+    "quote": "Your life does not get better by chance, it gets better by change.",
+    "author": "Unknown"
+  },
+  {
+    "id": 649,
+    "quote": "Today is your opportunity to build the tomorrow you want.",
+    "author": "Unknown"
+  },
+  {
+    "id": 650,
+    "quote": "Be yourself. An original is worth more than a copy.",
+    "author": "Unknown"
+  },
+  {
+    "id": 651,
+    "quote": "Your positive action combined with positive thinking results in success.",
+    "author": "Unknown"
+  },
+  {
+    "id": 652,
+    "quote": "Life is 10% what happens to you and 90% how you react.",
+    "author": "Unknown"
+  },
+  {
+    "id": 653,
+    "quote": "Be the reason someone smiles today.",
+    "author": "Unknown"
+  },
+  {
+    "id": 654,
+    "quote": "Your dreams don't have an expiration date.",
+    "author": "Unknown"
+  },
+  {
+    "id": 655,
+    "quote": "Success is not final, failure is not fatal.",
+    "author": "Unknown"
+  },
+  {
+    "id": 656,
+    "quote": "Be thankful for what you have while working for what you want.",
+    "author": "Unknown"
+  },
+  {
+    "id": 657,
+    "quote": "Your greatest glory is not in never falling, but in rising every time.",
+    "author": "Unknown"
+  },
+  {
+    "id": 658,
+    "quote": "Life is short. Make it sweet.",
+    "author": "Unknown"
+  },
+  {
+    "id": 659,
+    "quote": "Be happy. It drives people crazy.",
+    "author": "Unknown"
+  },
+  {
+    "id": 660,
+    "quote": "Your time is limited. Don't waste it living someone else's life.",
+    "author": "Unknown"
+  },
+  {
+    "id": 661,
+    "quote": "Winners focus on winning. Losers focus on winners.",
+    "author": "Unknown"
+  },
+  {
+    "id": 662,
+    "quote": "Be so good they can't ignore you.",
+    "author": "Unknown"
+  },
+  {
+    "id": 663,
+    "quote": "Your speed doesn't matter. Forward is forward.",
+    "author": "Unknown"
+  },
+  {
+    "id": 664,
+    "quote": "Great things never came from comfort zones.",
+    "author": "Unknown"
+  },
+  {
+    "id": 665,
+    "quote": "Be a warrior, not a worrier.",
+    "author": "Unknown"
+  },
+  {
+    "id": 666,
+    "quote": "Your mistakes don't define you. Your recovery does.",
+    "author": "Unknown"
+  },
+  {
+    "id": 667,
+    "quote": "Dream it. Wish it. Do it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 668,
+    "quote": "Be brave enough to be bad at something new.",
+    "author": "Unknown"
+  },
+  {
+    "id": 669,
+    "quote": "Your attitude is contagious. Make it worth catching.",
+    "author": "Unknown"
+  },
+  {
+    "id": 670,
+    "quote": "Success is walking from failure to failure with no loss of enthusiasm.",
+    "author": "Unknown"
+  },
+  {
+    "id": 671,
+    "quote": "Be the type of person you want to meet.",
+    "author": "Unknown"
+  },
+  {
+    "id": 672,
+    "quote": "Your greatest wealth is your health.",
+    "author": "Unknown"
+  },
+  {
+    "id": 673,
+    "quote": "Don't wait for opportunity. Create it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 674,
+    "quote": "Be proud of how hard you are trying.",
+    "author": "Unknown"
+  },
+  {
+    "id": 675,
+    "quote": "Your only competition is who you were yesterday.",
+    "author": "Unknown"
+  },
+  {
+    "id": 676,
+    "quote": "Difficult roads often lead to beautiful destinations.",
+    "author": "Unknown"
+  },
+  {
+    "id": 677,
+    "quote": "Be the energy you want to attract.",
+    "author": "Unknown"
+  },
+  {
+    "id": 678,
+    "quote": "Your life is as good as your mindset.",
+    "author": "Unknown"
+  },
+  {
+    "id": 679,
+    "quote": "Don't stop until you're proud.",
+    "author": "Unknown"
+  },
+  {
+    "id": 680,
+    "quote": "Be stronger than your excuses.",
+    "author": "Unknown"
+  },
+  {
+    "id": 681,
+    "quote": "Your dreams are on the other side of your fears.",
+    "author": "Unknown"
+  },
+  {
+    "id": 682,
+    "quote": "Progress, not perfection.",
+    "author": "Unknown"
+  },
+  {
+    "id": 683,
+    "quote": "Be yourself. No one can say you're doing it wrong.",
+    "author": "Unknown"
+  },
+  {
+    "id": 684,
+    "quote": "Your thoughts become things. Choose the good ones.",
+    "author": "Unknown"
+  },
+  {
+    "id": 685,
+    "quote": "Don't quit. Suffer now and live the rest of your life as a champion.",
+    "author": "Unknown"
+  },
+  {
+    "id": 686,
+    "quote": "Be the best version of you.",
+    "author": "Unknown"
+  },
+  {
+    "id": 687,
+    "quote": "Your limitation is only your imagination.",
+    "author": "Unknown"
+  },
+  {
+    "id": 688,
+    "quote": "Sometimes later becomes never. Do it now.",
+    "author": "Unknown"
+  },
+  {
+    "id": 689,
+    "quote": "Be a goal digger, not a gold digger.",
+    "author": "Unknown"
+  },
+  {
+    "id": 690,
+    "quote": "Your success begins with self-belief.",
+    "author": "Unknown"
+  },
+  {
+    "id": 691,
+    "quote": "Dream bigger. Do bigger.",
+    "author": "Unknown"
+  },
+  {
+    "id": 692,
+    "quote": "Be so busy improving yourself that you have no time to criticize others.",
+    "author": "Unknown"
+  },
+  {
+    "id": 693,
+    "quote": "Your goals don't care how you feel.",
+    "author": "Unknown"
+  },
+  {
+    "id": 694,
+    "quote": "Push yourself because no one else will.",
+    "author": "Unknown"
+  },
+  {
+    "id": 695,
+    "quote": "Be patient. Good things take time.",
+    "author": "Unknown"
+  },
+  {
+    "id": 696,
+    "quote": "Your comfort zone will kill your dreams.",
+    "author": "Unknown"
+  },
+  {
+    "id": 697,
+    "quote": "Work hard in silence. Let success make the noise.",
+    "author": "Unknown"
+  },
+  {
+    "id": 698,
+    "quote": "Be obsessed with improving yourself.",
+    "author": "Unknown"
+  },
+  {
+    "id": 699,
+    "quote": "Your excuses are nothing more than the lies your fears have sold you.",
+    "author": "Unknown"
+  },
+  {
+    "id": 700,
+    "quote": "Don't watch the clock. Do what it does. Keep going.",
+    "author": "Unknown"
+  },
+  {
+    "id": 701,
+    "quote": "Three quarters done. Final push begins now.",
+    "author": "Unknown"
+  },
+  {
+    "id": 702,
+    "quote": "Be the architect of your own destiny.",
+    "author": "Unknown"
+  },
+  {
+    "id": 703,
+    "quote": "Your consistency is your power.",
+    "author": "Unknown"
+  },
+  {
+    "id": 704,
+    "quote": "Success starts with self-discipline.",
+    "author": "Unknown"
+  },
+  {
+    "id": 705,
+    "quote": "Be relentless in your pursuit.",
+    "author": "Unknown"
+  },
+  {
+    "id": 706,
+    "quote": "Your grind will pay off.",
+    "author": "Unknown"
+  },
+  {
+    "id": 707,
+    "quote": "Champions are made in the gym.",
+    "author": "Unknown"
+  },
+  {
+    "id": 708,
+    "quote": "Be hungry for success.",
+    "author": "Unknown"
+  },
+  {
+    "id": 709,
+    "quote": "Your dedication determines your destination.",
+    "author": "Unknown"
+  },
+  {
+    "id": 710,
+    "quote": "Results happen over time, not overnight.",
+    "author": "Unknown"
+  },
+  {
+    "id": 711,
+    "quote": "Be disciplined. Motivation is temporary.",
+    "author": "Unknown"
+  },
+  {
+    "id": 712,
+    "quote": "Your sacrifice today is your success tomorrow.",
+    "author": "Unknown"
+  },
+  {
+    "id": 713,
+    "quote": "Hustle beats talent when talent doesn't hustle.",
+    "author": "Unknown"
+  },
+  {
+    "id": 714,
+    "quote": "Be addicted to success.",
+    "author": "Unknown"
+  },
+  {
+    "id": 715,
+    "quote": "Your work ethic determines your worth ethic.",
+    "author": "Unknown"
+  },
+  {
+    "id": 716,
+    "quote": "Grind now. Shine later.",
+    "author": "Unknown"
+  },
+  {
+    "id": 717,
+    "quote": "Be married to your goals.",
+    "author": "Unknown"
+  },
+  {
+    "id": 718,
+    "quote": "Your sweat is your investment.",
+    "author": "Unknown"
+  },
+  {
+    "id": 719,
+    "quote": "Success loves preparation.",
+    "author": "Unknown"
+  },
+  {
+    "id": 720,
+    "quote": "Be obsessed or be average.",
+    "author": "Unknown"
+  },
+  {
+    "id": 721,
+    "quote": "Your habits determine your future.",
+    "author": "Unknown"
+  },
+  {
+    "id": 722,
+    "quote": "Excellence is a habit, not an act.",
+    "author": "Unknown"
+  },
+  {
+    "id": 723,
+    "quote": "Be committed, not interested.",
+    "author": "Unknown"
+  },
+  {
+    "id": 724,
+    "quote": "Your routine builds your results.",
+    "author": "Unknown"
+  },
+  {
+    "id": 725,
+    "quote": "Discipline equals freedom.",
+    "author": "Unknown"
+  },
+  {
+    "id": 726,
+    "quote": "Be ruthless with your time.",
+    "author": "Unknown"
+  },
+  {
+    "id": 727,
+    "quote": "Your focus determines your reality.",
+    "author": "Unknown"
+  },
+  {
+    "id": 728,
+    "quote": "Winners train. Losers complain.",
+    "author": "Unknown"
+  },
+  {
+    "id": 729,
+    "quote": "Be dedicated to your craft.",
+    "author": "Unknown"
+  },
+  {
+    "id": 730,
+    "quote": "Your effort is your reputation.",
+    "author": "Unknown"
+  },
+  {
+    "id": 731,
+    "quote": "Success is earned, not given.",
+    "author": "Unknown"
+  },
+  {
+    "id": 732,
+    "quote": "Be willing to fail to succeed.",
+    "author": "Unknown"
+  },
+  {
+    "id": 733,
+    "quote": "Your persistence will pay off.",
+    "author": "Unknown"
+  },
+  {
+    "id": 734,
+    "quote": "Champions adjust. Losers make excuses.",
+    "author": "Unknown"
+  },
+  {
+    "id": 735,
+    "quote": "Be comfortable being uncomfortable.",
+    "author": "Unknown"
+  },
+  {
+    "id": 736,
+    "quote": "Your struggle develops your strength.",
+    "author": "Unknown"
+  },
+  {
+    "id": 737,
+    "quote": "Pain is temporary. Quitting is forever.",
+    "author": "Unknown"
+  },
+  {
+    "id": 738,
+    "quote": "Be willing to go alone.",
+    "author": "Unknown"
+  },
+  {
+    "id": 739,
+    "quote": "Your ambition is your ammunition.",
+    "author": "Unknown"
+  },
+  {
+    "id": 740,
+    "quote": "Success requires sacrifice.",
+    "author": "Unknown"
+  },
+  {
+    "id": 741,
+    "quote": "Be unstoppable, not perfect.",
+    "author": "Unknown"
+  },
+  {
+    "id": 742,
+    "quote": "Your hunger determines your hunt.",
+    "author": "Unknown"
+  },
+  {
+    "id": 743,
+    "quote": "Results come from consistency.",
+    "author": "Unknown"
+  },
+  {
+    "id": 744,
+    "quote": "Be patient with results, not effort.",
+    "author": "Unknown"
+  },
+  {
+    "id": 745,
+    "quote": "Your discipline is your dignity.",
+    "author": "Unknown"
+  },
+  {
+    "id": 746,
+    "quote": "Success is a process, not an event.",
+    "author": "Unknown"
+  },
+  {
+    "id": 747,
+    "quote": "Be loyal to your future.",
+    "author": "Unknown"
+  },
+  {
+    "id": 748,
+    "quote": "Your commitment speaks louder than words.",
+    "author": "Unknown"
+  },
+  {
+    "id": 749,
+    "quote": "Excuses will always be there. Opportunity won't.",
+    "author": "Unknown"
+  },
+  {
+    "id": 750,
+    "quote": "Be dedicated. Half efforts get half results.",
+    "author": "Unknown"
+  },
+  {
+    "id": 751,
+    "quote": "Your daily choices determine your final destination.",
+    "author": "Unknown"
+  },
+  {
+    "id": 752,
+    "quote": "Success is rented. The rent is due daily.",
+    "author": "Unknown"
+  },
+  {
+    "id": 753,
+    "quote": "Be disciplined enough to be free.",
+    "author": "Unknown"
+  },
+  {
+    "id": 754,
+    "quote": "Your standards determine your success.",
+    "author": "Unknown"
+  },
+  {
+    "id": 755,
+    "quote": "Mediocrity is expensive. Excellence pays.",
+    "author": "Unknown"
+  },
+  {
+    "id": 756,
+    "quote": "Be allergic to average.",
+    "author": "Unknown"
+  },
+  {
+    "id": 757,
+    "quote": "Your execution beats your intention.",
+    "author": "Unknown"
+  },
+  {
+    "id": 758,
+    "quote": "Success demands singleness of purpose.",
+    "author": "Unknown"
+  },
+  {
+    "id": 759,
+    "quote": "Be willing to be bad before being good.",
+    "author": "Unknown"
+  },
+  {
+    "id": 760,
+    "quote": "Your practice makes your perfect.",
+    "author": "Unknown"
+  },
+  {
+    "id": 761,
+    "quote": "Champions are built in the dark.",
+    "author": "Unknown"
+  },
+  {
+    "id": 762,
+    "quote": "Be obsessed with progress.",
+    "author": "Unknown"
+  },
+  {
+    "id": 763,
+    "quote": "Your momentum is your magic.",
+    "author": "Unknown"
+  },
+  {
+    "id": 764,
+    "quote": "Success is sequential, not simultaneous.",
+    "author": "Unknown"
+  },
+  {
+    "id": 765,
+    "quote": "Be willing to start from zero.",
+    "author": "Unknown"
+  },
+  {
+    "id": 766,
+    "quote": "Your foundation determines your elevation.",
+    "author": "Unknown"
+  },
+  {
+    "id": 767,
+    "quote": "Results require resilience.",
+    "author": "Unknown"
+  },
+  {
+    "id": 768,
+    "quote": "Be committed to the process.",
+    "author": "Unknown"
+  },
+  {
+    "id": 769,
+    "quote": "Your system beats your goals.",
+    "author": "Unknown"
+  },
+  {
+    "id": 770,
+    "quote": "Success is found in daily routines.",
+    "author": "Unknown"
+  },
+  {
+    "id": 771,
+    "quote": "Be predictable in your habits, exceptional in results.",
+    "author": "Unknown"
+  },
+  {
+    "id": 772,
+    "quote": "Your structure creates your success.",
+    "author": "Unknown"
+  },
+  {
+    "id": 773,
+    "quote": "Discipline is choosing what you want most over what you want now.",
+    "author": "Unknown"
+  },
+  {
+    "id": 774,
+    "quote": "Be willing to delay gratification.",
+    "author": "Unknown"
+  },
+  {
+    "id": 775,
+    "quote": "Your patience is your power.",
+    "author": "Unknown"
+  },
+  {
+    "id": 776,
+    "quote": "Success is a marathon, not a sprint.",
+    "author": "Unknown"
+  },
+  {
+    "id": 777,
+    "quote": "Be consistent before being heroic.",
+    "author": "Unknown"
+  },
+  {
+    "id": 778,
+    "quote": "Your endurance determines your dominance.",
+    "author": "Unknown"
+  },
+  {
+    "id": 779,
+    "quote": "Results compound. Stay consistent.",
+    "author": "Unknown"
+  },
+  {
+    "id": 780,
+    "quote": "Be boring in your habits, exciting in your results.",
+    "author": "Unknown"
+  },
+  {
+    "id": 781,
+    "quote": "Your repetition creates your reputation.",
+    "author": "Unknown"
+  },
+  {
+    "id": 782,
+    "quote": "Success is daily deposits.",
+    "author": "Unknown"
+  },
+  {
+    "id": 783,
+    "quote": "Be religious about your routines.",
+    "author": "Unknown"
+  },
+  {
+    "id": 784,
+    "quote": "Your habits are your destiny.",
+    "author": "Unknown"
+  },
+  {
+    "id": 785,
+    "quote": "Excellence is repetition without boredom.",
+    "author": "Unknown"
+  },
+  {
+    "id": 786,
+    "quote": "Be fanatical about fundamentals.",
+    "author": "Unknown"
+  },
+  {
+    "id": 787,
+    "quote": "Your basics determine your breakthroughs.",
+    "author": "Unknown"
+  },
+  {
+    "id": 788,
+    "quote": "Success is simple things done well.",
+    "author": "Unknown"
+  },
+  {
+    "id": 789,
+    "quote": "Be excellent at the essentials.",
+    "author": "Unknown"
+  },
+  {
+    "id": 790,
+    "quote": "Your mastery requires monotony.",
+    "author": "Unknown"
+  },
+  {
+    "id": 791,
+    "quote": "Champions do ordinary things extraordinarily well.",
+    "author": "Unknown"
+  },
+  {
+    "id": 792,
+    "quote": "Be world-class at the basics.",
+    "author": "Unknown"
+  },
+  {
+    "id": 793,
+    "quote": "Your fundamentals are your foundation.",
+    "author": "Unknown"
+  },
+  {
+    "id": 794,
+    "quote": "Success is doing common things uncommonly well.",
+    "author": "Unknown"
+  },
+  {
+    "id": 795,
+    "quote": "Be brilliant at the boring.",
+    "author": "Unknown"
+  },
+  {
+    "id": 796,
+    "quote": "Your details determine your destiny.",
+    "author": "Unknown"
+  },
+  {
+    "id": 797,
+    "quote": "Excellence lives in the details.",
+    "author": "Unknown"
+  },
+  {
+    "id": 798,
+    "quote": "Be meticulous about what matters.",
+    "author": "Unknown"
+  },
+  {
+    "id": 799,
+    "quote": "Your precision predicts your position.",
+    "author": "Unknown"
+  },
+  {
+    "id": 800,
+    "quote": "Success is attention to detail.",
+    "author": "Unknown"
+  },
+  {
+    "id": 801,
+    "quote": "Final stretch. Sprint to the finish. Victory awaits.",
+    "author": "Unknown"
+  },
+  {
+    "id": 802,
+    "quote": "Be legendary in your own story.",
+    "author": "Unknown"
+  },
+  {
+    "id": 803,
+    "quote": "Your legacy starts with today's choices.",
+    "author": "Unknown"
+  },
+  {
+    "id": 804,
+    "quote": "Impact over income. Always.",
+    "author": "Unknown"
+  },
+  {
+    "id": 805,
+    "quote": "Be remembered for your contribution.",
+    "author": "Unknown"
+  },
+  {
+    "id": 806,
+    "quote": "Your influence outlives your existence.",
+    "author": "Unknown"
+  },
+  {
+    "id": 807,
+    "quote": "Leave footprints worth following.",
+    "author": "Unknown"
+  },
+  {
+    "id": 808,
+    "quote": "Be the ancestor future generations thank.",
+    "author": "Unknown"
+  },
+  {
+    "id": 809,
+    "quote": "Your story inspires others' journeys.",
+    "author": "Unknown"
+  },
+  {
+    "id": 810,
+    "quote": "Create ripples that become waves.",
+    "author": "Unknown"
+  },
+  {
+    "id": 811,
+    "quote": "Be timeless in a trending world.",
+    "author": "Unknown"
+  },
+  {
+    "id": 812,
+    "quote": "Your authenticity is your legacy.",
+    "author": "Unknown"
+  },
+  {
+    "id": 813,
+    "quote": "Build bridges for others to cross.",
+    "author": "Unknown"
+  },
+  {
+    "id": 814,
+    "quote": "Be generous with your wisdom.",
+    "author": "Unknown"
+  },
+  {
+    "id": 815,
+    "quote": "Your knowledge shared is knowledge multiplied.",
+    "author": "Unknown"
+  },
+  {
+    "id": 816,
+    "quote": "Plant trees whose shade you'll never enjoy.",
+    "author": "Unknown"
+  },
+  {
+    "id": 817,
+    "quote": "Be invested in others' success.",
+    "author": "Unknown"
+  },
+  {
+    "id": 818,
+    "quote": "Your mentorship creates leaders.",
+    "author": "Unknown"
+  },
+  {
+    "id": 819,
+    "quote": "Success shared is success doubled.",
+    "author": "Unknown"
+  },
+  {
+    "id": 820,
+    "quote": "Be the ladder others climb.",
+    "author": "Unknown"
+  },
+  {
+    "id": 821,
+    "quote": "Your wisdom is meant to be shared.",
+    "author": "Unknown"
+  },
+  {
+    "id": 822,
+    "quote": "Teach what you've learned.",
+    "author": "Unknown"
+  },
+  {
+    "id": 823,
+    "quote": "Be generous with your gifts.",
+    "author": "Unknown"
+  },
+  {
+    "id": 824,
+    "quote": "Your experience is someone's textbook.",
+    "author": "Unknown"
+  },
+  {
+    "id": 825,
+    "quote": "Share your scars to heal others.",
+    "author": "Unknown"
+  },
+  {
+    "id": 826,
+    "quote": "Be vulnerable about your victories.",
+    "author": "Unknown"
+  },
+  {
+    "id": 827,
+    "quote": "Your testimony is someone's survival guide.",
+    "author": "Unknown"
+  },
+  {
+    "id": 828,
+    "quote": "Stories heal. Share yours.",
+    "author": "Unknown"
+  },
+  {
+    "id": 829,
+    "quote": "Be open about your obstacles.",
+    "author": "Unknown"
+  },
+  {
+    "id": 830,
+    "quote": "Your journey gives others permission.",
+    "author": "Unknown"
+  },
+  {
+    "id": 831,
+    "quote": "Normalize the struggle. Celebrate the success.",
+    "author": "Unknown"
+  },
+  {
+    "id": 832,
+    "quote": "Be honest about the process.",
+    "author": "Unknown"
+  },
+  {
+    "id": 833,
+    "quote": "Your transparency creates trust.",
+    "author": "Unknown"
+  },
+  {
+    "id": 834,
+    "quote": "Real stories create real connections.",
+    "author": "Unknown"
+  },
+  {
+    "id": 835,
+    "quote": "Be authentic in your narrative.",
+    "author": "Unknown"
+  },
+  {
+    "id": 836,
+    "quote": "Your truth sets others free.",
+    "author": "Unknown"
+  },
+  {
+    "id": 837,
+    "quote": "Courage is contagious. Spread it.",
+    "author": "Unknown"
+  },
+  {
+    "id": 838,
+    "quote": "Be brave with your story.",
+    "author": "Unknown"
+  },
+  {
+    "id": 839,
+    "quote": "Your vulnerability is your strength.",
+    "author": "Unknown"
+  },
+  {
+    "id": 840,
+    "quote": "Connection happens through confession.",
+    "author": "Unknown"
+  },
+  {
+    "id": 841,
+    "quote": "Be real about your journey.",
+    "author": "Unknown"
+  },
+  {
+    "id": 842,
+    "quote": "Your honesty heals hearts.",
+    "author": "Unknown"
+  },
+  {
+    "id": 843,
+    "quote": "Truth transforms. Share yours.",
+    "author": "Unknown"
+  },
+  {
+    "id": 844,
+    "quote": "Be courageously transparent.",
+    "author": "Unknown"
+  },
+  {
+    "id": 845,
+    "quote": "Your openness opens doors.",
+    "author": "Unknown"
+  },
+  {
+    "id": 846,
+    "quote": "Authenticity attracts abundance.",
+    "author": "Unknown"
+  },
+  {
+    "id": 847,
+    "quote": "Be genuine in your expression.",
+    "author": "Unknown"
+  },
+  {
+    "id": 848,
+    "quote": "Your realness resonates.",
+    "author": "Unknown"
+  },
+  {
+    "id": 849,
+    "quote": "Raw stories create real change.",
+    "author": "Unknown"
+  },
+  {
+    "id": 850,
+    "quote": "Be unfiltered in your truth.",
+    "author": "Unknown"
+  },
+  {
+    "id": 851,
+    "quote": "Your story matters. Tell it boldly.",
+    "author": "Unknown"
+  },
+  {
+    "id": 852,
+    "quote": "Imperfection is perfection.",
+    "author": "Unknown"
+  },
+  {
+    "id": 853,
+    "quote": "Be beautifully broken.",
+    "author": "Unknown"
+  },
+  {
+    "id": 854,
+    "quote": "Your cracks let light in.",
+    "author": "Unknown"
+  },
+  {
+    "id": 855,
+    "quote": "Flaws make you human.",
+    "author": "Unknown"
+  },
+  {
+    "id": 856,
+    "quote": "Be proud of your patches.",
+    "author": "Unknown"
+  },
+  {
+    "id": 857,
+    "quote": "Your scars are your stars.",
+    "author": "Unknown"
+  },
+  {
+    "id": 858,
+    "quote": "Broken but blessed.",
+    "author": "Unknown"
+  },
+  {
+    "id": 859,
+    "quote": "Be whole in your brokenness.",
+    "author": "Unknown"
+  },
+  {
+    "id": 860,
+    "quote": "Your healing is holy.",
+    "author": "Unknown"
+  },
+  {
+    "id": 861,
+    "quote": "Recovery is revolutionary.",
+    "author": "Unknown"
+  },
+  {
+    "id": 862,
+    "quote": "Be patient with your process.",
+    "author": "Unknown"
+  },
+  {
+    "id": 863,
+    "quote": "Your journey is sacred.",
+    "author": "Unknown"
+  },
+  {
+    "id": 864,
+    "quote": "Growth is grace.",
+    "author": "Unknown"
+  },
+  {
+    "id": 865,
+    "quote": "Be gentle with your growth.",
+    "author": "Unknown"
+  },
+  {
+    "id": 866,
+    "quote": "Your evolution is divine.",
+    "author": "Unknown"
+  },
+  {
+    "id": 867,
+    "quote": "Transformation takes time.",
+    "author": "Unknown"
+  },
+  {
+    "id": 868,
+    "quote": "Be patient with your becoming.",
+    "author": "Unknown"
+  },
+  {
+    "id": 869,
+    "quote": "Your unfolding is beautiful.",
+    "author": "Unknown"
+  },
+  {
+    "id": 870,
+    "quote": "Becoming is a process.",
+    "author": "Unknown"
+  },
+  {
+    "id": 871,
+    "quote": "Be comfortable with incompleteness.",
+    "author": "Unknown"
+  },
+  {
+    "id": 872,
+    "quote": "Your progress is perfect.",
+    "author": "Unknown"
+  },
+  {
+    "id": 873,
+    "quote": "Unfinished is not unsuccessful.",
+    "author": "Unknown"
+  },
+  {
+    "id": 874,
+    "quote": "Be proud of your progress.",
+    "author": "Unknown"
+  },
+  {
+    "id": 875,
+    "quote": "Your journey continues.",
+    "author": "Unknown"
+  },
+  {
+    "id": 876,
+    "quote": "Every step counts.",
+    "author": "Unknown"
+  },
+  {
+    "id": 877,
+    "quote": "Be celebrating small wins.",
+    "author": "Unknown"
+  },
+  {
+    "id": 878,
+    "quote": "Your micro-progress matters.",
+    "author": "Unknown"
+  },
+  {
+    "id": 879,
+    "quote": "Inches make miles.",
+    "author": "Unknown"
+  },
+  {
+    "id": 880,
+    "quote": "Be consistent, not perfect.",
+    "author": "Unknown"
+  },
+  {
+    "id": 881,
+    "quote": "Your showing up matters.",
+    "author": "Unknown"
+  },
+  {
+    "id": 882,
+    "quote": "Presence over performance.",
+    "author": "Unknown"
+  },
+  {
+    "id": 883,
+    "quote": "Be committed to showing up.",
+    "author": "Unknown"
+  },
+  {
+    "id": 884,
+    "quote": "Your consistency creates miracles.",
+    "author": "Unknown"
+  },
+  {
+    "id": 885,
+    "quote": "Daily deposits create wealth.",
+    "author": "Unknown"
+  },
+  {
+    "id": 886,
+    "quote": "Be reliable in your rise.",
+    "author": "Unknown"
+  },
+  {
+    "id": 887,
+    "quote": "Your routine is your rocket.",
+    "author": "Unknown"
+  },
+  {
+    "id": 888,
+    "quote": "Systems beat motivation.",
+    "author": "Unknown"
+  },
+  {
+    "id": 889,
+    "quote": "Be structured for success.",
+    "author": "Unknown"
+  },
+  {
+    "id": 890,
+    "quote": "Your habits are your heroes.",
+    "author": "Unknown"
+  },
+  {
+    "id": 891,
+    "quote": "Rituals create results.",
+    "author": "Unknown"
+  },
+  {
+    "id": 892,
+    "quote": "Be religious about routines.",
+    "author": "Unknown"
+  },
+  {
+    "id": 893,
+    "quote": "Your morning determines your day.",
+    "author": "Unknown"
+  },
+  {
+    "id": 894,
+    "quote": "Win the morning, win the day.",
+    "author": "Unknown"
+  },
+  {
+    "id": 895,
+    "quote": "Be early to rise.",
+    "author": "Unknown"
+  },
+  {
+    "id": 896,
+    "quote": "Your sunrise is your superpower.",
+    "author": "Unknown"
+  },
+  {
+    "id": 897,
+    "quote": "Dawn is for dreamers.",
+    "author": "Unknown"
+  },
+  {
+    "id": 898,
+    "quote": "Be awake while others sleep.",
+    "author": "Unknown"
+  },
+  {
+    "id": 899,
+    "quote": "Your edge is in early hours.",
+    "author": "Unknown"
+  },
+  {
+    "id": 900,
+    "quote": "90% complete. Final push. Maximum effort.",
+    "author": "Unknown"
+  },
+  {
+    "id": 901,
+    "quote": "Quiet hours create loud results.",
+    "author": "Unknown"
+  },
+  {
+    "id": 902,
+    "quote": "Be productive in peace.",
+    "author": "Unknown"
+  },
+  {
+    "id": 903,
+    "quote": "Your solitude is your strength.",
+    "author": "Unknown"
+  },
+  {
+    "id": 904,
+    "quote": "Silence speaks success.",
+    "author": "Unknown"
+  },
+  {
+    "id": 905,
+    "quote": "Be comfortable alone.",
+    "author": "Unknown"
+  },
+  {
+    "id": 906,
+    "quote": "Your independence is your power.",
+    "author": "Unknown"
+  },
+  {
+    "id": 907,
+    "quote": "Self-reliance is success.",
+    "author": "Unknown"
+  },
+  {
+    "id": 908,
+    "quote": "Be your own hero.",
+    "author": "Unknown"
+  },
+  {
+    "id": 909,
+    "quote": "Your strength comes from within.",
+    "author": "Unknown"
+  },
+  {
+    "id": 910,
+    "quote": "Inner peace, outer success.",
+    "author": "Unknown"
+  },
+  {
+    "id": 911,
+    "quote": "Be centered in chaos.",
+    "author": "Unknown"
+  },
+  {
+    "id": 912,
+    "quote": "Your calm is your crown.",
+    "author": "Unknown"
+  },
+  {
+    "id": 913,
+    "quote": "Stillness is strength.",
+    "author": "Unknown"
+  },
+  {
+    "id": 914,
+    "quote": "Be peaceful in pursuit.",
+    "author": "Unknown"
+  },
+  {
+    "id": 915,
+    "quote": "Your tranquility is your triumph.",
+    "author": "Unknown"
+  },
+  {
+    "id": 916,
+    "quote": "Serenity breeds success.",
+    "author": "Unknown"
+  },
+  {
+    "id": 917,
+    "quote": "Be quiet in your conquest.",
+    "author": "Unknown"
+  },
+  {
+    "id": 918,
+    "quote": "Your silence is strategic.",
+    "author": "Unknown"
+  },
+  {
+    "id": 919,
+    "quote": "Stealth mode activated.",
+    "author": "Unknown"
+  },
+  {
+    "id": 920,
+    "quote": "Be mysterious in your moves.",
+    "author": "Unknown"
+  },
+  {
+    "id": 921,
+    "quote": "Your privacy is your power.",
+    "author": "Unknown"
+  },
+  {
+    "id": 922,
+    "quote": "Less announcement, more accomplishment.",
+    "author": "Unknown"
+  },
+  {
+    "id": 923,
+    "quote": "Be secretive about success.",
+    "author": "Unknown"
+  },
+  {
+    "id": 924,
+    "quote": "Your results will speak.",
+    "author": "Unknown"
+  },
+  {
+    "id": 925,
+    "quote": "Let success make noise.",
+    "author": "Unknown"
+  },
+  {
+    "id": 926,
+    "quote": "Be humble in heights.",
+    "author": "Unknown"
+  },
+  {
+    "id": 927,
+    "quote": "Your humility is your honor.",
+    "author": "Unknown"
+  },
+  {
+    "id": 928,
+    "quote": "Grace in greatness.",
+    "author": "Unknown"
+  },
+  {
+    "id": 929,
+    "quote": "Be modest in moments.",
+    "author": "Unknown"
+  },
+  {
+    "id": 930,
+    "quote": "Your simplicity is sophisticated.",
+    "author": "Unknown"
+  },
+  {
+    "id": 931,
+    "quote": "Less ego, more excellence.",
+    "author": "Unknown"
+  },
+  {
+    "id": 932,
+    "quote": "Be grounded in glory.",
+    "author": "Unknown"
+  },
+  {
+    "id": 933,
+    "quote": "Your roots remember.",
+    "author": "Unknown"
+  },
+  {
+    "id": 934,
+    "quote": "Stay humble, hustle hard.",
+    "author": "Unknown"
+  },
+  {
+    "id": 935,
+    "quote": "Be thankful through triumph.",
+    "author": "Unknown"
+  },
+  {
+    "id": 936,
+    "quote": "Your gratitude generates growth.",
+    "author": "Unknown"
+  },
+  {
+    "id": 937,
+    "quote": "Appreciation attracts abundance.",
+    "author": "Unknown"
+  },
+  {
+    "id": 938,
+    "quote": "Be grateful before great.",
+    "author": "Unknown"
+  },
+  {
+    "id": 939,
+    "quote": "Your thankfulness is your wealth.",
+    "author": "Unknown"
+  },
+  {
+    "id": 940,
+    "quote": "Count blessings, not problems.",
+    "author": "Unknown"
+  },
+  {
+    "id": 941,
+    "quote": "Be rich in gratitude.",
+    "author": "Unknown"
+  },
+  {
+    "id": 942,
+    "quote": "Your appreciation appreciates.",
+    "author": "Unknown"
+  },
+  {
+    "id": 943,
+    "quote": "Thanks brings more.",
+    "author": "Unknown"
+  },
+  {
+    "id": 944,
+    "quote": "Be abundant in acknowledgment.",
+    "author": "Unknown"
+  },
+  {
+    "id": 945,
+    "quote": "Your recognition creates reception.",
+    "author": "Unknown"
+  },
+  {
+    "id": 946,
+    "quote": "See good, get good.",
+    "author": "Unknown"
+  },
+  {
+    "id": 947,
+    "quote": "Be positive in perspective.",
+    "author": "Unknown"
+  },
+  {
+    "id": 948,
+    "quote": "Your outlook determines outcome.",
+    "author": "Unknown"
+  },
+  {
+    "id": 949,
+    "quote": "Vision creates victory.",
+    "author": "Unknown"
+  },
+  {
+    "id": 950,
+    "quote": "Be optimistic in obstacles.",
+    "author": "Unknown"
+  },
+  {
+    "id": 951,
+    "quote": "Your hope is your strength.",
+    "author": "Unknown"
+  },
+  {
+    "id": 952,
+    "quote": "Faith fuels the future.",
+    "author": "Unknown"
+  },
+  {
+    "id": 953,
+    "quote": "Be believing before seeing.",
+    "author": "Unknown"
+  },
+  {
+    "id": 954,
+    "quote": "Your trust creates truth.",
+    "author": "Unknown"
+  },
+  {
+    "id": 955,
+    "quote": "Confidence creates reality.",
+    "author": "Unknown"
+  },
+  {
+    "id": 956,
+    "quote": "Be certain in uncertainty.",
+    "author": "Unknown"
+  },
+  {
+    "id": 957,
+    "quote": "Your assurance attracts achievement.",
+    "author": "Unknown"
+  },
+  {
+    "id": 958,
+    "quote": "Belief becomes being.",
+    "author": "Unknown"
+  },
+  {
+    "id": 959,
+    "quote": "Be convinced before conquering.",
+    "author": "Unknown"
+  },
+  {
+    "id": 960,
+    "quote": "Your conviction creates completion.",
+    "author": "Unknown"
+  },
+  {
+    "id": 961,
+    "quote": "Certainty breeds success.",
+    "author": "Unknown"
+  },
+  {
+    "id": 962,
+    "quote": "Be unwavering in belief.",
+    "author": "Unknown"
+  },
+  {
+    "id": 963,
+    "quote": "Your faith is your foundation.",
+    "author": "Unknown"
+  },
+  {
+    "id": 964,
+    "quote": "Trust the process completely.",
+    "author": "Unknown"
+  },
+  {
+    "id": 965,
+    "quote": "Be patient with progress.",
+    "author": "Unknown"
+  },
+  {
+    "id": 966,
+    "quote": "Your timing is perfect.",
+    "author": "Unknown"
+  },
+  {
+    "id": 967,
+    "quote": "Everything aligns eventually.",
+    "author": "Unknown"
+  },
+  {
+    "id": 968,
+    "quote": "Be trusting in timing.",
+    "author": "Unknown"
+  },
+  {
+    "id": 969,
+    "quote": "Your season is coming.",
+    "author": "Unknown"
+  },
+  {
+    "id": 970,
+    "quote": "Wait actively, not anxiously.",
+    "author": "Unknown"
+  },
+  {
+    "id": 971,
+    "quote": "Be preparing while waiting.",
+    "author": "Unknown"
+  },
+  {
+    "id": 972,
+    "quote": "Your preparation meets opportunity.",
+    "author": "Unknown"
+  },
+  {
+    "id": 973,
+    "quote": "Ready receives results.",
+    "author": "Unknown"
+  },
+  {
+    "id": 974,
+    "quote": "Be equipped for elevation.",
+    "author": "Unknown"
+  },
+  {
+    "id": 975,
+    "quote": "Your readiness creates reception.",
+    "author": "Unknown"
+  },
+  {
+    "id": 976,
+    "quote": "Prepared people prosper.",
+    "author": "Unknown"
+  },
+  {
+    "id": 977,
+    "quote": "Be ready before required.",
+    "author": "Unknown"
+  },
+  {
+    "id": 978,
+    "quote": "Your preparation is your advantage.",
+    "author": "Unknown"
+  },
+  {
+    "id": 979,
+    "quote": "Excellence loves preparation.",
+    "author": "Unknown"
+  },
+  {
+    "id": 980,
+    "quote": "Be over-prepared, never overwhelmed.",
+    "author": "Unknown"
+  },
+  {
+    "id": 981,
+    "quote": "Your groundwork guarantees growth.",
+    "author": "Unknown"
+  },
+  {
+    "id": 982,
+    "quote": "Foundation first, fortune follows.",
+    "author": "Unknown"
+  },
+  {
+    "id": 983,
+    "quote": "Be building before boasting.",
+    "author": "Unknown"
+  },
+  {
+    "id": 984,
+    "quote": "Your foundation is your future.",
+    "author": "Unknown"
+  },
+  {
+    "id": 985,
+    "quote": "Roots before fruits.",
+    "author": "Unknown"
+  },
+  {
+    "id": 986,
+    "quote": "Be deep before tall.",
+    "author": "Unknown"
+  },
+  {
+    "id": 987,
+    "quote": "Your depth determines height.",
+    "author": "Unknown"
+  },
+  {
+    "id": 988,
+    "quote": "Strong roots, tall trees.",
+    "author": "Unknown"
+  },
+  {
+    "id": 989,
+    "quote": "Be anchored before ascending.",
+    "author": "Unknown"
+  },
+  {
+    "id": 990,
+    "quote": "Your base is your blessing.",
+    "author": "Unknown"
+  },
+  {
+    "id": 991,
+    "quote": "Solid ground, soaring dreams.",
+    "author": "Unknown"
+  },
+  {
+    "id": 992,
+    "quote": "Be stable before successful.",
+    "author": "Unknown"
+  },
+  {
+    "id": 993,
+    "quote": "Your stability ensures sustainability.",
+    "author": "Unknown"
+  },
+  {
+    "id": 994,
+    "quote": "Balance before breakthrough.",
+    "author": "Unknown"
+  },
+  {
+    "id": 995,
+    "quote": "Be centered before celebrated.",
+    "author": "Unknown"
+  },
+  {
+    "id": 996,
+    "quote": "Your core creates your crown.",
+    "author": "Unknown"
+  },
+  {
+    "id": 997,
+    "quote": "Inner strength, outer success.",
+    "author": "Unknown"
+  },
+  {
+    "id": 998,
+    "quote": "Be whole before wealthy.",
+    "author": "Unknown"
+  },
+  {
+    "id": 999,
+    "quote": "Your wholeness is your wealth.",
+    "author": "Unknown"
+  },
+  {
+    "id": 1000,
+    "quote": "Complete. Accomplished. Unstoppable. That's you.",
+    "author": "Unknown"
+  }
+]

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.bottomsheet.BottomSheetDragHandleView android:layout_gravity="top" android:layout_width="match_parent" android:layout_height="wrap_content" app:tint="@color/bottom_bg_amoled" />
+    <LinearLayout android:orientation="vertical" android:background="@android:color/transparent" android:paddingBottom="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:paddingTop="24.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textAppearance="@style/TextAppearance.Material3.HeadlineMedium" android:textColor="?colorOnSurface" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dp" android:text="Exclusive Gift" android:textAllCaps="true" android:fontFamily="@font/cq_mono" />
+            <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textColor="@color/white40" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:text="for very limited time" />
+        </LinearLayout>
+        <FrameLayout android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp" android:layout_marginHorizontal="24.0dp">
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="180.0dp" android:backgroundTint="?colorSurfaceVariant" app:cardCornerRadius="16.0dp" style="@style/Widget.Material3.CardView.Filled">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <ImageView android:layout_width="120.0dp" android:layout_height="120.0dp" android:layout_marginBottom="8.0dp" android:src="@drawable/ic_add" app:tint="?colorPrimary" />
+                    <TextView android:textAppearance="@style/TextAppearance.Material3.TitleLarge" android:textColor="?colorOnSurfaceVariant" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Free Premium Gift" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:layout_gravity="end|top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginEnd="8.0dp" android:backgroundTint="?colorErrorContainer" app:cardCornerRadius="16.0dp">
+                <TextView android:textAppearance="@style/TextAppearance.Material3.LabelMedium" android:textStyle="bold" android:textColor="?colorOnErrorContainer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Limited Time" android:paddingHorizontal="12.0dp" android:paddingVertical="6.0dp" />
+            </com.google.android.material.card.MaterialCardView>
+        </FrameLayout>
+        <TextView android:textAppearance="@style/TextAppearance.Material3.BodyLarge" android:textColor="?white" android:gravity="left" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="32.0dp" android:text="To show our appreciation for joining us, we’re offering you exclusive access to one of our premium apps — absolutely free.\n\nEnjoy the full range of advanced features, designed to enhance your experience. We believe in providing value right from the start, and this is our way of saying thank you.\n\nTake full advantage of this limited-time offer, and explore the premium benefits today!" android:lineSpacingMultiplier="1.2" android:layout_marginHorizontal="24.0dp" />
+        <com.google.android.material.button.MaterialButton android:textSize="16.0sp" android:textColor="@color/white" android:id="@id/claim_offer_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="Claim Offer" android:textAllCaps="false" android:backgroundTint="@color/Purple" android:layout_marginHorizontal="24.0dp" android:paddingVertical="12.0dp" app:cornerRadius="16.0dp" app:icon="@drawable/ic_add" app:iconGravity="textStart" app:iconPadding="8.0dp" app:iconSize="24.0dp" app:iconTint="@color/white" style="@style/Widget.Material3.Button" />
+        <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="?colorError" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Offer Expires Soon" />
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

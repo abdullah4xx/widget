@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="news_categories">
+        <item>Latest</item>
+        <item>Politics</item>
+        <item>Sports</item>
+        <item>Technology</item>
+        <item>Entertainment</item>
+        <item>Health</item>
+        <item>Business</item>
+        <item>Education</item>
+        <item>Environment</item>
+        <item>Travel</item>
+        <item>Science</item>
+        <item>World News</item>
+        <item>Food</item>
+        <item>Lifestyle</item>
+        <item>Fashion</item>
+        <item>Automobile</item>
+        <item>Startups</item>
+        <item>Art &amp; Culture</item>
+        <item>Real Estate</item>
+        <item>Gaming</item>
+        <item>Weather</item>
+    </string-array>
+</resources>

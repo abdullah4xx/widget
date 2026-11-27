@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:id="@id/dino" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/background_image_improve" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_bg2" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_for_all" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_border" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_with_border" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/game_dino" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/game_dino" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/button_play" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/game_play_y" />
+    <ImageView android:id="@id/button_play_text" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/gmp_text_y" />
+</RelativeLayout>

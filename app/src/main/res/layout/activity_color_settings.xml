@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/main" android:background="@color/main_bg_amoled" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/appBarLayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="0.0dp" android:backgroundTint="@android:color/transparent" app:liftOnScroll="false" app:liftOnScrollColor="@android:color/transparent">
+        <com.google.android.material.appbar.MaterialToolbar android:id="@id/toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize" app:navigationIcon="@drawable/ic_arrow_back" app:navigationIconTint="?white">
+            <com.google.android.material.textview.MaterialTextView android:textSize="20.0sp" android:textColor="?white" android:layout_gravity="center" android:id="@id/custom_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Color Settings" android:textAllCaps="true" android:fontFamily="@font/cq_mono" />
+            <ImageView android:layout_gravity="end" android:id="@id/info_icon" android:background="?selectableItemBackgroundBorderless" android:padding="8.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_info_outline" android:contentDescription="Info" android:layout_marginEnd="8.0dp" app:tint="?white" />
+        </com.google.android.material.appbar.MaterialToolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <com.google.android.material.card.MaterialCardView android:id="@id/wid_preview" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="8.0dp" android:backgroundTint="@color/bottom_bg_amoled" android:layout_marginHorizontal="16.0dp" app:cardCornerRadius="24.0dp" app:strokeWidth="0.0dp" style="@style/Widget.Material3.CardView.Elevated">
+            <LinearLayout android:orientation="vertical" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textAppearance="@style/TextAppearance.Material3.TitleMedium" android:textColor="?white" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dp" android:text="Widget Color Preview" />
+                <TextView android:textAppearance="@style/TextAppearance.Material3.BodySmall" android:textColor="@color/white40" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:text="This preview shows how colors will look on the widget." android:alpha="0.6" />
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <FrameLayout android:layout_width="0.0dp" android:layout_height="130.0dp" android:layout_weight="1.0" android:layout_marginEnd="8.0dp">
+                        <ImageView android:id="@id/preview_chat_opacity" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/cs_preview_shape_mask" android:contentDescription="@null" />
+                        <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/cs_preview_chat_base" android:contentDescription="@null" />
+                        <ImageView android:id="@id/preview_chat_border" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/cs_preview_border" android:contentDescription="@null" />
+                        <ImageView android:id="@id/preview_chat_shape" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/cs_preview_chat_shape" android:contentDescription="@null" />
+                        <ImageView android:id="@id/preview_chat_icon" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/cs_preview_chat_icon" android:contentDescription="@null" />
+                    </FrameLayout>
+                    <FrameLayout android:layout_width="0.0dp" android:layout_height="130.0dp" android:layout_weight="1.0" android:layout_marginStart="8.0dp">
+                        <ImageView android:id="@id/preview_bat_opacity" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/cs_preview_shape_mask" android:contentDescription="@null" />
+                        <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/cs_preview_bat_base" android:contentDescription="@null" />
+                        <ImageView android:id="@id/preview_bat_border" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/cs_preview_border" android:contentDescription="@null" />
+                        <ImageView android:id="@id/preview_bat_shape" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/cs_preview_bat_shape" android:contentDescription="@null" />
+                        <ImageView android:id="@id/preview_bat_icon" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/cs_preview_bat_icon" android:contentDescription="@null" />
+                    </FrameLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <androidx.core.widget.NestedScrollView android:id="@id/scrollView" android:paddingBottom="100.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" android:overScrollMode="never">
+            <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.google.android.material.card.MaterialCardView android:id="@id/color_palettes_card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:backgroundTint="@color/bottom_bg_amoled" app:cardCornerRadius="24.0dp" app:strokeWidth="0.0dp" style="@style/Widget.Material3.CardView.Elevated">
+                    <LinearLayout android:orientation="vertical" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:textAppearance="@style/TextAppearance.Material3.LabelLarge" android:textColor="@color/white40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:text="Custom Colors" />
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp">
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/widget_icon_color_option" android:background="@drawable/rounded_option_background" android:padding="14.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="8.0dp">
+                                <com.google.android.material.imageview.ShapeableImageView android:id="@id/widget_icon_color_view" android:background="#000000" android:padding="1.0dp" android:layout_width="36.0dp" android:layout_height="36.0dp" app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Full" app:strokeColor="@color/white40" app:strokeWidth="1.0dp" />
+                                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12.0dp">
+                                    <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="?white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Icon" />
+                                    <TextView android:textAppearance="@style/TextAppearance.Material3.BodySmall" android:textColor="@color/white40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tap to edit" android:alpha="0.6" />
+                                </LinearLayout>
+                            </LinearLayout>
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/widget_bg_color_option" android:background="@drawable/rounded_option_background" android:padding="14.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="8.0dp">
+                                <com.google.android.material.imageview.ShapeableImageView android:id="@id/widget_bg_color_view" android:background="#f5ca00" android:padding="1.0dp" android:layout_width="36.0dp" android:layout_height="36.0dp" app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Full" app:strokeColor="@color/white40" app:strokeWidth="1.0dp" />
+                                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12.0dp">
+                                    <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="?white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Shape" />
+                                    <TextView android:textAppearance="@style/TextAppearance.Material3.BodySmall" android:textColor="@color/white40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tap to edit" android:alpha="0.6" />
+                                </LinearLayout>
+                            </LinearLayout>
+                        </LinearLayout>
+                        <View android:background="?white" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginBottom="20.0dp" android:alpha="0.1" />
+                        <TextView android:textAppearance="@style/TextAppearance.Material3.LabelLarge" android:textColor="@color/white40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:text="Preset Palettes" />
+                        <HorizontalScrollView android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp">
+                            <com.google.android.material.chip.ChipGroup android:id="@id/category_chip_group" android:layout_width="wrap_content" android:layout_height="wrap_content" app:selectionRequired="true" app:singleSelection="true" />
+                        </HorizontalScrollView>
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/color_palettes_grid" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/rounded_option_background" android:padding="16.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp">
+                        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.BodyLarge" android:textColor="?white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Light Shade" />
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.BodySmall" android:textColor="@color/white40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="Enhance widget visibility when using dark wallpapers." android:alpha="0.6" />
+                        </LinearLayout>
+                        <com.google.android.material.materialswitch.MaterialSwitch android:id="@id/improveVisibilitySwitch" android:layout_width="wrap_content" android:layout_height="wrap_content" app:thumbTint="@color/white" app:trackDecorationTint="@color/Purple" app:trackTint="@color/Purple" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/rounded_option_background" android:padding="16.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp">
+                        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.BodyLarge" android:textColor="?white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Dark Shade" />
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.BodySmall" android:textColor="@color/white40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="Enhance widget visibility when using light wallpapers." android:alpha="0.6" />
+                        </LinearLayout>
+                        <com.google.android.material.materialswitch.MaterialSwitch android:id="@id/improveVisibilityLightSwitch" android:layout_width="wrap_content" android:layout_height="wrap_content" app:thumbTint="@color/white" app:trackDecorationTint="@color/Purple" app:trackTint="@color/Purple" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/rounded_option_background" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.BodyLarge" android:textColor="?white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Show Border" />
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.BodySmall" android:textColor="@color/white40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="Add border around widget shape" android:alpha="0.6" />
+                        </LinearLayout>
+                        <com.google.android.material.materialswitch.MaterialSwitch android:id="@id/showBorderSwitch" android:layout_width="wrap_content" android:layout_height="wrap_content" app:thumbTint="@color/white" app:trackDecorationTint="@color/Purple" app:trackTint="@color/Purple" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:background="@drawable/rounded_option_background" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+                        <TextView android:textAppearance="@style/TextAppearance.Material3.BodyLarge" android:textColor="?white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Background Opacity" />
+                        <TextView android:textAppearance="@style/TextAppearance.Material3.BodySmall" android:textColor="@color/white40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="Center = Off  |  Left = Black  |  Right = White" android:alpha="0.6" />
+                        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp">
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.BodySmall" android:textColor="@color/white40" android:gravity="start" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="⬛ Black" android:layout_weight="1.0" />
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="?white" android:gravity="center" android:id="@id/opacity_value_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Off" />
+                            <TextView android:textAppearance="@style/TextAppearance.Material3.BodySmall" android:textColor="@color/white40" android:gravity="end" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="White ⬜" android:layout_weight="1.0" />
+                        </LinearLayout>
+                        <com.google.android.material.slider.Slider android:value="0" android:id="@id/bgOpacitySlider" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:stepSize="1.0" android:valueFrom="-50" android:valueTo="50" app:centered="true" app:haloColor="@android:color/transparent" app:haloRadius="0.0dp" app:labelBehavior="gone" app:thumbColor="?white" app:thumbHeight="48.0dp" app:thumbTrackGapSize="8.0dp" app:thumbWidth="4.0dp" app:tickVisibilityMode="hidden" app:trackColorActive="@color/Purple" app:trackColorInactive="@color/white40" app:trackCornerSize="16.0dp" app:trackHeight="20.0dp" app:trackInsideCornerSize="4.0dp" app:trackStopIndicatorSize="4.0dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+    <com.google.android.material.card.MaterialCardView android:layout_gravity="center|bottom" android:id="@id/bottom_action_bar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp" android:backgroundTint="#00ebbfbf" app:cardCornerRadius="32.0dp" app:cardElevation="20.0dp" app:strokeColor="#002a2a2a" app:strokeWidth="1.0dp">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="6.0dp" android:paddingVertical="6.0dp">
+            <com.google.android.material.button.MaterialButton android:textSize="15.0sp" android:textColor="#000000" android:id="@id/saveColorButton" android:layout_width="wrap_content" android:layout_height="54.0dp" android:minWidth="160.0dp" android:text="Save" android:textAllCaps="false" android:fontFamily="@font/cq_mono" android:backgroundTint="@color/icon_amoled" android:paddingHorizontal="24.0dp" app:cornerRadius="26.0dp" app:icon="@drawable/ic_check_bold" app:iconGravity="textStart" app:iconPadding="8.0dp" app:iconSize="20.0dp" app:iconTint="#000000" app:rippleColor="#30000000" />
+            <Space android:layout_width="4.0dp" android:layout_height="match_parent" />
+            <com.google.android.material.button.MaterialButton android:id="@id/moreOptionsButton" android:padding="0.0dp" android:layout_width="50.0dp" android:layout_height="50.0dp" android:insetTop="0.0dp" android:insetBottom="0.0dp" android:contentDescription="More options" android:backgroundTint="#252525" app:cornerRadius="26.0dp" app:icon="@drawable/ic_chevron_down" app:iconGravity="textStart" app:iconPadding="0.0dp" app:iconSize="24.0dp" app:iconTint="#cccccc" app:rippleColor="#20ffffff" style="@style/Widget.Material3.Button.TonalButton" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

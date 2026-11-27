@@ -1,0 +1,50 @@
+package com.appslab.darkglass.widgets.componants.apps_oval.Ld;
+
+/* JADX INFO: loaded from: classes.dex */
+public class PnZcFz {
+    public static String BIoCMbnU;
+    public static String CrMheL;
+    public static String EcJITHQG;
+    public static String FAgQRNsoCXbi;
+    public static String FJroGJDMy;
+    public static String GDoPsuC;
+    public static String HXjp;
+    public static String IETNPyO;
+    public static String JLOaSZSYT;
+    public static String JSWai;
+    public static String JleYi;
+    public static String LRMpotyUaUn;
+    public static String LtaojaXrpcDUhcN;
+    public static String LxqVEkfxasX;
+    public static String MefISZYUfAO;
+    public static String OFXrIupSi;
+    public static String PXjFzzb;
+    public static String QRyi;
+    public static String QTNEVV;
+    public static String SIWF;
+    public static String TyElaeteLpCK;
+    public static String VHuQrRKV;
+    public static String VbvV;
+    public static String bdCZDieLwzeIs;
+    public static String fXunxYXGusXnHA;
+    public static String fzvkkuaivWYJ;
+    public static String gYjTSmygQnvpWO;
+    public static String gkTjwgZq;
+    public static String kvMzTgLjgCKU;
+    public static String lXLl;
+    public static String mrXmUd;
+    public static String nREu;
+    public static String nyu;
+    public static String pmklnrGTdqEpNyJ;
+    public static String rWB;
+    public static String rqtEjvDH;
+    public static String sQIZPUzIKqtvoS;
+    public static String snuRvhDDtfTlwli;
+    public static String tRQAjaxkOJU;
+    public static String uDTZgc;
+    public static String uGjvcYHkggTJqG;
+    public static String utD;
+    public static String wSOthiBUdT;
+    public static String xSjEtKUupbN;
+    public static String zdXubp;
+}

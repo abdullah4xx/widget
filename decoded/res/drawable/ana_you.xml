@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="170.0dp" android:width="170.0dp" android:viewportWidth="170.0" android:viewportHeight="170.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$ana_you__0" android:pathData="M84.52,0A85,85 0,0 0,0 84.52a84,84 0,0 0,13.66 46.3A87,87 0,0 0,42.18 158.2,83.77 83.77,0 0,0 85.48,170 85,85 0,0 0,170 85.48a83.69,83.69 0,0 0,-8.88 -37.95A86.71,86.71 0,0 0,122.21 8.75,83.64 83.64,0 0,0 84.52,0Z" />
+    <path android:fillColor="#000000" android:pathData="M85,2a81.07,81.07 0,0 1,36.34 8.54,85 85,0 0,1 38,37.88A81.18,81.18 0,0 1,168 85.47,83 83,0 0,1 85.47,168H85A82.06,82.06 0,0 1,43.2 156.48a85.2,85.2 0,0 1,-27.86 -26.75A81.91,81.91 0,0 1,2 84.53,83 83,0 0,1 84.53,2H85m0,-2h-0.46A85,85 0,0 0,0 84.52a84,84 0,0 0,13.66 46.3A87,87 0,0 0,42.18 158.2,83.79 83.79,0 0,0 85,170h0.46A85,85 0,0 0,170 85.48a83.69,83.69 0,0 0,-8.88 -37.95A86.71,86.71 0,0 0,122.21 8.75,83.67 83.67,0 0,0 85,0Z" android:strokeAlpha="0.2" />
+    <path android:fillColor="@color/white" android:pathData="M93.78,83.36l46.43,-26.81a3,3 0,0 0,1.08 -4h0a3,3 0,0 0,-4 -1.09L90.81,78.22a8.93,8.93 0,0 0,-10.52 -0.82,9 9,0 0,0 -3.16,11.84 8.94,8.94 0,0 0,16.65 -5.88Z" android:strokeAlpha="0.55" />
+    <path android:fillColor="#1283ff" android:pathData="M80.45,77.31l-29.53,-17a4.37,4.37 0,0 0,-6 1.6h0a4.37,4.37 0,0 0,1.6 6L76.07,84.9a8.93,8.93 0,1 0,4.38 -7.59Z" android:strokeAlpha="0.4" />
+    <path android:fillColor="@color/white" android:pathData="M80.62,85a4.37,4.37 0,0 0,2.62 4v69.22A1.77,1.77 0,0 0,85 160h0a1.78,1.78 0,0 0,1.78 -1.78V89a4.37,4.37 0,0 0,0 -8V74.45A1.78,1.78 0,0 0,85 72.68h0a1.77,1.77 0,0 0,-1.77 1.77V81A4.37,4.37 0,0 0,80.62 85Z" />
+</vector>

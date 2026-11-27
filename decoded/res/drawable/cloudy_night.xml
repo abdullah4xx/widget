@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dp" android:width="25.099976dp" android:viewportWidth="25.1" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$cloudy_night__0" android:pathData="M21,8.47l-0.48,0a5,5 0,0 1,-5 -5c0,-0.16 0,-0.32 0,-0.48A5,5 0,1 0,21 8.47Z" />
+    <path android:fillColor="@drawable/$cloudy_night__1" android:pathData="M8.25,11H18a5,5 0,1 1,0 10H8.25Z" />
+    <path android:fillColor="@drawable/$cloudy_night__2" android:pathData="M8.25,13.74m-7.25,0a7.25,7.25 0,1 1,14.5 0a7.25,7.25 0,1 1,-14.5 0" />
+    <path android:fillColor="@drawable/$cloudy_night__3" android:pathData="M0,0h24v24h-24z" android:strokeAlpha="0.0" android:fillAlpha="0.0" />
+</vector>

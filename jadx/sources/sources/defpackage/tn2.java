@@ -1,0 +1,6 @@
+package defpackage;
+
+/* JADX INFO: loaded from: classes.dex */
+public abstract class tn2 {
+    public static final ew1 a = new ew1("NO_OWNER", 1);
+}

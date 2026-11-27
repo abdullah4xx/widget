@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider android:description="@string/app_widget_description" android:minWidth="110.0dp" android:minHeight="110.0dp" android:updatePeriodMillis="86400000" android:initialLayout="@layout/location_and_weather_widget2" android:previewImage="@drawable/example_appwidget_preview" android:resizeMode="horizontal|vertical" android:initialKeyguardLayout="@layout/location_and_weather_widget2" android:widgetCategory="home_screen|keyguard" android:previewLayout="@layout/location_and_weather_widget2" android:targetCellWidth="2" android:targetCellHeight="2"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

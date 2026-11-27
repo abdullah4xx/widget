@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/main" android:background="@color/main_bg_amoled" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/app_bar" android:background="@android:color/transparent" android:layout_width="0.0dp" android:layout_height="wrap_content" app:elevation="0.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.google.android.material.appbar.MaterialToolbar android:id="@id/topAppBar" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="?actionBarSize" app:navigationIcon="@drawable/ic_arrow_back" app:navigationIconTint="@color/icon_amoled">
+            <com.google.android.material.textview.MaterialTextView android:textSize="22.0dp" android:textColor="@color/white" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CLIPBOARD" android:textAllCaps="true" android:fontFamily="@font/poppins_regular" />
+        </com.google.android.material.appbar.MaterialToolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.core.widget.NestedScrollView android:paddingBottom="16.0dp" android:clipToPadding="false" android:layout_width="0.0dp" android:layout_height="0.0dp" android:overScrollMode="never" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/app_bar">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="16.0dp" android:backgroundTint="@color/bottom_bg_amoled" app:cardCornerRadius="24.0dp" app:strokeWidth="0.0dp">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <com.google.android.material.textfield.TextInputLayout android:id="@id/contentInputLayout" android:layout_width="0.0dp" android:layout_height="wrap_content" android:hint="Write a note..." android:layout_weight="1.0" android:layout_marginEnd="12.0dp" app:boxCornerRadiusBottomEnd="12.0dp" app:boxCornerRadiusBottomStart="12.0dp" app:boxCornerRadiusTopEnd="12.0dp" app:boxCornerRadiusTopStart="12.0dp" app:boxStrokeColor="@color/icon_amoled" app:hintTextColor="@color/icon_amoled" style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+                        <com.google.android.material.textfield.TextInputEditText android:textColor="@color/white" android:textColorHint="@color/white40" android:id="@id/contentEditText" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:inputType="text" android:imeOptions="actionDone" />
+                    </com.google.android.material.textfield.TextInputLayout>
+                    <com.google.android.material.button.MaterialButton android:textColor="@color/white" android:id="@id/addButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Add" android:backgroundTint="@color/icon_amoled" app:cornerRadius="12.0dp" style="@style/Widget.Material3.Button.ElevatedButton" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/reminderList" android:paddingBottom="8.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="true" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center" android:layout_width="120.0dp" android:layout_height="120.0dp" android:src="@drawable/ic_heart" app:tint="?redColor" />
+    <TextView android:textAppearance="@style/TextAppearance.Material3.HeadlineMedium" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:text="Thank You..!" android:fontFamily="@font/nothing_5_7" android:textAlignment="center" />
+    <TextView android:textAppearance="@style/TextAppearance.Material3.BodyLarge" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="Your support means a lot to us. It helps us continue developing and improving the app." android:textAlignment="center" />
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="179.4dp" android:width="179.4dp" android:viewportWidth="179.4" android:viewportHeight="179.4"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$custom_drawables__0" android:pathData="M89.7,89.7m-89.7,0a89.7,89.7 0,1 1,179.4 0a89.7,89.7 0,1 1,-179.4 0" />
+    <path android:fillColor="@color/white" android:pathData="M89.7,2A87.7,87.7 0,1 1,2 89.7,87.8 87.8,0 0,1 89.7,2m0,-2a89.7,89.7 0,1 0,89.7 89.7A89.7,89.7 0,0 0,89.7 0Z" android:strokeAlpha="0.35" android:fillAlpha="0.35" />
+    <path android:fillColor="@color/white" android:pathData="M119.71,54.26a3.52,3.52 0,0 0,0 7,6.48 6.48,0 0,1 6.48,6.48L126.19,90.92h-73L53.19,67.77a6.49,6.49 0,0 1,6.49 -6.48,3.52 3.52,0 0,0 0,-7A13.53,13.53 0,0 0,46.19 67.77L46.19,106.1a18.52,18.52 0,0 0,37 1.05q0,-0.53 0,-1.05L83.19,98h13v8.15a18.52,18.52 0,0 0,37 0.53L133.19,67.77A13.52,13.52 0,0 0,119.71 54.26ZM124.26,112.32a3.16,3.16 0,0 1,-4.46 0l-9,-9a3.15,3.15 0,1 1,4.46 -4.45l9,9a3.17,3.17 0,0 1,0 4.46ZM74.26,112.32a3.14,3.14 0,0 1,-4.45 0l-9,-9a3.15,3.15 0,1 1,4.46 -4.45l9,9a3.16,3.16 0,0 1,0 4.46Z" />
+</vector>

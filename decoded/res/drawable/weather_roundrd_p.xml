@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="389.0dp" android:width="389.0dp" android:viewportWidth="389.0" android:viewportHeight="389.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@color/bg" android:pathData="M378.69,164.77h0a48,48 0,0 1,-9.81 -36.62h0a48,48 0,0 0,-29.73 -51.49h0a48.06,48.06 0,0 1,-26.81 -26.81h0a48,48 0,0 0,-51.49 -29.73,48 48,0 0,1 -36.63,-9.81h0a48,48 0,0 0,-59.45 0h0a48,48 0,0 1,-36.62 9.81h0A48,48 0,0 0,76.66 49.85h0A48,48 0,0 1,49.85 76.66h0a48,48 0,0 0,-29.73 51.49,48 48,0 0,1 -9.81,36.63h0a48,48 0,0 0,0 59.45h0a48,48 0,0 1,9.81 36.62h0a48,48 0,0 0,29.73 51.49h0a48,48 0,0 1,26.81 26.81h0a48,48 0,0 0,51.49 29.73,48 48,0 0,1 36.63,9.81h0a48,48 0,0 0,59.45 0h0a48,48 0,0 1,36.62 -9.81h0a48,48 0,0 0,51.49 -29.73h0a48,48 0,0 1,26.81 -26.81h0a48,48 0,0 0,29.73 -51.49,48 48,0 0,1 9.81,-36.63h0A48,48 0,0 0,378.69 164.77Z" />
+    <path android:fillColor="@drawable/$weather_roundrd_p__0" android:pathData="M194.5,296.61A102.11,102.11 0,1 0,92.39 194.5,102.11 102.11,0 0,0 194.5,296.61Z" />
+    <path android:fillColor="@drawable/$weather_roundrd_p__1" android:pathData="M194.5,225.13h66.37a35.74,35.74 0,0 1,0 71.48H194.5Z" />
+    <path android:fillColor="@drawable/$weather_roundrd_p__2" android:pathData="M194.5,245.55m-51.05,0a51.05,51.05 0,1 1,102.1 0a51.05,51.05 0,1 1,-102.1 0" />
+</vector>

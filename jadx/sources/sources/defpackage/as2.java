@@ -1,0 +1,7 @@
+package defpackage;
+
+/* JADX INFO: loaded from: classes.dex */
+public final class as2 {
+    public as2(String str, String str2) {
+    }
+}

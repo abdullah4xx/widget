@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.loadingindicator.LoadingIndicator android:layout_gravity="center|top" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:alpha="0.0" app:containerColor="?colorPrimaryContainer" app:indicatorColor="?colorPrimary" app:indicatorSize="30.0dp" style="@style/Widget.Material3.LoadingIndicator.Contained"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:id="@id/real_work" android:padding="0.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/background_image_improve" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_bg_20s" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounder_glow_another" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_border" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounder_glow_another_border" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/custom_hour_hand" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hour_face" android:layout_centerInParent="true" />
+    <AnalogClock android:id="@id/simpleAnalogClock" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:dial="@drawable/analog_rounds4" android:hand_hour="@android:color/transparent" android:hand_minute="@drawable/minute_face_green" android:layout_centerInParent="true" android:hand_second="@drawable/second_face_app" />
+</RelativeLayout>

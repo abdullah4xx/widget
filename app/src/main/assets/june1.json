@@ -1,0 +1,126 @@
+[
+    {
+        "id": 1,
+        "fact": "Cows produce more milk when they listen to calming music."
+    },
+    {
+        "id": 2,
+        "fact": "The Eiffel Tower leans away from the sun."
+    },
+    {
+        "id": 3,
+        "fact": "Some jellyfish glow in the dark."
+    },
+    {
+        "id": 4,
+        "fact": "Apples wake you up better than coffee."
+    },
+    {
+        "id": 5,
+        "fact": "There's a bird that can mimic chainsaws (lyrebird)."
+    },
+    {
+        "id": 6,
+        "fact": "Tardigrades can survive space, boiling, and freezing."
+    },
+    {
+        "id": 7,
+        "fact": "There's a metal that melts in your hand (gallium)."
+    },
+    {
+        "id": 8,
+        "fact": "You can't burp in space."
+    },
+    {
+        "id": 9,
+        "fact": "The human nose can detect 1 trillion smells."
+    },
+    {
+        "id": 10,
+        "fact": "The letter \"E\" is the most used letter in English."
+    },
+    {
+        "id": 11,
+        "fact": "Tomatoes have more genes than humans."
+    },
+    {
+        "id": 12,
+        "fact": "Crows remember faces and can hold grudges."
+    },
+    {
+        "id": 13,
+        "fact": "A bolt of lightning has enough energy to toast 100,000 slices of bread."
+    },
+    {
+        "id": 14,
+        "fact": "Pigs are smarter than dogs."
+    },
+    {
+        "id": 15,
+        "fact": "Dying stars can turn into diamonds in space."
+    },
+    {
+        "id": 16,
+        "fact": "\"Rhythm\" is the longest English word without a vowel."
+    },
+    {
+        "id": 17,
+        "fact": "Some fish can walk on land."
+    },
+    {
+        "id": 18,
+        "fact": "Giraffe tongues are 18–20 inches long."
+    },
+    {
+        "id": 19,
+        "fact": "A strawberry isn't a berry, but an avocado is."
+    },
+    {
+        "id": 20,
+        "fact": "The moon is slowly moving away from Earth."
+    },
+    {
+        "id": 21,
+        "fact": "No two zebras have the same stripes."
+    },
+    {
+        "id": 22,
+        "fact": "A bolt of lightning contains up to 1 billion volts."
+    },
+    {
+        "id": 23,
+        "fact": "Your small intestine is about 22 feet long."
+    },
+    {
+        "id": 24,
+        "fact": "Raindrops aren't teardrop-shaped — they're more like hamburger buns."
+    },
+    {
+        "id": 25,
+        "fact": "Snakes can sense earthquakes days before they happen."
+    },
+    {
+        "id": 26,
+        "fact": "Venus spins in the opposite direction of most planets."
+    },
+    {
+        "id": 27,
+        "fact": "Kangaroos can't walk backward."
+    },
+    {
+        "id": 28,
+        "fact": "Spiders have clear blood."
+    },
+    {
+        "id": 29,
+        "fact": "There's a planet where it rains molten glass sideways."
+    },
+    {
+        "id": 30,
+        "fact": "Male lions sleep up to 20 hours a day."
+    },
+    {
+        "id": 31,
+        "fact": "Bees communicate by dancing."
+    }
+]

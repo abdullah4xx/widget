@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/AppTheme.Overlay" android:id="@id/search_main_sq_view" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/background_image_improve" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_bg2" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_for_all" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/background_border" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/rounded_with_border" android:layout_centerInParent="true" />
+    <RelativeLayout android:padding="16.5dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/searchmain" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <RelativeLayout android:gravity="end|bottom" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@id/incognito_search_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/chatgpt_only_voice_bg" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <RelativeLayout android:gravity="end" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@id/voice_search_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/chatgpt_only_voice_bg" android:layout_alignParentTop="true" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/voice_search" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentEnd="true">
+            <ImageView android:id="@id/voice_search_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/voice_ass2" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/incognito_search" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true">
+            <ImageView android:id="@id/incognito_search_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/incognitor22" />
+        </RelativeLayout>
+        <RelativeLayout android:gravity="center" android:id="@id/box_view" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_alignParentStart="true">
+            <ImageView android:id="@id/searchmain2" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/serach_bg" />
+            <ImageView android:id="@id/search" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/google_icon6" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>
