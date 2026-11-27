@@ -12,34 +12,62 @@
       min-height: 100vh;
       display: grid;
       place-items: center;
+      padding: 24px 12px;
       background: #0b0b0f;
       color: #fff;
       font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
     }
     .card {
-      width: min(92vw, 420px);
-      padding: 36px 28px;
-      text-align: center;
+      width: min(94vw, 460px);
+      padding: 30px 26px;
       background: #16161d;
       border: 1px solid #2a2a35;
       border-radius: 24px;
       box-shadow: 0 20px 60px rgba(0,0,0,.45);
     }
-    .label { color: #9aa0a6; font-size: 14px; letter-spacing: .3px; }
-    .value { font-size: 88px; font-weight: 700; line-height: 1.1; margin: 8px 0 18px; }
-    .value small { font-size: 34px; color: #8ab4f8; }
+    .head { text-align: center; margin-bottom: 22px; }
+    .label { color: #9aa0a6; font-size: 14px; }
+    .value { font-size: 76px; font-weight: 700; line-height: 1.1; margin: 6px 0 14px; }
+    .value small { font-size: 30px; color: #8ab4f8; }
     .track { height: 10px; background: #24242e; border-radius: 99px; overflow: hidden; }
-    .fill { height: 100%; width: 0; background: linear-gradient(90deg, #8ab4f8, #b39ddb); border-radius: inherit; transition: width .6s ease; }
+    .fill { height: 100%; width: 70%; background: linear-gradient(90deg, #8ab4f8, #b39ddb); border-radius: inherit; transition: width .6s ease; }
+    ul { list-style: none; margin: 22px 0 0; padding: 0; }
+    li {
+      display: flex; align-items: center; gap: 10px;
+      padding: 11px 12px; margin-bottom: 8px;
+      background: #1d1d26; border: 1px solid #292933;
+      border-radius: 12px; font-size: 14px;
+    }
+    li .mark { width: 24px; text-align: center; font-size: 16px; flex: none; }
+    li.done { border-color: #2f4a3a; }
+    li.done .mark { color: #7ee2a8; }
+    li.doing .mark { color: #f0c674; }
+    li.todo { color: #9aa0a6; }
+    .note { text-align: center; color: #6f707c; font-size: 12px; margin-top: 16px; }
   </style>
 </head>
 <body>
   <main class="card">
-    <div class="label">تقدم المشروع</div>
-    <div class="value"><span id="percent">70</span><small>%</small></div>
-    <div class="track"><div class="fill" id="fill" style="width:70%"></div></div>
+    <div class="head">
+      <div class="label">تقدم المشروع</div>
+      <div class="value"><span id="percent">70</span><small>%</small></div>
+      <div class="track"><div class="fill" id="fill" style="width:70%"></div></div>
+    </div>
+    <ul>
+      <li class="done"><span class="mark">✓</span><span>فك الـ APK ونسخ كل الموارد</span></li>
+      <li class="done"><span class="mark">✓</span><span>توليد 429 ويدجت + السجل</span></li>
+      <li class="done"><span class="mark">✓</span><span>ودجت الساعة</span></li>
+      <li class="done"><span class="mark">✓</span><span>ودجت الطقس</span></li>
+      <li class="done"><span class="mark">✓</span><span>ودجت البطارية والتقويم والموسيقى</span></li>
+      <li class="doing"><span class="mark">◌</span><span>البناء النهائي للـ APK</span></li>
+      <li class="todo"><span class="mark">○</span><span>التثبيت والاختبار على الموبايل</span></li>
+      <li class="todo"><span class="mark">○</span><span>أدوات الإضافة والفحص + التوثيق</span></li>
+      <li class="todo"><span class="mark">○</span><span>مراجعة تطابق كل الويدجتات بصرياً</span></li>
+    </ul>
+    <div class="note">الصفحة تتحدث كل ما جزء يخلص</div>
   </main>
   <script>
-    // غيّر هذا الرقم فقط كل ما يخلص جزء من المشروع.
+    // غيّر هذا الرقم فقط كل ما يخلص جزء.
     const PROGRESS = 70;
     document.getElementById('percent').textContent = PROGRESS;
     document.getElementById('fill').style.width = PROGRESS + '%';
