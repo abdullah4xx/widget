@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector android:height="24.099976dp" android:width="24.099976dp" android:viewportWidth="24.1" android:viewportHeight="24.1"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
-    <path android:fillColor="@drawable/$partly_cloudy_day1__0" android:pathData="M12,22A10,10 0,1 0,2 12,10 10,0 0,0 12,22Z" />
-    <path android:fillColor="@drawable/$partly_cloudy_day1__1" android:pathData="M12,15h6.5a3.5,3.5 0,0 1,0 7H12Z" />
-    <path android:fillColor="@drawable/$partly_cloudy_day1__2" android:pathData="M12,17m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
-    <path android:fillColor="@drawable/$partly_cloudy_day1__3" android:pathData="M0,0h24v24h-24z" android:strokeAlpha="0.0" android:fillAlpha="0.0" />
+    <path android:fillColor="@drawable/partly_cloudy_day1_0" android:pathData="M12,22A10,10 0,1 0,2 12,10 10,0 0,0 12,22Z" />
+    <path android:fillColor="@drawable/partly_cloudy_day1_1" android:pathData="M12,15h6.5a3.5,3.5 0,0 1,0 7H12Z" />
+    <path android:fillColor="@drawable/partly_cloudy_day1_2" android:pathData="M12,17m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <path android:fillColor="@drawable/partly_cloudy_day1_3" android:pathData="M0,0h24v24h-24z" android:strokeAlpha="0.0" android:fillAlpha="0.0" />
 </vector>

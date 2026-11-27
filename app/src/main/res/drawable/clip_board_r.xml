@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector android:height="389.0dp" android:width="827.0dp" android:viewportWidth="827.0" android:viewportHeight="389.0"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
-    <path android:fillColor="@drawable/$clip_board_r__0" android:pathData="M60,0L767,0A60,60 0,0 1,827 60L827,329A60,60 0,0 1,767 389L60,389A60,60 0,0 1,0 329L0,60A60,60 0,0 1,60 0z" android:strokeAlpha="0.75" android:fillAlpha="0.75" />
+    <path android:fillColor="@drawable/clip_board_r_0" android:pathData="M60,0L767,0A60,60 0,0 1,827 60L827,329A60,60 0,0 1,767 389L60,389A60,60 0,0 1,0 329L0,60A60,60 0,0 1,60 0z" android:strokeAlpha="0.75" android:fillAlpha="0.75" />
     <path android:fillColor="#1283ff" android:pathData="M349.33,27.29L481.99,27.29A23.2,23.2 0,0 1,505.19 50.49L505.19,50.49A23.2,23.2 0,0 1,481.99 73.69L349.33,73.69A23.2,23.2 0,0 1,326.13 50.49L326.13,50.49A23.2,23.2 0,0 1,349.33 27.29z" />
     <path android:fillColor="#fff" android:pathData="M39.99,132.04h746.23v1.5h-746.23z" android:strokeAlpha="0.25" android:fillAlpha="0.25" />
     <path android:fillColor="#fff" android:pathData="M39.99,177.85h746.23v1.5h-746.23z" android:strokeAlpha="0.25" android:fillAlpha="0.25" />

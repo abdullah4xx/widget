@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector android:height="389.0dp" android:width="389.0dp" android:viewportWidth="389.0" android:viewportHeight="389.0"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
-    <path android:fillColor="@drawable/$uv_widget__0" android:pathData="M60,0L329,0A60,60 0,0 1,389 60L389,329A60,60 0,0 1,329 389L60,389A60,60 0,0 1,0 329L0,60A60,60 0,0 1,60 0z" />
+    <path android:fillColor="@drawable/uv_widget_0" android:pathData="M60,0L329,0A60,60 0,0 1,389 60L389,329A60,60 0,0 1,329 389L60,389A60,60 0,0 1,0 329L0,60A60,60 0,0 1,60 0z" />
     <path android:fillColor="#fff" android:pathData="M389,259.81v68.88a60,60 0,0 1,-60 60H60a60,60 0,0 1,-60 -60V259.81Z" android:strokeAlpha="0.2" android:fillAlpha="0.2" />
     <path android:fillColor="#1283ff" android:pathData="M80.05,79.75m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0" />
     <path android:fillColor="#fff" android:pathData="M82.1,295.83a22.58,22.58 0,0 0,-7.52 -6.46,22 22,0 0,0 -19.77,0 23.08,23.08 0,0 0,-7.52 6.46,29.87 29.87,0 0,0 -4.81,9.7 43.81,43.81 0,0 0,0 23.89,29.92 29.92,0 0,0 4.81,9.69 23,23 0,0 0,7.52 6.46,22 22,0 0,0 19.77,0 22.47,22.47 0,0 0,7.52 -6.46,31.17 31.17,0 0,0 4.81,-9.69 42.82,42.82 0,0 0,0 -23.89A31.12,31.12 0,0 0,82.1 295.83ZM78,325.93a23.3,23.3 0,0 1,-2.8 6.85,14.07 14.07,0 0,1 -4.51,4.54 11.66,11.66 0,0 1,-12 0,14 14,0 0,1 -4.5,-4.54 23,23 0,0 1,-2.81 -6.85,37.18 37.18,0 0,1 0,-17 23.05,23.05 0,0 1,2.81 -6.8,14.08 14.08,0 0,1 4.5,-4.55 11.66,11.66 0,0 1,12 0,14.11 14.11,0 0,1 4.51,4.55A23.31,23.31 0,0 1,78 309a37.18,37.18 0,0 1,0 17Z" />

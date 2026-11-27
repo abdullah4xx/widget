@@ -45,13 +45,18 @@ for r in widgets:
     seen[k] = r["class"]
     mapping[r["class"]] = k
 
-def res_ref(value, prefix):
+def res_ref(value, prefix=None):
     if not value:
         return "null"
-    v = value.split("@")[-1]
-    v = v.split("/")[-1]
+    raw = value.strip().lstrip("@")
+    if "/" in raw:
+        p, v = raw.split("/", 1)
+    else:
+        p, v = (prefix or "drawable"), raw
+    if p not in ("layout", "drawable", "mipmap", "xml", "string", "color", "raw", "id"):
+        p = prefix or "drawable"
     v = re.sub(r"[^a-zA-Z0-9_]", "_", v)
-    return f"R.{prefix}.{v}"
+    return f"R.{p}.{v}"
 
 # ---- registry ----
 reg = [f"package {PKG}", "", "data class WidgetSpec(",
@@ -59,7 +64,9 @@ reg = [f"package {PKG}", "", "data class WidgetSpec(",
        "    val providerInfo: String,", "    val layoutRes: Int,",
        "    val previewLayoutRes: Int?,", "    val previewImageRes: Int?,",
        "    val updatePeriodMillis: Long,", "    val category: String,",
-       "    val variant: String,", ")", "", "object WidgetRegistry {",
+       "    val variant: String,", "    val dataSource: String,",
+       "    val refresh: String,", "    val actions: String,",
+       ")", "", "object WidgetRegistry {",
        "    val specs: List<WidgetSpec> = listOf("]
 for r in widgets:
     per = r["update_period_ms"] or "0"
@@ -72,7 +79,9 @@ for r in widgets:
         f'"@xml/{r["provider_info"]}", {res_ref(r["initial_layout"], "layout")}, '
         f'{res_ref(r["preview_layout"], "layout")}, '
         f'{res_ref(r["preview_image"], "drawable")}, {per_i}L, '
-        f'"{r["category"]}", "{r["variant"]}"),'
+        f'"{r["category"]}", "{r["variant"]}", '
+        f'"{r["data_source"]}", "{r["refresh"]}", '
+        f'"{r["actions"].replace(chr(34), chr(39))}"),'
     )
 reg += ["    )", "", "    val byId: Map<String, WidgetSpec> = specs.associateBy { it.id }", "}", ""]
 (KOTLIN / "WidgetRegistry.kt").write_text("\n".join(reg), encoding="utf-8")
@@ -117,7 +126,25 @@ for r in widgets:
     m.append('            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>')
     m.append(f'            <meta-data android:name="android.appwidget.provider" android:resource="@xml/{r["provider_info"]}" />')
     m.append('        </receiver>')
-m += ["    </application>", "</manifest>", ""]
+m += [
+    '        <receiver android:name=".WidgetRefreshReceiver" android:exported="false" />',
+    '        <receiver android:name=".TimeTickReceiver" android:exported="false">',
+    '            <intent-filter>',
+    '                <action android:name="android.intent.action.TIME_TICK" />',
+    '                <action android:name="android.intent.action.TIME_SET" />',
+    '                <action android:name="android.intent.action.DATE_CHANGED" />',
+    '                <action android:name="android.intent.action.TIMEZONE_CHANGED" />',
+    '                <action android:name="android.intent.action.LOCALE_CHANGED" />',
+    '            </intent-filter>',
+    '        </receiver>',
+    '        <receiver android:name=".BootReceiver" android:exported="false">',
+    '            <intent-filter>',
+    '                <action android:name="android.intent.action.BOOT_COMPLETED" />',
+    '                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />',
+    '            </intent-filter>',
+    '        </receiver>',
+    "    </application>", "</manifest>", ""]
+
 (SRC / "AndroidManifest.xml").write_text("\n".join(m), encoding="utf-8")
 
 (ROOT / "docs/generated_classes.csv").write_text(

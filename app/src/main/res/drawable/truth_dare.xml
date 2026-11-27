@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector android:height="389.0dp" android:width="389.0dp" android:viewportWidth="389.0" android:viewportHeight="389.0"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
-    <path android:fillColor="@drawable/$truth_dare__0" android:pathData="M194.5,194.5m-194.5,0a194.5,194.5 0,1 1,389 0a194.5,194.5 0,1 1,-389 0" />
+    <path android:fillColor="@drawable/truth_dare_0" android:pathData="M194.5,194.5m-194.5,0a194.5,194.5 0,1 1,389 0a194.5,194.5 0,1 1,-389 0" />
     <path android:fillColor="#000000" android:pathData="M194.5,2A192.45,192.45 0,0 1,330.62 330.62a192.5,192.5 0,1 1,-211 -313.49A191.24,191.24 0,0 1,194.5 2m0,-2C87.08,0 0,87.08 0,194.5S87.08,389 194.5,389 389,301.92 389,194.5 301.92,0 194.5,0Z" android:strokeAlpha="0.35" />
     <path android:fillColor="#fff" android:pathData="M194.5,259.86a65.36,65.36 0,1 1,65.36 -65.36A65.43,65.43 0,0 1,194.5 259.86ZM194.5,139.14a55.36,55.36 0,1 0,55.36 55.36A55.43,55.43 0,0 0,194.5 139.14Z" android:strokeAlpha="0.25" android:fillAlpha="0.2" />
     <path android:fillColor="#fff" android:pathData="M192.15,279.53a80.67,80.67 0,0 1,-37.8 -10.65,2.44 2.44,0 0,0 -3.32,0.91l0,0.08a2.46,2.46 0,0 0,0.93 3.37,85.46 85.46,0 0,0 40,11.28 2.47,2.47 0,0 0,2.56 -2.45V282A2.43,2.43 0,0 0,192.15 279.53Z" android:strokeAlpha="0.25" android:fillAlpha="0.2" />

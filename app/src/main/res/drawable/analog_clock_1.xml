@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector android:height="389.0dp" android:width="389.0dp" android:viewportWidth="389.0" android:viewportHeight="389.0"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
-    <path android:fillColor="@drawable/$analog_clock_1__0" android:pathData="M194.5,194.5m-194.5,0a194.5,194.5 0,1 1,389 0a194.5,194.5 0,1 1,-389 0" />
+    <path android:fillColor="@drawable/analog_clock_1_0" android:pathData="M194.5,194.5m-194.5,0a194.5,194.5 0,1 1,389 0a194.5,194.5 0,1 1,-389 0" />
     <path android:fillColor="#000000" android:pathData="M194.5,2A192.45,192.45 0,0 1,330.62 330.62a192.5,192.5 0,1 1,-211 -313.49A191.24,191.24 0,0 1,194.5 2m0,-2C87.08,0 0,87.08 0,194.5S87.08,389 194.5,389 389,301.92 389,194.5 301.92,0 194.5,0Z" android:strokeAlpha="0.35" />
     <path android:fillColor="@color/white" android:pathData="M98.19,138.9h0a22.62,22.62 0,0 1,30.91 -8.29l76.71,44.29a22.63,22.63 0,0 1,8.29 30.92h0a22.64,22.64 0,0 1,-30.92 8.28l-76.71,-44.29A22.63,22.63 0,0 1,98.19 138.9Z" android:strokeAlpha="0.55" android:fillAlpha="0.35" />
     <path android:fillColor="@color/white" android:pathData="M319.92,131.27 L198.48,201.38a8,8 0,0 1,-7.95 -13.78L312,117.49a8,8 0,1 1,8 13.78Z" />

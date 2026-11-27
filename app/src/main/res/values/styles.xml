@@ -3630,11 +3630,11 @@
     </style>
     <style name="CircleImageView">
         <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">50.0%</item>
+        <item name="cornerSize">50%p</item>
     </style>
     <style name="CircleShape">
         <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">50.0%</item>
+        <item name="cornerSize">50%p</item>
     </style>
     <style name="ColorCategoryChip" parent="@style/Widget.Material3.Chip.Filter">
         <item name="android:textSize">13.0sp</item>
@@ -3657,8 +3657,8 @@
     <style name="CustomMaterialDialog" parent="@style/Theme.Material3.DayNight.Dialog.Alert">
         <item name="android:windowBackground">@android:color/transparent</item>
         <item name="android:windowIsFloating">true</item>
-        <item name="android:windowMinWidthMajor">79.99999%</item>
-        <item name="android:windowMinWidthMinor">79.99999%</item>
+        <item name="android:windowMinWidthMajor">79.99999%p</item>
+        <item name="android:windowMinWidthMinor">79.99999%p</item>
         <item name="android:windowElevation">8.0dp</item>
         <item name="dialogCornerRadius">28.0dp</item>
     </style>
@@ -4233,7 +4233,7 @@
     </style>
     <style name="ShapeAppearance.M3.Sys.Shape.Corner.Full" parent="">
         <item name="cornerFamily">?shapeCornerFamily</item>
-        <item name="cornerSize">50.0%</item>
+        <item name="cornerSize">50%p</item>
     </style>
     <style name="ShapeAppearance.M3.Sys.Shape.Corner.Large" parent="">
         <item name="cornerFamily">?shapeCornerFamily</item>
@@ -4334,7 +4334,7 @@
     </style>
     <style name="ShapeAppearance.MaterialComponents.Badge" parent="@style/ShapeAppearance.MaterialComponents">
         <item name="cornerFamily">?shapeCornerFamily</item>
-        <item name="cornerSize">50.0%</item>
+        <item name="cornerSize">50%p</item>
     </style>
     <style name="ShapeAppearance.MaterialComponents.LargeComponent" parent="@style/ShapeAppearance.MaterialComponents">
         <item name="cornerSize">@dimen/mtrl_shape_corner_size_large_component</item>
@@ -4350,7 +4350,7 @@
         <item name="cornerSize">4.0dp</item>
     </style>
     <style name="ShapeAppearanceOverlay.Material3.Button" parent="">
-        <item name="cornerSize">50.0%</item>
+        <item name="cornerSize">50%p</item>
     </style>
     <style name="ShapeAppearanceOverlay.Material3.Chip" parent="">
         <item name="cornerSize">8.0dp</item>
@@ -4388,13 +4388,13 @@
         <item name="cornerSizeBottomRight">0.0dp</item>
     </style>
     <style name="ShapeAppearanceOverlay.MaterialComponents.Chip" parent="">
-        <item name="cornerSize">50.0%</item>
+        <item name="cornerSize">50%p</item>
     </style>
     <style name="ShapeAppearanceOverlay.MaterialComponents.ExtendedFloatingActionButton" parent="">
         <item name="cornerSize">@null</item>
     </style>
     <style name="ShapeAppearanceOverlay.MaterialComponents.FloatingActionButton" parent="">
-        <item name="cornerSize">50.0%</item>
+        <item name="cornerSize">50%p</item>
     </style>
     <style name="ShapeAppearanceOverlay.MaterialComponents.MaterialCalendar.Day" parent="">
         <item name="cornerSize">@dimen/mtrl_calendar_day_corner</item>
@@ -7834,8 +7834,8 @@
         <item name="android:windowNoTitle">true</item>
         <item name="android:windowTitleStyle">@style/HiddenTitleStyle</item>
         <item name="android:windowActionBar">false</item>
-        <item name="android:windowMinWidthMajor">100.0%</item>
-        <item name="android:windowMinWidthMinor">100.0%</item>
+        <item name="android:windowMinWidthMajor">100%p</item>
+        <item name="android:windowMinWidthMinor">100%p</item>
         <item name="android:statusBarColor">?bgColor</item>
     </style>
     <style name="UCropToolbar" parent="@style/Widget.Material3.Toolbar.Surface">
@@ -8565,14 +8565,14 @@
         <item name="indicatorSize">@dimen/m3_comp_progress_indicator_circular_size</item>
         <item name="indicatorTrackGapSize">@dimen/m3_comp_progress_indicator_circular_track_active_indicator_space</item>
         <item name="trackColor">?colorSecondaryContainer</item>
-        <item name="trackCornerRadius">50.0%</item>
+        <item name="trackCornerRadius">50%p</item>
         <item name="trackThickness">@dimen/m3_comp_progress_indicator_circular_track_thickness</item>
     </style>
     <style name="Widget.Material3.CircularProgressIndicator.ExtraSmall" parent="@style/Widget.Material3.CircularProgressIndicator">
         <item name="indicatorInset">@dimen/mtrl_progress_circular_inset_extra_small</item>
         <item name="indicatorSize">@dimen/mtrl_progress_circular_size_extra_small</item>
         <item name="indicatorTrackGapSize">2.0dp</item>
-        <item name="trackCornerRadius">50.0%</item>
+        <item name="trackCornerRadius">50%p</item>
         <item name="trackThickness">@dimen/mtrl_progress_circular_track_thickness_extra_small</item>
     </style>
     <style name="Widget.Material3.CircularProgressIndicator.Legacy" parent="@style/Widget.MaterialComponents.CircularProgressIndicator">
@@ -8599,7 +8599,7 @@
         <item name="indicatorInset">@dimen/mtrl_progress_circular_inset_small</item>
         <item name="indicatorSize">@dimen/mtrl_progress_circular_size_small</item>
         <item name="indicatorTrackGapSize">3.0dp</item>
-        <item name="trackCornerRadius">50.0%</item>
+        <item name="trackCornerRadius">50%p</item>
         <item name="trackThickness">@dimen/mtrl_progress_circular_track_thickness_small</item>
     </style>
     <style name="Widget.Material3.CollapsingToolbar" parent="@style/Base.Widget.Material3.CollapsingToolbar">
@@ -8819,7 +8819,7 @@
         <item name="indicatorColor">?colorPrimary</item>
         <item name="indicatorTrackGapSize">@dimen/m3_comp_progress_indicator_linear_track_active_indicator_space</item>
         <item name="trackColor">?colorSecondaryContainer</item>
-        <item name="trackCornerRadius">50.0%</item>
+        <item name="trackCornerRadius">50%p</item>
         <item name="trackStopIndicatorSize">@dimen/m3_comp_progress_indicator_linear_stop_indicator_size</item>
         <item name="trackThickness">@dimen/m3_comp_progress_indicator_linear_track_thickness</item>
     </style>
@@ -10619,7 +10619,7 @@
     </style>
     <style name="Widget.MaterialComponents.TimePicker.ImageButton.ShapeAppearance" parent="">
         <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">50.0%</item>
+        <item name="cornerSize">50%p</item>
     </style>
     <style name="Widget.MaterialComponents.Toolbar" parent="@style/Widget.AppCompat.Toolbar">
         <item name="android:minHeight">@dimen/mtrl_toolbar_default_height</item>

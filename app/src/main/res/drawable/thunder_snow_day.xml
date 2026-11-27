@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector android:height="24.0dp" android:width="24.099976dp" android:viewportWidth="24.1" android:viewportHeight="24.0"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
-    <path android:fillColor="@drawable/$thunder_snow_day__0" android:pathData="M8.28,6.82h9.56a4.78,4.78 0,1 1,0 9.56H8.28Z" />
-    <path android:fillColor="@drawable/$thunder_snow_day__1" android:pathData="M8.28,9.47m-6.9,0a6.9,6.9 0,1 1,13.8 0a6.9,6.9 0,1 1,-13.8 0" />
+    <path android:fillColor="@drawable/thunder_snow_day_0" android:pathData="M8.28,6.82h9.56a4.78,4.78 0,1 1,0 9.56H8.28Z" />
+    <path android:fillColor="@drawable/thunder_snow_day_1" android:pathData="M8.28,9.47m-6.9,0a6.9,6.9 0,1 1,13.8 0a6.9,6.9 0,1 1,-13.8 0" />
     <group>
         <clip-path android:pathData="M8.28,16.38a6.91,6.91 0,0 0,6.38 -9.56h3.18a4.78,4.78 0,1 1,0 9.56Z" />
-        <path android:fillColor="@drawable/$thunder_snow_day__2" android:pathData="M8.28,9.47m-6.9,0a6.9,6.9 0,1 1,13.8 0a6.9,6.9 0,1 1,-13.8 0" />
+        <path android:fillColor="@drawable/thunder_snow_day_2" android:pathData="M8.28,9.47m-6.9,0a6.9,6.9 0,1 1,13.8 0a6.9,6.9 0,1 1,-13.8 0" />
     </group>
-    <path android:fillColor="@drawable/$thunder_snow_day__3" android:pathData="M9,13.23 L6.3,17.33H8.35l-2.74,4.1 7.52,-6.15H10.4l1.36,-2Z" />
-    <path android:fillColor="@drawable/$thunder_snow_day__4" android:pathData="M13.13,17a0.41,0.41 0,0 1,0.41 0.42v0.73l0.64,-0.37a0.41,0.41 0,0 1,0.56 0.15,0.42 0.42,0 0,1 -0.15,0.57l-0.63,0.36 0.63,0.37a0.41,0.41 0,0 1,0.15 0.56,0.41 0.41,0 0,1 -0.56,0.15l-0.64,-0.36v0.72a0.41,0.41 0,1 1,-0.82 0v-0.72l-0.63,0.36a0.42,0.42 0,0 1,-0.57 -0.15,0.42 0.42,0 0,1 0.15,-0.56l0.64,-0.37 -0.64,-0.36a0.43,0.43 0,0 1,-0.15 -0.57,0.42 0.42,0 0,1 0.57,-0.15l0.63,0.37V17.4A0.41,0.41 0,0 1,13.13 17Z" />
-    <path android:fillColor="@drawable/$thunder_snow_day__5" android:pathData="M17.57,17a0.42,0.42 0,0 1,0.41 0.42v0.73l0.63,-0.37a0.41,0.41 0,0 1,0.56 0.15,0.41 0.41,0 0,1 -0.15,0.57l-0.63,0.36 0.63,0.37a0.4,0.4 0,0 1,0.15 0.56,0.41 0.41,0 0,1 -0.56,0.15L18,19.56v0.72a0.42,0.42 0,1 1,-0.83 0v-0.72l-0.63,0.36a0.41,0.41 0,0 1,-0.56 -0.15,0.4 0.4,0 0,1 0.15,-0.56l0.63,-0.37 -0.63,-0.36a0.41,0.41 0,0 1,-0.15 -0.57,0.41 0.41,0 0,1 0.56,-0.15l0.63,0.37V17.4A0.42,0.42 0,0 1,17.57 17Z" />
-    <path android:fillColor="@drawable/$thunder_snow_day__6" android:pathData="M0,0h24v24h-24z" android:strokeAlpha="0.0" android:fillAlpha="0.0" />
+    <path android:fillColor="@drawable/thunder_snow_day_3" android:pathData="M9,13.23 L6.3,17.33H8.35l-2.74,4.1 7.52,-6.15H10.4l1.36,-2Z" />
+    <path android:fillColor="@drawable/thunder_snow_day_4" android:pathData="M13.13,17a0.41,0.41 0,0 1,0.41 0.42v0.73l0.64,-0.37a0.41,0.41 0,0 1,0.56 0.15,0.42 0.42,0 0,1 -0.15,0.57l-0.63,0.36 0.63,0.37a0.41,0.41 0,0 1,0.15 0.56,0.41 0.41,0 0,1 -0.56,0.15l-0.64,-0.36v0.72a0.41,0.41 0,1 1,-0.82 0v-0.72l-0.63,0.36a0.42,0.42 0,0 1,-0.57 -0.15,0.42 0.42,0 0,1 0.15,-0.56l0.64,-0.37 -0.64,-0.36a0.43,0.43 0,0 1,-0.15 -0.57,0.42 0.42,0 0,1 0.57,-0.15l0.63,0.37V17.4A0.41,0.41 0,0 1,13.13 17Z" />
+    <path android:fillColor="@drawable/thunder_snow_day_5" android:pathData="M17.57,17a0.42,0.42 0,0 1,0.41 0.42v0.73l0.63,-0.37a0.41,0.41 0,0 1,0.56 0.15,0.41 0.41,0 0,1 -0.15,0.57l-0.63,0.36 0.63,0.37a0.4,0.4 0,0 1,0.15 0.56,0.41 0.41,0 0,1 -0.56,0.15L18,19.56v0.72a0.42,0.42 0,1 1,-0.83 0v-0.72l-0.63,0.36a0.41,0.41 0,0 1,-0.56 -0.15,0.4 0.4,0 0,1 0.15,-0.56l0.63,-0.37 -0.63,-0.36a0.41,0.41 0,0 1,-0.15 -0.57,0.41 0.41,0 0,1 0.56,-0.15l0.63,0.37V17.4A0.42,0.42 0,0 1,17.57 17Z" />
+    <path android:fillColor="@drawable/thunder_snow_day_6" android:pathData="M0,0h24v24h-24z" android:strokeAlpha="0.0" android:fillAlpha="0.0" />
 </vector>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector android:height="170.0dp" android:width="389.0dp" android:viewportWidth="389.0" android:viewportHeight="170.0"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
-    <path android:fillColor="@drawable/$weather_oval_p__0" android:pathData="M85,0L304,0A85,85 0,0 1,389 85L389,85A85,85 0,0 1,304 170L85,170A85,85 0,0 1,0 85L0,85A85,85 0,0 1,85 0z" />
+    <path android:fillColor="@drawable/weather_oval_p_0" android:pathData="M85,0L304,0A85,85 0,0 1,389 85L389,85A85,85 0,0 1,304 170L85,170A85,85 0,0 1,0 85L0,85A85,85 0,0 1,85 0z" />
     <path android:fillColor="@color/white" android:pathData="M304,2a83,83 0,0 1,0 166H85A83,83 0,0 1,85 2H304m0,-2H85a85,85 0,0 0,0 170H304A85,85 0,0 0,304 0Z" android:strokeAlpha="0.35" android:fillAlpha="0.35" />
     <path android:fillColor="#eabd00" android:pathData="M85.33,141a56,56 0,1 0,-56 -56A56,56 0,0 0,85.33 141Z" />
     <path android:fillColor="@color/white" android:pathData="M85.33,101.8h36.41a19.61,19.61 0,0 1,0 39.21H85.33Z" />

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector android:height="389.0dp" android:width="389.0dp" android:viewportWidth="389.0" android:viewportHeight="389.0"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
-    <path android:fillColor="@drawable/$sun_time_3__0" android:pathData="M257.67,192H131.33a63.24,63.24 0,0 1,126.34 0Z" />
-    <path android:fillColor="@drawable/$sun_time_3__1" android:pathData="M257.67,197a63.24,63.24 0,0 1,-126.34 0Z" />
+    <path android:fillColor="@drawable/sun_time_3_0" android:pathData="M257.67,192H131.33a63.24,63.24 0,0 1,126.34 0Z" />
+    <path android:fillColor="@drawable/sun_time_3_1" android:pathData="M257.67,197a63.24,63.24 0,0 1,-126.34 0Z" />
     <path android:fillColor="#fff" android:pathData="M47.83,192L341.18,192A2.5,2.5 0,0 1,343.68 194.5L343.68,194.5A2.5,2.5 0,0 1,341.18 197L47.83,197A2.5,2.5 0,0 1,45.33 194.5L45.33,194.5A2.5,2.5 0,0 1,47.83 192z" android:strokeAlpha="0.25" />
 </vector>

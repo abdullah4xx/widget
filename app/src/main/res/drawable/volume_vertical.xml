@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector android:height="389.0dp" android:width="170.0dp" android:viewportWidth="170.0" android:viewportHeight="389.0"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
-    <path android:fillColor="@drawable/$volume_vertical__0" android:pathData="M85,0L85,0A85,85 0,0 1,170 85L170,304A85,85 0,0 1,85 389L85,389A85,85 0,0 1,0 304L0,85A85,85 0,0 1,85 0z" android:strokeAlpha="0.75" android:fillAlpha="0.75" />
+    <path android:fillColor="@drawable/volume_vertical_0" android:pathData="M85,0L85,0A85,85 0,0 1,170 85L170,304A85,85 0,0 1,85 389L85,389A85,85 0,0 1,0 304L0,85A85,85 0,0 1,85 0z" android:strokeAlpha="0.75" android:fillAlpha="0.75" />
     <path android:fillColor="#fff" android:pathData="M0,97.44H170V304a85,85 0,0 1,-85 85h0A85,85 0,0 1,0 304Z" android:strokeAlpha="0.25" android:fillAlpha="0.25" />
     <path android:fillColor="#fff" android:pathData="M85,331.19l9.2,-14.05l-18.4,0l9.2,14.05z" />
     <path android:fillColor="#fff" android:pathData="M48.1,229.73l-5.34,15.04l-0.83,2.63l-0.19,0l-0.84,-2.63l-5.08,-15.04l-3.97,0l8.09,22.91l3.78,0l8.35,-22.91l-3.97,0z" />

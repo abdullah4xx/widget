@@ -1,0 +1,30 @@
+name,icon
+Apps,apps_cat
+Battery,bat_cat
+Custom App,custom_app
+Calendars,cal_cat
+Calculator,calculater_cat
+Detail,cat_details
+Analog Clock,cl_cat
+Digital Clock,dg_cat
+Alarm Clock,alarm_cat
+World Clock,world_cat
+Compass,comp_cat
+Contact,contact_cat
+Earbuds,ear_cat
+Watch,war_cat
+Folder,cat_folder
+Games,cat_game
+Ai,ai_cat
+Music,music_cat
+Note,note_cat
+Pedometer,pd_cat
+Photos,photos_cat
+Personalization,per_cat
+Quick Settings,quick_cat
+Quotes & Facts,cr_cat
+Search,search_cat
+ScreenTime,screen_time
+Weather,weather_cat
+Tap Counter,tap_cat
+Device Info,device_info_cat

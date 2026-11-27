@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector android:height="389.0dp" android:width="389.0dp" android:viewportWidth="389.0" android:viewportHeight="389.0"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
-    <path android:fillColor="@drawable/$digi_ana_new__0" android:pathData="M60,0L329,0A60,60 0,0 1,389 60L389,329A60,60 0,0 1,329 389L60,389A60,60 0,0 1,0 329L0,60A60,60 0,0 1,60 0z" />
+    <path android:fillColor="@drawable/digi_ana_new_0" android:pathData="M60,0L329,0A60,60 0,0 1,389 60L389,329A60,60 0,0 1,329 389L60,389A60,60 0,0 1,0 329L0,60A60,60 0,0 1,60 0z" />
     <path android:fillColor="#000000" android:pathData="M329,2a58.07,58.07 0,0 1,58 58V329a58.07,58.07 0,0 1,-58 58H60A58.07,58.07 0,0 1,2 329V60A58.07,58.07 0,0 1,60 2H329m0,-2H60A60,60 0,0 0,0 60V329a60,60 0,0 0,60 60H329a60,60 0,0 0,60 -60V60A60,60 0,0 0,329 0Z" android:strokeAlpha="0.35" />
     <path android:fillColor="@color/white" android:pathData="M54.5,151.53a71.47,71.47 0,0 1,0 -71.21A70.5,70.5 0,0 1,80.32 54.5a71.47,71.47 0,0 1,71.21 0,70.55 70.55,0 0,1 25.81,25.82 71.47,71.47 0,0 1,0 71.21,70.52 70.52,0 0,1 -25.81,25.81 71.47,71.47 0,0 1,-71.21 0A70.48,70.48 0,0 1,54.5 151.53Z" android:strokeAlpha="0.4" android:fillAlpha="0.2" />
     <path android:fillColor="@color/white" android:pathData="M292.8,45a48.22,48.22 0,0 1,35.39 14.68,48.24 48.24,0 0,1 14.68,35.39 41.65,41.65 0,0 1,-41.7 41.7h41.7v50.07H251.1A50.12,50.12 0,0 1,201 136.77a41.65,41.65 0,0 1,41.7 -41.7H201a48.24,48.24 0,0 1,14.68 -35.39A48.22,48.22 0,0 1,251.1 45Z" android:strokeAlpha="0.4" android:fillAlpha="0.2" />

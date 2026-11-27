@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector android:height="170.0dp" android:width="827.0dp" android:viewportWidth="827.0" android:viewportHeight="170.0"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
-    <path android:fillColor="@drawable/$search_bar2__0" android:pathData="M85,0L742,0A85,85 0,0 1,827 85L827,85A85,85 0,0 1,742 170L85,170A85,85 0,0 1,0 85L0,85A85,85 0,0 1,85 0z" />
+    <path android:fillColor="@drawable/search_bar2_0" android:pathData="M85,0L742,0A85,85 0,0 1,827 85L827,85A85,85 0,0 1,742 170L85,170A85,85 0,0 1,0 85L0,85A85,85 0,0 1,85 0z" />
     <path android:fillColor="#000000" android:pathData="M742,2a83,83 0,0 1,0 166H85A83,83 0,0 1,85 2H742m0,-2H85A85,85 0,0 0,0 85H0a85,85 0,0 0,85 85H742a85,85 0,0 0,85 -85h0A85,85 0,0 0,742 0Z" android:strokeAlpha="0.35" />
     <path android:fillColor="#3b393e" android:pathData="M513.94,0L742,0A85,85 0,0 1,827 85L827,85A85,85 0,0 1,742 170L513.94,170A85,85 0,0 1,428.94 85L428.94,85A85,85 0,0 1,513.94 0z" android:strokeAlpha="0.0" android:fillAlpha="0.0" />
     <path android:fillColor="#000000" android:pathData="M742,85m-50.61,0a50.61,50.61 0,1 1,101.22 0a50.61,50.61 0,1 1,-101.22 0" android:strokeAlpha="0.25" android:fillAlpha="0.55" />

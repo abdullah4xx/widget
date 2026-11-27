@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector android:height="389.0dp" android:width="389.0dp" android:viewportWidth="389.0" android:viewportHeight="389.0"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
-    <path android:fillColor="@drawable/$analog_widget_3_main_info__0" android:pathData="M194.5,194.5m-194.5,0a194.5,194.5 0,1 1,389 0a194.5,194.5 0,1 1,-389 0" />
+    <path android:fillColor="@drawable/analog_widget_3_main_info_0" android:pathData="M194.5,194.5m-194.5,0a194.5,194.5 0,1 1,389 0a194.5,194.5 0,1 1,-389 0" />
     <path android:fillColor="#000000" android:pathData="M194.5,2A192.45,192.45 0,0 1,330.62 330.62a192.5,192.5 0,1 1,-211 -313.49A191.24,191.24 0,0 1,194.5 2m0,-2C87.08,0 0,87.08 0,194.5S87.08,389 194.5,389 389,301.92 389,194.5 301.92,0 194.5,0Z" android:strokeAlpha="0.35" />
     <path android:fillColor="#fff" android:pathData="M194.49,22.5L194.49,22.5A2.51,2.51 0,0 1,197 25.01L197,48.13A2.51,2.51 0,0 1,194.49 50.64L194.49,50.64A2.51,2.51 0,0 1,191.99 48.13L191.99,25.01A2.51,2.51 0,0 1,194.49 22.5z" />
     <path android:fillColor="#fff" android:pathData="M108.5,45.54L108.5,45.54A2.51,2.51 60,0 1,111.92 46.46L123.48,66.49A2.51,2.51 60,0 1,122.57 69.91L122.57,69.91A2.51,2.51 60,0 1,119.14 68.99L107.58,48.97A2.51,2.51 60,0 1,108.5 45.54z" />

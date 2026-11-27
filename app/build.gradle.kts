@@ -6,10 +6,10 @@ plugins {
 
 android {
     namespace = "com.me.darkglass"
-    applicationId = "com.me.darkglass"
     compileSdk = 35
 
     defaultConfig {
+        applicationId = "com.me.darkglass"
         minSdk = 32
         targetSdk = 35
         versionCode = 1

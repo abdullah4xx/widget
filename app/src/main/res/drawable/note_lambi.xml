@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector android:height="389.0dp" android:width="827.0dp" android:viewportWidth="827.0" android:viewportHeight="389.0"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
-    <path android:fillColor="@drawable/$note_lambi__0" android:pathData="M60,0L767,0A60,60 0,0 1,827 60L827,329A60,60 0,0 1,767 389L60,389A60,60 0,0 1,0 329L0,60A60,60 0,0 1,60 0z" />
+    <path android:fillColor="@drawable/note_lambi_0" android:pathData="M60,0L767,0A60,60 0,0 1,827 60L827,329A60,60 0,0 1,767 389L60,389A60,60 0,0 1,0 329L0,60A60,60 0,0 1,60 0z" />
     <path android:fillColor="#000000" android:pathData="M767,2a58.07,58.07 0,0 1,58 58V329a58.07,58.07 0,0 1,-58 58H60A58.07,58.07 0,0 1,2 329V60A58.07,58.07 0,0 1,60 2H767m0,-2H60A60,60 0,0 0,0 60V329a60,60 0,0 0,60 60H767a60,60 0,0 0,60 -60V60A60,60 0,0 0,767 0Z" android:strokeAlpha="0.35" />
     <path android:fillColor="#1283ff" android:pathData="M41.59,118.45a1.5,1.5 0,0 1,-1.06 -2.56l5.72,-5.72 -5.82,-5.82a1.5,1.5 0,1 1,2.12 -2.12l6.88,6.88a1.5,1.5 0,0 1,0 2.12L42.65,118A1.51,1.51 0,0 1,41.59 118.45Z" />
     <path android:fillColor="#1283ff" android:pathData="M41.59,164a1.5,1.5 0,0 1,-1.06 -2.56l5.72,-5.72 -5.82,-5.82a1.5,1.5 0,1 1,2.12 -2.12l6.88,6.88a1.5,1.5 0,0 1,0 2.12l-6.78,6.78A1.51,1.51 0,0 1,41.59 164Z" />

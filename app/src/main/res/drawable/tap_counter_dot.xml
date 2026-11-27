@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector android:height="389.0dp" android:width="389.0dp" android:viewportWidth="389.0" android:viewportHeight="389.0"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
-    <path android:fillColor="@drawable/$tap_counter_dot__0" android:pathData="M60,0L329,0A60,60 0,0 1,389 60L389,329A60,60 0,0 1,329 389L60,389A60,60 0,0 1,0 329L0,60A60,60 0,0 1,60 0z" android:strokeAlpha="0.75" android:fillAlpha="0.75" />
+    <path android:fillColor="@drawable/tap_counter_dot_0" android:pathData="M60,0L329,0A60,60 0,0 1,389 60L389,329A60,60 0,0 1,329 389L60,389A60,60 0,0 1,0 329L0,60A60,60 0,0 1,60 0z" android:strokeAlpha="0.75" android:fillAlpha="0.75" />
     <path android:fillColor="#1283ff" android:pathData="M46.45,342.55m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
     <path android:fillColor="#1283ff" android:pathData="M79.35,342.55m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
     <path android:fillColor="#1283ff" android:pathData="M79.35,309.65m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />

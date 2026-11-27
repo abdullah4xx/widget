@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector android:height="389.0dp" android:width="389.0dp" android:viewportWidth="389.0" android:viewportHeight="389.0"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
-    <path android:fillColor="@drawable/$year_progress__0" android:pathData="M60,0L329,0A60,60 0,0 1,389 60L389,329A60,60 0,0 1,329 389L60,389A60,60 0,0 1,0 329L0,60A60,60 0,0 1,60 0z" android:strokeAlpha="0.75" android:fillAlpha="0.75" />
+    <path android:fillColor="@drawable/year_progress_0" android:pathData="M60,0L329,0A60,60 0,0 1,389 60L389,329A60,60 0,0 1,329 389L60,389A60,60 0,0 1,0 329L0,60A60,60 0,0 1,60 0z" android:strokeAlpha="0.75" android:fillAlpha="0.75" />
     <path android:fillColor="#fff" android:pathData="M66.87,83.96l-6.35,-30.4l-10.42,0l11.52,50.8l0.08,0l0,26.51l10.42,0l0,-26.51l0.08,0l11.52,-50.8l-10.41,0l-6.44,30.4z" android:strokeAlpha="0.4" android:fillAlpha="0.4" />
     <path android:fillColor="#fff" android:pathData="M111.75,122.48l-10.33,0l0,-25.91l6.85,0l0,-8.46l-6.85,0l0,-26.08l10.33,0l0,-8.47l-20.75,0l0,77.39l20.75,0l0,-8.47z" android:strokeAlpha="0.4" android:fillAlpha="0.4" />
     <path android:fillColor="#fff" android:pathData="M129,123.25h8l1.18,7.7h10.42L138.16,53.56H127.83L117.42,131h10.41ZM133,83l2.71,31.75h-5.42Z" android:strokeAlpha="0.4" android:fillAlpha="0.4" />

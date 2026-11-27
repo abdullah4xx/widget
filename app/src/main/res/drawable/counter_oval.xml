@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector android:height="170.0dp" android:width="389.0dp" android:viewportWidth="389.0" android:viewportHeight="170.0"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
-    <path android:fillColor="@drawable/$counter_oval__0" android:pathData="M84,0L305,0A84,84 0,0 1,389 84L389,86A84,84 0,0 1,305 170L84,170A84,84 0,0 1,0 86L0,84A84,84 0,0 1,84 0z" />
+    <path android:fillColor="@drawable/counter_oval_0" android:pathData="M84,0L305,0A84,84 0,0 1,389 84L389,86A84,84 0,0 1,305 170L84,170A84,84 0,0 1,0 86L0,84A84,84 0,0 1,84 0z" />
     <path android:fillColor="#fff" android:pathData="M291.56,0V170H85A85,85 0,0 1,0 85H0A85,85 0,0 1,85 0Z" android:strokeAlpha="0.4" android:fillAlpha="0.19" />
     <path android:fillColor="#000000" android:pathData="M304,2a83,83 0,0 1,0 166H85A83,83 0,0 1,85 2H304m0,-2H85a85,85 0,0 0,0 170H304A85,85 0,0 0,304 0Z" android:strokeAlpha="0.35" />
     <path android:fillColor="#fff" android:pathData="M166.36,102.94l18.06,-32.4 -0.12,-0.24H164.5l0.12,-6.3h27.12v6.66L172.12,106Z" />

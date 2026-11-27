@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector android:height="389.0dp" android:width="179.0dp" android:viewportWidth="179.0" android:viewportHeight="389.0"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
-    <path android:fillColor="@drawable/$sound_mode_ver_p__0" android:pathData="M179,89.5L179,299.5A89.5,89.5 0,0 1,89.5 389L89.5,389A89.5,89.5 0,0 1,0 299.5L0,89.5A89.5,89.5 0,0 1,89.5 0L89.5,0A89.5,89.5 0,0 1,179 89.5z" />
+    <path android:fillColor="@drawable/sound_mode_ver_p_0" android:pathData="M179,89.5L179,299.5A89.5,89.5 0,0 1,89.5 389L89.5,389A89.5,89.5 0,0 1,0 299.5L0,89.5A89.5,89.5 0,0 1,89.5 0L89.5,0A89.5,89.5 0,0 1,179 89.5z" />
     <path android:fillColor="#fff" android:pathData="M89.5,2A87.6,87.6 0,0 1,177 89.5v210a87.5,87.5 0,0 1,-175 0V89.5A87.6,87.6 0,0 1,89.5 2m0,-2h0A89.5,89.5 0,0 0,0 89.5v210A89.5,89.5 0,0 0,89.5 389h0A89.5,89.5 0,0 0,179 299.5V89.5A89.5,89.5 0,0 0,89.5 0Z" android:strokeAlpha="0.35" android:fillAlpha="0.35" />
     <path android:fillColor="#fff" android:pathData="M89.5,299.5m-6.99,0a6.99,6.99 0,1 1,13.98 0a6.99,6.99 0,1 1,-13.98 0" android:strokeAlpha="0.55" android:fillAlpha="0.55" />
     <path android:fillColor="#fff" android:pathData="M89.5,90.43m-6.99,0a6.99,6.99 0,1 1,13.98 0a6.99,6.99 0,1 1,-13.98 0" android:strokeAlpha="0.55" android:fillAlpha="0.55" />

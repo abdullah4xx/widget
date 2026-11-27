@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector android:height="389.0dp" android:width="389.0dp" android:viewportWidth="389.0" android:viewportHeight="389.0"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
-    <path android:fillColor="@drawable/$pedometer_main__0" android:pathData="M60,0L329,0A60,60 0,0 1,389 60L389,329A60,60 0,0 1,329 389L60,389A60,60 0,0 1,0 329L0,60A60,60 0,0 1,60 0z" />
+    <path android:fillColor="@drawable/pedometer_main_0" android:pathData="M60,0L329,0A60,60 0,0 1,389 60L389,329A60,60 0,0 1,329 389L60,389A60,60 0,0 1,0 329L0,60A60,60 0,0 1,60 0z" />
     <path android:fillColor="#fff" android:pathData="M329,2a58.07,58.07 0,0 1,58 58V329a58.07,58.07 0,0 1,-58 58H60A58.07,58.07 0,0 1,2 329V60A58.07,58.07 0,0 1,60 2H329m0,-2H60A60,60 0,0 0,0 60V329a60,60 0,0 0,60 60H329a60,60 0,0 0,60 -60V60A60,60 0,0 0,329 0Z" android:strokeAlpha="0.35" android:fillAlpha="0.35" />
     <path android:fillColor="#fff" android:pathData="M68.83,218.11L320.82,218.11A23.17,23.17 0,0 1,343.99 241.28L343.99,320.83A23.17,23.17 0,0 1,320.82 344L68.83,344A23.17,23.17 0,0 1,45.66 320.83L45.66,241.28A23.17,23.17 0,0 1,68.83 218.11z" android:strokeAlpha="0.4" android:fillAlpha="0.4" />
     <path android:fillColor="#fff" android:pathData="M68.83,218.11L245.99,218.11A23.17,23.17 0,0 1,269.16 241.28L269.16,320.83A23.17,23.17 0,0 1,245.99 344L68.83,344A23.17,23.17 0,0 1,45.66 320.83L45.66,241.28A23.17,23.17 0,0 1,68.83 218.11z" />

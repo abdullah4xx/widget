@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector android:height="389.0dp" android:width="170.0dp" android:viewportWidth="170.0" android:viewportHeight="389.0"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
-    <path android:fillColor="@drawable/$battery_usage_2_p__0" android:pathData="M85,0L85,0A85,85 0,0 1,170 85L170,304A85,85 0,0 1,85 389L85,389A85,85 0,0 1,0 304L0,85A85,85 0,0 1,85 0z" />
+    <path android:fillColor="@drawable/battery_usage_2_p_0" android:pathData="M85,0L85,0A85,85 0,0 1,170 85L170,304A85,85 0,0 1,85 389L85,389A85,85 0,0 1,0 304L0,85A85,85 0,0 1,85 0z" />
     <path android:fillColor="@color/white" android:pathData="M85,2a83.09,83.09 0,0 1,83 83V304A83,83 0,0 1,2 304V85A83.09,83.09 0,0 1,85 2m0,-2h0A85,85 0,0 0,0 85V304a85,85 0,0 0,85 85h0a85,85 0,0 0,85 -85V85A85,85 0,0 0,85 0Z" android:strokeAlpha="0.35" android:fillAlpha="0.35" />
     <path android:fillColor="@color/white" android:pathData="M0,97.44H170V304a85,85 0,0 1,-85 85h0A85,85 0,0 1,0 304Z" android:strokeAlpha="0.4" android:fillAlpha="0.4" />
     <path android:fillColor="@color/white" android:pathData="M70.89,144l21.67,-38.88 -0.14,-0.29H68.66l0.14,-7.56h32.54v8L77.8,147.7Z" />

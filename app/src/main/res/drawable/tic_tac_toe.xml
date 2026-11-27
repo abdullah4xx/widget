@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector android:height="389.0dp" android:width="389.0dp" android:viewportWidth="389.0" android:viewportHeight="389.0"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
-    <path android:fillColor="@drawable/$tic_tac_toe__0" android:pathData="M60,0L329,0A60,60 0,0 1,389 60L389,329A60,60 0,0 1,329 389L60,389A60,60 0,0 1,0 329L0,60A60,60 0,0 1,60 0z" />
+    <path android:fillColor="@drawable/tic_tac_toe_0" android:pathData="M60,0L329,0A60,60 0,0 1,389 60L389,329A60,60 0,0 1,329 389L60,389A60,60 0,0 1,0 329L0,60A60,60 0,0 1,60 0z" />
     <path android:fillColor="#000000" android:pathData="M329,2a58.07,58.07 0,0 1,58 58V329a58.07,58.07 0,0 1,-58 58H60A58.07,58.07 0,0 1,2 329V60A58.07,58.07 0,0 1,60 2H329m0,-2H60A60,60 0,0 0,0 60V329a60,60 0,0 0,60 60H329a60,60 0,0 0,60 -60V60A60,60 0,0 0,329 0Z" android:strokeAlpha="0.35" />
     <path android:fillColor="#fff" android:pathData="M194.5,2.06L194.5,2.06A64.13,64.13 0,0 1,258.63 66.19L258.63,66.19A64.13,64.13 0,0 1,194.5 130.32L194.5,130.32A64.13,64.13 0,0 1,130.37 66.19L130.37,66.19A64.13,64.13 0,0 1,194.5 2.06z" android:strokeAlpha="0.25" android:fillAlpha="0.15" />
     <path android:fillColor="#fff" android:pathData="M322.81,130.37L322.81,130.37A64.13,64.13 0,0 1,386.94 194.5L386.94,194.5A64.13,64.13 0,0 1,322.81 258.63L322.81,258.63A64.13,64.13 0,0 1,258.68 194.5L258.68,194.5A64.13,64.13 0,0 1,322.81 130.37z" android:strokeAlpha="0.25" android:fillAlpha="0.15" />

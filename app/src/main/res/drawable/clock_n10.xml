@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector android:height="389.0dp" android:width="389.0dp" android:viewportWidth="389.0" android:viewportHeight="389.0"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
-    <path android:fillColor="@drawable/$clock_n10__0" android:pathData="M60,0L329,0A60,60 0,0 1,389 60L389,329A60,60 0,0 1,329 389L60,389A60,60 0,0 1,0 329L0,60A60,60 0,0 1,60 0z" />
+    <path android:fillColor="@drawable/clock_n10_0" android:pathData="M60,0L329,0A60,60 0,0 1,389 60L389,329A60,60 0,0 1,329 389L60,389A60,60 0,0 1,0 329L0,60A60,60 0,0 1,60 0z" />
     <path android:fillColor="#000000" android:pathData="M329,2a58.07,58.07 0,0 1,58 58V329a58.07,58.07 0,0 1,-58 58H60A58.07,58.07 0,0 1,2 329V60A58.07,58.07 0,0 1,60 2H329m0,-2H60A60,60 0,0 0,0 60V329a60,60 0,0 0,60 60H329a60,60 0,0 0,60 -60V60A60,60 0,0 0,329 0Z" android:strokeAlpha="0.35" />
     <path android:fillColor="#fff" android:pathData="M46.86,48.3H51V74.79H46.86Z" android:strokeAlpha="0.55" android:fillAlpha="0.4" />
     <path android:fillColor="#fff" android:pathData="M57.41,60.29H54.23V56.66h3.18V51.11h4.11v5.55H66v3.63H61.52v8.29a5.44,5.44 0,0 0,0.14 1.25,2.54 2.54,0 0,0 0.45,1 2,2 0,0 0,1.59 0.72,3.68 3.68,0 0,0 0.92,-0.09 3.36,3.36 0,0 0,0.71 -0.28l1.25,3.63a10.45,10.45 0,0 1,-1.62 0.46,10.19 10.19,0 0,1 -1.93,0.17A5.88,5.88 0,0 1,60.74 75,5.28 5.28,0 0,1 59,73.84a6,6 0,0 1,-1.59 -4.42Z" android:strokeAlpha="0.55" android:fillAlpha="0.4" />

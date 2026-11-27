@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector android:height="389.0dp" android:width="389.0dp" android:viewportWidth="389.0" android:viewportHeight="389.0"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
-    <path android:fillColor="@drawable/$clock_cal_widget__0" android:pathData="M60,0L329,0A60,60 0,0 1,389 60L389,329A60,60 0,0 1,329 389L60,389A60,60 0,0 1,0 329L0,60A60,60 0,0 1,60 0z" android:strokeAlpha="0.75" android:fillAlpha="0.75" />
+    <path android:fillColor="@drawable/clock_cal_widget_0" android:pathData="M60,0L329,0A60,60 0,0 1,389 60L389,329A60,60 0,0 1,329 389L60,389A60,60 0,0 1,0 329L0,60A60,60 0,0 1,60 0z" android:strokeAlpha="0.75" android:fillAlpha="0.75" />
     <path android:fillColor="#ffffff" android:pathData="M94.73,50.69a2.15,2.15 0,0 1,-2.15 2.15H90.77V85.66a2.14,2.14 0,1 1,-4.28 0V52.84H84.68a2.15,2.15 0,1 1,0 -4.29h7.9A2.14,2.14 0,0 1,94.73 50.69Z" />
     <path android:fillColor="#ffffff" android:pathData="M109,50.69v35a2.15,2.15 0,1 1,-4.29 0V71.19h-3.62V85.66a2.15,2.15 0,1 1,-4.29 0v-35a2.15,2.15 0,0 1,4.29 0V66.9h3.62V50.69a2.15,2.15 0,0 1,4.29 0Z" />
     <path android:fillColor="#ffffff" android:pathData="M125,50.69v31a6.1,6.1 0,1 1,-12.19 0v-31a2.14,2.14 0,0 1,4.28 0v31a1.81,1.81 0,1 0,3.62 0v-31a2.15,2.15 0,0 1,4.29 0Z" />

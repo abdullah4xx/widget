@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector android:height="170.0dp" android:width="827.0dp" android:viewportWidth="827.0" android:viewportHeight="170.0"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
-    <path android:fillColor="@drawable/$day_time__0" android:pathData="M85,0L742,0A85,85 0,0 1,827 85L827,85A85,85 0,0 1,742 170L85,170A85,85 0,0 1,0 85L0,85A85,85 0,0 1,85 0z" />
+    <path android:fillColor="@drawable/day_time_0" android:pathData="M85,0L742,0A85,85 0,0 1,827 85L827,85A85,85 0,0 1,742 170L85,170A85,85 0,0 1,0 85L0,85A85,85 0,0 1,85 0z" />
     <path android:fillColor="#000000" android:pathData="M742,2a83,83 0,0 1,0 166H85A83,83 0,0 1,85 2H742m0,-2H85A85,85 0,0 0,0 85H0a85,85 0,0 0,85 85H742a85,85 0,0 0,85 -85h0A85,85 0,0 0,742 0Z" android:strokeAlpha="0.35" />
     <path android:fillColor="#fff" android:pathData="M60.16,53.14l8.31,0l0,24.41l5.6,0l0,-24.41l8.3,0l0,-5.31l-22.21,0l0,5.31z" />
     <path android:fillColor="#fff" android:pathData="M97.31,56.55a7.31,7.31 0,0 0,-3.67 0.93,6.73 6.73,0 0,0 -2.51,2.39H90.8l0.33,-3.7V47.83H85.69V77.55h5.44V67.63a8.55,8.55 0,0 1,0.31 -2.35,6.25 6.25,0 0,1 0.91,-1.93 4.38,4.38 0,0 1,1.48 -1.3,4 4,0 0,1 2,-0.48 3.56,3.56 0,0 1,2.78 1.1,4.6 4.6,0 0,1 1,3.22V77.55H105V65.22a9.79,9.79 0,0 0,-1.89 -6.35Q101.26,56.55 97.31,56.55Z" />
